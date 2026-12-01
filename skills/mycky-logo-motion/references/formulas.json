@@ -1,7 +1,7 @@
 {
-  "version": 4,
+  "version": 5,
   "language": "vi",
-  "count": 55,
+  "count": 61,
   "claim_boundary": "Sampled visible states/order are observed; construction steps are engineering reconstruction, not original author code. See channel-study for dense review and uncertainties.",
   "formulas": [
     {
@@ -2701,6 +2701,531 @@
         "image": "assets/reference-library-v4/evidence/AROFDIEM_morph_observed.jpg",
         "casebook": "references/production-casebook.md",
         "limits": "Đây là mẫu dự án đã có trên máy, không chứng minh tác giả các video khác dùng cùng engine/path."
+      }
+    },
+    {
+      "id": "F56",
+      "name": "Mở e thành vòng có mỏ rồi chia nan xuyên tâm",
+      "features": [
+        "single-glyph",
+        "source-to-target-anatomy",
+        "mechanism-6"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_visual_review",
+        "case_id": "e",
+        "video": "assets/reference-library-v5/originals/05_SINGLE_GLYPH_CASES_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v5/evidence/source5_pts.json",
+        "observed_phases": [
+          {
+            "label": "Thanh ngang tách, nghiêng thành mỏ tâm; thân mở tròn",
+            "source_frames": [
+              108,
+              126
+            ],
+            "source_pts_s": [
+              3.6,
+              4.2
+            ]
+          },
+          {
+            "label": "Các khe xuyên tâm hiện dần, tách vòng thành nan",
+            "source_frames": [
+              129,
+              145
+            ],
+            "source_pts_s": [
+              4.3,
+              4.833333
+            ]
+          },
+          {
+            "label": "Màu gradient thay lớp đen sau khi cấu trúc nan rõ",
+            "source_frames": [
+              149,
+              166
+            ],
+            "source_pts_s": [
+              4.966667,
+              5.533333
+            ]
+          }
+        ],
+        "claim_boundary": "Observed raster appearance and phase order; vector/mask/coverage model is engineering reconstruction, not recovered author source."
+      },
+      "requirements": [
+        "Target artwork has the corresponding contour/counter/terminal roles.",
+        "Register source and target and verify static fit; the letter name alone never selects a mechanism."
+      ],
+      "implementation": [
+        "Fit e và vòng đích bằng outer/inner landmarks riêng; map thanh ngang vào mỏ, giữ khoảng mở ở họng.",
+        "Tạo các miền khe âm theo đúng artwork rồi tăng độ mở/coverage trong cửa sổ riêng; bảo vệ đầu nan hướng tâm.",
+        "Chỉ áp màu đích sau cấu trúc; không giả định mọi nan là một module quay giống hệt nhau."
+      ],
+      "avoid": "Khe quá nông làm nan dính thành vòng; Mỏ tâm đổi owner hoặc nhảy vị trí; Dùng clone radial trước khi kiểm profile từng nan",
+      "acceptance": [
+        "Endpoint matches registered target artwork.",
+        "No unintended lost counter, detached terminal or junction blot.",
+        "Check native intermediate frames and1x/.25x playback.",
+        "Local coverage reveal may match observed detail behavior; never fade the whole glyph to conceal bad mapping."
+      ],
+      "requires_repeated_module": false,
+      "lesson_family": "radial",
+      "lesson_guide": "references/ideation-playbook.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v5/clips/15_e_ENERGY_LOOP.mp4",
+        "image": "assets/reference-library-v5/evidence/e_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "Video cho thấy khe xuất hiện quanh vòng; không khôi phục được boolean/mask gốc, số nan chính xác hoặc các nan có đồng dạng hoàn toàn. Không biến con số gần 30 trong brief thành hằng số."
+      }
+    },
+    {
+      "id": "F57",
+      "name": "Bẻ bridge H thành mái rồi thêm node và rãnh mạch",
+      "features": [
+        "single-glyph",
+        "source-to-target-anatomy",
+        "mechanism-7"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_visual_review",
+        "case_id": "H1",
+        "video": "assets/reference-library-v5/originals/05_SINGLE_GLYPH_CASES_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v5/evidence/source5_pts.json",
+        "observed_phases": [
+          {
+            "label": "Bridge nâng thành mái; hai trụ có chân serif kiến trúc",
+            "source_frames": [
+              269,
+              288
+            ],
+            "source_pts_s": [
+              8.966667,
+              9.6
+            ]
+          },
+          {
+            "label": "Node mái và node trụ trái lần lượt hiện",
+            "source_frames": [
+              293,
+              304
+            ],
+            "source_pts_s": [
+              9.766667,
+              10.133333
+            ]
+          },
+          {
+            "label": "Rãnh xiên và dọc xuất hiện, có overlap với node",
+            "source_frames": [
+              300,
+              328
+            ],
+            "source_pts_s": [
+              10.0,
+              10.933333
+            ]
+          },
+          {
+            "label": "Tô màu và thu icon vào lockup",
+            "source_frames": [
+              338,
+              351
+            ],
+            "source_pts_s": [
+              11.266667,
+              11.7
+            ]
+          }
+        ],
+        "claim_boundary": "Observed raster appearance and phase order; vector/mask/coverage model is engineering reconstruction, not recovered author source."
+      },
+      "requirements": [
+        "Target artwork has the corresponding contour/counter/terminal roles.",
+        "Register source and target and verify static fit; the letter name alone never selects a mechanism."
+      ],
+      "implementation": [
+        "Map bridge bằng hai nhánh mái nối vào điểm trên trụ đang biến hình; dùng chung landmark tại nút.",
+        "Gán tâm node vào đường mạch; reveal theo nhánh xiên/dọc với cửa sổ overlap như mẫu.",
+        "Rãnh cần miền âm/alpha thật nếu đầu ra yêu cầu trong suốt; màu hai tông chỉ theo artwork mới."
+      ],
+      "avoid": "Mái rời trụ khi nâng bridge; Node lệch tâm rãnh; Dùng cơ chế hoa văn H2 chỉ vì cùng chữ H",
+      "acceptance": [
+        "Endpoint matches registered target artwork.",
+        "No unintended lost counter, detached terminal or junction blot.",
+        "Check native intermediate frames and1x/.25x playback.",
+        "Local coverage reveal may match observed detail behavior; never fade the whole glyph to conceal bad mapping."
+      ],
+      "requires_repeated_module": false,
+      "lesson_family": "draw-on",
+      "lesson_guide": "references/ideation-playbook.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v5/clips/16_H1_HOST_SYSTEMS.mp4",
+        "image": "assets/reference-library-v5/evidence/H1_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "Node đã xuất hiện khoảng 9.8s, sớm hơn brief; node và rãnh chồng thời gian. Raster trắng không chứng minh tác giả dùng path âm hay lớp trắng. Màu/thu icon bắt đầu khoảng 11.3s, không ép đúng 11.0s."
+      }
+    },
+    {
+      "id": "F58",
+      "name": "Lộ viền M rồi uốn khung và hiện mặt dây tâm",
+      "features": [
+        "single-glyph",
+        "source-to-target-anatomy",
+        "mechanism-6"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_visual_review",
+        "case_id": "M",
+        "video": "assets/reference-library-v5/originals/05_SINGLE_GLYPH_CASES_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v5/evidence/source5_pts.json",
+        "observed_phases": [
+          {
+            "label": "Lòng đặc sáng đều, khung viền đen còn lại",
+            "source_frames": [
+              488,
+              500
+            ],
+            "source_pts_s": [
+              16.266667,
+              16.666667
+            ]
+          },
+          {
+            "label": "Giữ dáng M viền để đọc cấu trúc",
+            "source_frames": [
+              500,
+              516
+            ],
+            "source_pts_s": [
+              16.666667,
+              17.2
+            ]
+          },
+          {
+            "label": "Các chân và nét V chuyển thành khung cánh đối xứng",
+            "source_frames": [
+              518,
+              534
+            ],
+            "source_pts_s": [
+              17.266667,
+              17.8
+            ]
+          },
+          {
+            "label": "Toàn vòng giọt nước hiện nhạt rồi đậm dần",
+            "source_frames": [
+              542,
+              555
+            ],
+            "source_pts_s": [
+              18.066667,
+              18.5
+            ]
+          }
+        ],
+        "claim_boundary": "Observed raster appearance and phase order; vector/mask/coverage model is engineering reconstruction, not recovered author source."
+      },
+      "requirements": [
+        "Target artwork has the corresponding contour/counter/terminal roles.",
+        "Register source and target and verify static fit; the letter name alone never selects a mechanism."
+      ],
+      "implementation": [
+        "Tách outline đích và coverage vùng ruột; hạ coverage ruột đồng đều để khớp quan sát, không mặc định wipe trong→ngoài.",
+        "Map cặp trái/phải bằng các landmarks đối xứng; kiểm width theo pháp tuyến tại góc và đoạn cong.",
+        "Dựng vòng pendant hoàn chỉnh bám nút V rồi tăng coverage cục bộ như clip; chỉ dùng draw-prefix nếu concept mới yêu cầu khác."
+      ],
+      "avoid": "Ép pendant thành draw-on không giống mẫu; Góc M phình khi chuyển outline; Giao điểm V bệt hoặc pendant hở cổ",
+      "acceptance": [
+        "Endpoint matches registered target artwork.",
+        "No unintended lost counter, detached terminal or junction blot.",
+        "Check native intermediate frames and1x/.25x playback.",
+        "Local coverage reveal may match observed detail behavior; never fade the whole glyph to conceal bad mapping."
+      ],
+      "requires_repeated_module": false,
+      "lesson_family": "draw-on",
+      "lesson_guide": "references/ideation-playbook.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v5/clips/17_M_EMOULI.mp4",
+        "image": "assets/reference-library-v5/evidence/M_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "F542–555 cho thấy toàn vòng giọt nước nhạt rồi đậm, không chứng minh vòng nở từ một chấm xuống dưới. Không đo được độ dày nét bằng nhau tuyệt đối ở mọi frame từ raster nén."
+      }
+    },
+    {
+      "id": "F59",
+      "name": "Đổi góc Q rồi nhường đuôi dày cho cuống và lá",
+      "features": [
+        "single-glyph",
+        "source-to-target-anatomy",
+        "mechanism-7"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_visual_review",
+        "case_id": "Q",
+        "video": "assets/reference-library-v5/originals/05_SINGLE_GLYPH_CASES_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v5/evidence/source5_pts.json",
+        "observed_phases": [
+          {
+            "label": "Đuôi từ dưới-phải qua phải lên trên-phải, khoảng 90° CCW",
+            "source_frames": [
+              673,
+              686
+            ],
+            "source_pts_s": [
+              22.433333,
+              22.866667
+            ]
+          },
+          {
+            "label": "Giữ dáng đã đổi góc trước thay nét",
+            "source_frames": [
+              686,
+              696
+            ],
+            "source_pts_s": [
+              22.866667,
+              23.2
+            ]
+          },
+          {
+            "label": "Đuôi dày sáng đi; khe đỉnh và cung trong xuất hiện",
+            "source_frames": [
+              697,
+              707
+            ],
+            "source_pts_s": [
+              23.233333,
+              23.566667
+            ]
+          },
+          {
+            "label": "Lá hình thành phía trên-phải, vòng đổi thanh đậm",
+            "source_frames": [
+              707,
+              719
+            ],
+            "source_pts_s": [
+              23.566667,
+              23.966667
+            ]
+          }
+        ],
+        "claim_boundary": "Observed raster appearance and phase order; vector/mask/coverage model is engineering reconstruction, not recovered author source."
+      },
+      "requirements": [
+        "Target artwork has the corresponding contour/counter/terminal roles.",
+        "Register source and target and verify static fit; the letter name alone never selects a mechanism."
+      ],
+      "implementation": [
+        "Kiểm fit tĩnh trước khi chọn quay cứng toàn glyph; đuôi quan sát đổi góc khoảng 90° CCW nhưng vòng gần tròn làm phép quay thân khó phân biệt.",
+        "Khóa tâm vòng và khe đỉnh; retire coverage của đuôi dày trong lúc reveal cung trong, giữ hai owner rõ.",
+        "Dựng cuống/phiến lá với tiếp tuyến G1 tại cổ; reveal cục bộ rồi khóa đích, không fade cả chữ để che mapping."
+      ],
+      "avoid": "Đuôi dày và lá chồng thành hai đầu đen; Cổ lá gãy tangent; Tâm vòng trôi hoặc nảy thêm nhịp trước morph",
+      "acceptance": [
+        "Endpoint matches registered target artwork.",
+        "No unintended lost counter, detached terminal or junction blot.",
+        "Check native intermediate frames and1x/.25x playback.",
+        "Local coverage reveal may match observed detail behavior; never fade the whole glyph to conceal bad mapping."
+      ],
+      "requires_repeated_module": false,
+      "lesson_family": "draw-on",
+      "lesson_guide": "references/ideation-playbook.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v5/clips/18_Q_QUIER.mp4",
+        "image": "assets/reference-library-v5/evidence/Q_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "Đuôi dày thấy xám F699–705, cuống xuất hiện bên trong rồi lá hiện F707–714. Không đủ bằng chứng gọi toàn quá trình là point-morph một contour. Quay toàn Q là mô hình tái dựng sau static-fit, không source tác giả khôi phục."
+      }
+    },
+    {
+      "id": "F60",
+      "name": "Góc hóa G rồi nhân riêng module mũi tên",
+      "features": [
+        "single-glyph",
+        "source-to-target-anatomy",
+        "mechanism-7"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_visual_review",
+        "case_id": "G",
+        "video": "assets/reference-library-v5/originals/05_SINGLE_GLYPH_CASES_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v5/evidence/source5_pts.json",
+        "observed_phases": [
+          {
+            "label": "Cung G thành các cạnh lục giác nghiêng",
+            "source_frames": [
+              850,
+              864
+            ],
+            "source_pts_s": [
+              28.333333,
+              28.8
+            ]
+          },
+          {
+            "label": "Giữ khung góc trước lặp vạch",
+            "source_frames": [
+              864,
+              878
+            ],
+            "source_pts_s": [
+              28.8,
+              29.266667
+            ]
+          },
+          {
+            "label": "Một bản mũi tên cục bộ dịch sang phải",
+            "source_frames": [
+              880,
+              889
+            ],
+            "source_pts_s": [
+              29.333333,
+              29.633333
+            ]
+          },
+          {
+            "label": "Bản mũi tên thứ hai tiếp tục dịch sang phải",
+            "source_frames": [
+              893,
+              905
+            ],
+            "source_pts_s": [
+              29.766667,
+              30.166667
+            ]
+          }
+        ],
+        "claim_boundary": "Observed raster appearance and phase order; vector/mask/coverage model is engineering reconstruction, not recovered author source."
+      },
+      "requirements": [
+        "Target artwork has the corresponding contour/counter/terminal roles.",
+        "Register source and target and verify static fit; the letter name alone never selects a mechanism.",
+        "Reconstruct a complete local chevron and validate its transformed overlay; the entire G is not a repeated module."
+      ],
+      "implementation": [
+        "Đặt landmarks ở góc đa giác và map từng cung vào cạnh tương ứng; không kéo toàn contour theo bounding box.",
+        "Phục dựng module chevron cục bộ đầy đủ; overlay hai vạch đích bằng translation để kiểm slope, width và spacing.",
+        "Sinh bản trùng module nguồn rồi dịch phải hai window; coverage/motion blur cục bộ chỉ khi cần khớp mẫu; thân G giữ nguyên."
+      ],
+      "avoid": "Nhân cả G thay vì mũi tên; Crop một mảnh thiếu rồi gọi là chevron đầy đủ; Các khe không cùng slope hoặc khoảng cách lệch",
+      "acceptance": [
+        "Endpoint matches registered target artwork.",
+        "No unintended lost counter, detached terminal or junction blot.",
+        "Check native intermediate frames and1x/.25x playback.",
+        "Local coverage reveal may match observed detail behavior; never fade the whole glyph to conceal bad mapping."
+      ],
+      "requires_repeated_module": true,
+      "lesson_family": "draw-on",
+      "lesson_guide": "references/ideation-playbook.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v5/clips/19_G_GDO_FITNESS.mp4",
+        "image": "assets/reference-library-v5/evidence/G_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "Vạch mới có trạng thái xám/chuyển động, không khôi phục được layer alpha gốc. Static-fit bắt buộc áp cho local_arrow; video không cho phép kết luận cả glyph G là module lặp."
+      },
+      "repeat_scope": "local_arrow"
+    },
+    {
+      "id": "F61",
+      "name": "Uốn H thành sóng rồi bọc hoa văn và chuyển sang khoảng âm",
+      "features": [
+        "single-glyph",
+        "source-to-target-anatomy",
+        "mechanism-8"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_visual_review",
+        "case_id": "H2",
+        "video": "assets/reference-library-v5/originals/05_SINGLE_GLYPH_CASES_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v5/evidence/source5_pts.json",
+        "observed_phases": [
+          {
+            "label": "Hai trụ H thành hai dải sóng; bridge vẫn nối",
+            "source_frames": [
+              1015,
+              1025
+            ],
+            "source_pts_s": [
+              33.833333,
+              34.166667
+            ]
+          },
+          {
+            "label": "Giữ chữ H sóng đọc được",
+            "source_frames": [
+              1025,
+              1038
+            ],
+            "source_pts_s": [
+              34.166667,
+              34.6
+            ]
+          },
+          {
+            "label": "Các nhóm hoa văn vàng lan ra quanh chữ",
+            "source_frames": [
+              1039,
+              1064
+            ],
+            "source_pts_s": [
+              34.633333,
+              35.466667
+            ]
+          },
+          {
+            "label": "Giữ cụm vàng bao H đen",
+            "source_frames": [
+              1064,
+              1075
+            ],
+            "source_pts_s": [
+              35.466667,
+              35.833333
+            ]
+          },
+          {
+            "label": "H đen chuyển xám rồi trắng trong vùng hoa văn",
+            "source_frames": [
+              1075,
+              1087
+            ],
+            "source_pts_s": [
+              35.833333,
+              36.233333
+            ]
+          }
+        ],
+        "claim_boundary": "Observed raster appearance and phase order; vector/mask/coverage model is engineering reconstruction, not recovered author source."
+      },
+      "requirements": [
+        "Target artwork has the corresponding contour/counter/terminal roles.",
+        "Register source and target and verify static fit; the letter name alone never selects a mechanism."
+      ],
+      "implementation": [
+        "Nối bridge vào trụ đang uốn bằng cùng landmark; khóa corridor đích trước dựng hoa văn.",
+        "Dựng hoa văn với miền trừ corridor ngay từ đầu; reveal theo nhóm có neo, không tự bịa thứ tự từng nét cuộn từ raster.",
+        "Giảm coverage H đen để lộ khoảng âm thật; nếu xuất alpha thì compositing phải trong suốt trong corridor. Kiểm trên nền trắng, đen và màu khác."
+      ],
+      "avoid": "Tô trắng giả khoảng âm làm lộ mảng trên nền khác; Bridge đứt lúc uốn; Dư viền xám sau khi đã hoàn tất; xám trong pha chuyển là chủ ý",
+      "acceptance": [
+        "Endpoint matches registered target artwork.",
+        "No unintended lost counter, detached terminal or junction blot.",
+        "Check native intermediate frames and1x/.25x playback.",
+        "Local coverage reveal may match observed detail behavior; never fade the whole glyph to conceal bad mapping.",
+        "For transparent output, the H corridor has real zero alpha and is checked over multiple backgrounds; white paint is insufficient."
+      ],
+      "requires_repeated_module": false,
+      "lesson_family": "counter",
+      "lesson_guide": "references/ideation-playbook.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v5/clips/20_H2_SHANGHUAJIAO.mp4",
+        "image": "assets/reference-library-v5/evidence/H2_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "Nền trắng chỉ cho thấy H trở thành trắng, không chứng minh file gốc có alpha. Miền trừ thật là đề xuất để xuất logo tái sử dụng. Thứ tự draw-prefix của mỗi nét hoa văn chưa được chứng minh."
       }
     }
   ]

@@ -3,18 +3,23 @@ from pathlib import Path
 
 S=Path(__file__).resolve().parents[1]
 BASE='2ceee4b9056fd270963dcde45d25d8642a0165856f100904b845381ac11fed86'
+BASE55='348617ea32896a91672602c61d95999f211fc47c52058ff5cd3411a4a8d3f2e5'
 class StudyCatalogTests(unittest.TestCase):
  def test_existing_42_are_preserved(self):
   a=json.loads((S/'references/formulas.json').read_text(encoding='utf-8'))
   b=json.dumps(a['formulas'][:42],ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()
   self.assertEqual(hashlib.sha256(b).hexdigest(),BASE)
- def test_all_13_cases_have_real_evidence_and_reusable_formula(self):
+ def test_existing_55_are_preserved(self):
   a=json.loads((S/'references/formulas.json').read_text(encoding='utf-8'))
-  study=json.loads((S/'references/measured-study-v4.json').read_text(encoding='utf-8'))
-  self.assertEqual(a['count'],55);self.assertEqual(len(a['formulas']),55)
-  cases=study['cases'];self.assertEqual(len(cases),13)
-  self.assertEqual({x['mechanism_type'] for x in cases},{1,2,3,4,5})
-  self.assertEqual(len({x['id'] for x in cases}),13)
+  b=json.dumps(a['formulas'][:55],ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()
+  self.assertEqual(hashlib.sha256(b).hexdigest(),BASE55)
+ def test_all_19_cases_have_real_evidence_and_reusable_formula(self):
+  a=json.loads((S/'references/formulas.json').read_text(encoding='utf-8'))
+  study=json.loads((S/'references/measured-study-v5.json').read_text(encoding='utf-8'))
+  self.assertEqual(a['count'],61);self.assertEqual(len(a['formulas']),61)
+  cases=study['cases'];self.assertEqual(len(cases),19)
+  self.assertEqual({x['mechanism_type'] for x in cases},set(range(1,9)))
+  self.assertEqual(len({x['id'] for x in cases}),19)
   by_id={f['id']:f for f in a['formulas']}
   for c in cases:
    self.assertIn(c['formula_id'],by_id)
@@ -29,12 +34,38 @@ class StudyCatalogTests(unittest.TestCase):
    f=by_id[c['formula_id']];self.assertEqual(f['evidence']['case_id'],c['id'])
    self.assertTrue(f['requirements']);self.assertTrue(f['acceptance'])
  def test_policy_and_portable_resources(self):
-  a=json.loads((S/'references/measured-study-v4.json').read_text(encoding='utf-8'))
+  a=json.loads((S/'references/measured-study-v5.json').read_text(encoding='utf-8'))
   self.assertFalse(a['policy']['mandatory_placement_hold_for_every_logo'])
   self.assertEqual(a['policy']['minimum_alternative_mechanisms_when_feasible'],3)
   self.assertTrue(a['policy']['target_geometry_decides'])
   self.assertTrue((S/'references/ideation-playbook.md').is_file())
   for c in a['cases']:
    self.assertNotIn('C:/',json.dumps(c));self.assertNotIn('D:/',json.dumps(c))
+ def test_single_glyph_roles_and_local_repeat_scope(self):
+  a=json.loads((S/'references/formulas.json').read_text(encoding='utf-8'))
+  by_id={f['id']:f for f in a['formulas']}
+  study=json.loads((S/'references/measured-study-v5.json').read_text(encoding='utf-8'))
+  cases={c['id']:c for c in study['cases']}
+  self.assertEqual(cases['H1']['mechanism_type'],7)
+  self.assertEqual(cases['H2']['mechanism_type'],8)
+  self.assertEqual(by_id['F60']['repeat_scope'],'local_arrow')
+  self.assertTrue(by_id['F60']['requires_repeated_module'])
+  self.assertFalse(by_id['F56']['requires_repeated_module'])
+  self.assertEqual(cases['M']['detail_reveal'],'whole_pendant_coverage')
+  self.assertEqual(cases['Q']['detail_reveal'],'tail_retirement_and_stem_leaf_reveal')
+  self.assertEqual(cases['H2']['negative_space_export'],'true_alpha_with_multibackground_qa')
+  for key in ['e','H1','M','Q','G','H2']:
+   self.assertEqual(cases[key]['source_key'],5)
+   self.assertEqual(cases[key]['system'],4)
+ def test_combined_library_media_and_legacy_paths(self):
+  root=S/'assets/reference-library-v5'
+  m=json.loads((root/'manifest.json').read_text(encoding='utf-8'))
+  self.assertEqual(len(m['cases']),20);self.assertEqual(len(m['originals']),5)
+  for c in m['cases']:
+   for field in ['file','poster','contact']:self.assertTrue((root/c[field]).is_file())
+  for o in m['originals']:self.assertTrue((root/o['path']).is_file())
+  self.assertTrue(all(c['file'].startswith('../reference-library-v4/') for c in m['cases'][:14]))
+  t=(S/'references/ideation-playbook.md').read_text(encoding='utf-8')
+  self.assertIn('H1 / H2',t);self.assertIn('12.',t)
 
 if __name__=='__main__':unittest.main()

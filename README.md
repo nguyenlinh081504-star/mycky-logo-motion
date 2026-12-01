@@ -5,14 +5,14 @@ có quan hệ hình học rõ, triển khai và tự kiểm tra chuyển động
 
 ## Có gì trong skill?
 
-### Bộ nghiên cứu v4 — video thật và13ca biến nét
+### Bộ nghiên cứu v5 — 19 ca, 8 cơ chế từ video thật
 
-- **55 công thức**: giữ nguyên42 mục cũ, thêm F43–F55 có frame/PTS và bản đồ nét.
-- **14clip riêng +4video đầy đủ**, gồm6ca giao cắt,6ca lệch vị/lược nét, AROFDIEM và P180.
-- [Cây chọn ý tưởng5nhánh](skills/mycky-logo-motion/references/ideation-playbook.md), [casebook](skills/mycky-logo-motion/references/production-casebook.md) và [thư viện video](skills/mycky-logo-motion/references/reference-library-v4.md).
-- [Thư viện HTML ngoại tuyến](skills/mycky-logo-motion/assets/reference-library-v4/index.html): tải repository rồi mở để xem1×/0,25× và nhảy vào từng tiểu pha. GitHub chỉ hiển thị source HTML.
-- Soi frame đã sửa một số giả định trong brief: khe cổ TR sáng dần trên toàn bề rộng; phần trái A đi ra ngoài khung; rút nhánh SX và trụ ML2 chồng thời gian merge; khe WD đã có khoảng37.6s.
-- Linh đã chỉ định công khai video/tài liệu **của bộ tham khảo này**. Media dự án khác vẫn cần phạm vi cho phép riêng.
+- **61 công thức**: giữ nguyên F01–F55, bổ sung F56–F61 cho e, H1, M, Q, G, H2.
+- **20 clip riêng + 5 video đầy đủ**: 19 ca nghiên cứu và mẫu P180 nhân đôi xoay.
+- [Cây chọn 8 cơ chế, 12 câu hỏi](skills/mycky-logo-motion/references/ideation-playbook.md), [casebook](skills/mycky-logo-motion/references/production-casebook.md), [frame/PTS và vai nét](skills/mycky-logo-motion/references/measured-study-v5.json).
+- [Thư viện video và MP4](skills/mycky-logo-motion/references/reference-library-v5.md) · [Player HTML ngoại tuyến](skills/mycky-logo-motion/assets/reference-library-v5/index.html). Tải repository rồi mở player để xem 1×/0,25× và nhảy từng tiểu pha; GitHub chỉ hiển thị source HTML.
+- So sánh ML1/ML2, AR/RA và H1/H2 để chọn theo hình học đích. G chỉ nhân module mũi tên; M hiện cả vòng pendant; Q nhường đuôi dày cho cuống/lá. Không suy source vector hoặc alpha từ raster nền trắng.
+- Linh chỉ định công khai video và tài liệu **của bộ tham khảo này**. Các media khác vẫn cần phạm vi cho phép riêng.
 
 ### Timeline & Production Director (bổ sung v3)
 
@@ -48,7 +48,7 @@ Kiểm helper mới: `node scripts/test-precision-motion.cjs` và
 
 ### Nội dung nền tảng
 
-- 55 cơ chế có thể kết hợp (42nền tảng +13ca đo v4): thu nét, uốn bowl/đuôi, ghép trụ, đan chữ, vẽ cung,
+- 61 công thức có thể kết hợp (42 nền tảng + 19 ca đo): thu nét, uốn bowl/đuôi, ghép trụ, đan chữ, vẽ cung,
   nhân bản, xoay/lật, lắp module, thu icon và hiện wordmark.
 - Phân tích từ 15 video tổng hợp của [@mycky1508](https://www.tiktok.com/@mycky1508),
   khoảng 75 đoạn logo; có ảnh chứng cứ và timecode. Danh mục 189 link là metadata,

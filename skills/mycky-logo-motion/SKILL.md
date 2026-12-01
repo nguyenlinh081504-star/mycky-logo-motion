@@ -22,7 +22,7 @@ chỉ tăng tốc một phase, đọc [precision refinements](references/precisi
 Có helper và test chạy được; giữ thứ tự riêng trong brief, không mặc định mọi
 logo phải morph trước clone hoặc clone trước morph.
 
-**Xin ý tưởng từ chữ thường + logo đích:** đọc [Ideation playbook](references/ideation-playbook.md) và mở đúng [video mẫu v4](references/reference-library-v4.md). Bộ13ca phân biệt đặt→morph, ghép+morph có overlap, thay hairline, góc hóa và glyph lõi. Brief đã khóa thì tiếp tục triển khai, không mở lại vòng chọn.
+**Xin ý tưởng từ chữ thường + logo đích:** đọc [Ideation playbook](references/ideation-playbook.md) và mở đúng [video mẫu v5](references/reference-library-v5.md). Bộ 19 ca, 8 cơ chế có nhánh riêng cho chữ đơn và tổ hợp chữ; so ML1/ML2, AR/RA, H1/H2 theo artwork đích. Brief đã khóa thì tiếp tục thực hiện, không mở lại vòng chọn.
 
 ## Cổng hình học cho mọi logo mới
 
@@ -220,6 +220,12 @@ ID là cơ chế có thể kết hợp, không phải preset ép mọi logo. Đ�
 | F53 | Chập trụ và lược M trái, sau đó kéo khung hairline | Xem ML2 và anatomy đích trước khi chọn |
 | F54 | Mở khe chéo trước, rồi duỗi D thành góc sắc | Xem WD và anatomy đích trước khi chọn |
 | F55 | Rút về lõi P, thêm vòng rồi đan một nét kiêm hai chữ | Xem AROFDIEM và anatomy đích trước khi chọn |
+| F56 | Mở e thành vòng có mỏ rồi chia nan xuyên tâm | Xem e; khớp anatomy và vai nét trước khi chọn |
+| F57 | Bẻ bridge H thành mái rồi thêm node và rãnh mạch | Xem H1; khớp anatomy và vai nét trước khi chọn |
+| F58 | Lộ viền M rồi uốn khung và hiện mặt dây tâm | Xem M; khớp anatomy và vai nét trước khi chọn |
+| F59 | Đổi góc Q rồi nhường đuôi dày cho cuống và lá | Xem Q; khớp anatomy và vai nét trước khi chọn |
+| F60 | Góc hóa G rồi nhân riêng module mũi tên | Xem G; khớp anatomy và vai nét trước khi chọn |
+| F61 | Uốn H thành sóng rồi bọc hoa văn và chuyển sang khoảng âm | Xem H2; khớp anatomy và vai nét trước khi chọn |
 
 Không chọn bằng tên chữ đơn thuần: B có thể F02 hoặc F31; G có thể vòng mở hoặc
 module lật. F30/F33 không được tự thêm vào concept chữ đã khóa. Module cứng chỉ
@@ -346,8 +352,11 @@ handle/tim/width, không đắp thêm nét. So cung trên/dưới ở cùng scal
   chứ không giải quyết bằng thêm easing.
 - Cleanup: mask/path chỉ thuộc cầu tạm, sau morph, không whole-icon morph. Bảo
   vệ official stroke và đáy chữ; pixel đã rút không mọc lại ở pha sau.
-- Fade chỉ cho exit/accent/text hoặc nét user cho phép rõ (thân R CARINR). Không
-  suy rộng ngoại lệ này sang morph khác.
+- Coverage/fade cục bộ được dùng khi có vai và chứng cứ rõ: ruột M và pendant
+  (F58), đuôi Q nhường cho cuống/lá (F59), H đen nhường corridor âm (F61), hoặc
+  exit/accent/text và nét user yêu cầu. Đây là lựa chọn triển khai có giới hạn,
+  không cần hỏi lại để làm đúng mẫu đã giao. Không crossfade cả glyph để che
+  mapping sai, không suy source alpha từ raster; H2 xuất trong suốt cần miền trừ thật.
 
 ### 7.3 Draw-on theo bút
 

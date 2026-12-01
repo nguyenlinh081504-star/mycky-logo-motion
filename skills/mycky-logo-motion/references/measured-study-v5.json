@@ -1,0 +1,1506 @@
+{
+  "version": 5,
+  "native_sources": {
+    "1": "assets/reference-library-v4/originals/01_SIX_INTERLOCK_CASES_FULL.mp4",
+    "2": "assets/reference-library-v4/originals/04_OFFSET_REDUCTION_CASES_FULL.mp4",
+    "3": "assets/reference-library-v4/originals/02_AROFDIEM_FULL.mp4",
+    "4": "assets/reference-library-v4/originals/03_P_CLONE_SCREENRECORD_FULL.mp4",
+    "5": "assets/reference-library-v5/originals/05_SINGLE_GLYPH_CASES_FULL.mp4"
+  },
+  "policy": {
+    "target_geometry_decides": true,
+    "mandatory_placement_hold_for_every_logo": false,
+    "minimum_alternative_mechanisms_when_feasible": 3,
+    "fixed_brief_overrides_new_ideation": true,
+    "observations_separate_from_implementation_inference": true
+  },
+  "cases": [
+    {
+      "id": "ML1",
+      "formula_id": "F43",
+      "brand": "MULANJIAJU",
+      "system": 1,
+      "mechanism_type": 1,
+      "name": "Chồng trụ rồi mở khe dọc sau đổi serif",
+      "video": "assets/reference-library-v4/clips/01_ML_MULANJIAJU.mp4",
+      "full_video": "assets/reference-library-v4/originals/01_SIX_INTERLOCK_CASES_FULL.mp4",
+      "clip_source_frames": [
+        1,
+        151
+      ],
+      "clip_source_pts_s": [
+        0.033333,
+        5.033333
+      ],
+      "pts_evidence": "assets/reference-library-v4/evidence/source1_pts.json",
+      "anatomy_map": [
+        "Trụ phải M và trụ đứng L tạo vùng chung; giữ hai vai nét nhận diện.",
+        "Hai nhánh V của M đổi dày–mỏng khác nhau; đáy L thành hairline có serif.",
+        "Vùng giữa mở thành hai vách đứng song song sau khi serif đã đọc rõ."
+      ],
+      "implementation_inference": [
+        "Đặt glyph đầy đủ vào registration, khóa trụ/góc chân.",
+        "Morph width và serif theo semantic sections; giữ V sắc.",
+        "Dùng miền khe cục bộ để mở khoảng âm giữa hai vách; không làm rung trụ."
+      ],
+      "uncertainty": "Ở frame mẫu, dải dọc sáng lên trên phần lớn chiều cao. Không đủ căn cứ kết luận khe được vẽ từ đỉnh xuống đáy.",
+      "risks": [
+        "Khe mọc quá sớm khi còn trượt.",
+        "Trụ bị cong hoặc hai vách không song song."
+      ],
+      "boundary_semantics": "Inclusive source-frame windows bracketing visible changes, not recovered author keyframes; sampled onset uncertainty approximately one or two native frames.",
+      "observed_phases": [
+        {
+          "label": "Đặt hai glyph Sans vào trụ chung",
+          "source_frames": [
+            39,
+            51
+          ],
+          "source_pts_s": [
+            1.3,
+            1.7
+          ]
+        },
+        {
+          "label": "Giữ cấu trúc Sans đã ghép",
+          "source_frames": [
+            51,
+            60
+          ],
+          "source_pts_s": [
+            1.7,
+            2.0
+          ]
+        },
+        {
+          "label": "Đổi serif và phân hóa nét chéo",
+          "source_frames": [
+            60,
+            74
+          ],
+          "source_pts_s": [
+            2.0,
+            2.466667
+          ]
+        },
+        {
+          "label": "Dải dọc giữa sáng lên thành khe",
+          "source_frames": [
+            78,
+            85
+          ],
+          "source_pts_s": [
+            2.6,
+            2.833333
+          ]
+        }
+      ],
+      "contact": "assets/reference-library-v4/evidence/ML1_morph_observed.jpg",
+      "metric_helper_note": "logo_lab reference sampled a CFR study clip at15fps; source frame/PTS table remains authoritative. Visual judgment is separate from motion metrics."
+    },
+    {
+      "id": "DQ",
+      "formula_id": "F44",
+      "brand": "DURGE",
+      "system": 1,
+      "mechanism_type": 1,
+      "name": "Lồng lệch tầng và phân lớp hai bụng",
+      "video": "assets/reference-library-v4/clips/02_DQ_DURGE.mp4",
+      "full_video": "assets/reference-library-v4/originals/01_SIX_INTERLOCK_CASES_FULL.mp4",
+      "clip_source_frames": [
+        151,
+        311
+      ],
+      "clip_source_pts_s": [
+        5.033333,
+        10.366667
+      ],
+      "pts_evidence": "assets/reference-library-v4/evidence/source1_pts.json",
+      "anatomy_map": [
+        "Bụng glyph trái lên trên; bụng D xuống dưới.",
+        "Hai trụ gần song song; hai khoang âm có vai riêng.",
+        "Khe tại giao cung/trụ chia rõ lớp trước–sau."
+      ],
+      "implementation_inference": [
+        "Đăng ký hai khoang riêng trước morph.",
+        "Đổi outer và inner tương ứng, giữ cổ nối.",
+        "Chỉ mở khe trong miền giao đã xác định owner."
+      ],
+      "uncertainty": "Tên chính xác của glyph thứ hai không được suy từ nhãn DQ; hình gần q/P đảo. Boolean/path gốc không thể biết từ raster.",
+      "risks": [
+        "Hai khoang sập thành mảng đen.",
+        "Cắt khe xuyên mất nét chính."
+      ],
+      "boundary_semantics": "Inclusive source-frame windows bracketing visible changes, not recovered author keyframes; sampled onset uncertainty approximately one or two native frames.",
+      "observed_phases": [
+        {
+          "label": "D xuống-phải, glyph q/P ngược lên-trái",
+          "source_frames": [
+            190,
+            203
+          ],
+          "source_pts_s": [
+            6.333333,
+            6.766667
+          ]
+        },
+        {
+          "label": "Giữ khung Sans hai tầng",
+          "source_frames": [
+            203,
+            223
+          ],
+          "source_pts_s": [
+            6.766667,
+            7.433333
+          ]
+        },
+        {
+          "label": "Đổi tương phản và mở giao điểm",
+          "source_frames": [
+            223,
+            236
+          ],
+          "source_pts_s": [
+            7.433333,
+            7.866667
+          ]
+        }
+      ],
+      "contact": "assets/reference-library-v4/evidence/DQ_morph_observed.jpg",
+      "metric_helper_note": "logo_lab reference sampled a CFR study clip at15fps; source frame/PTS table remains authoritative. Visual judgment is separate from motion metrics."
+    },
+    {
+      "id": "SJ",
+      "formula_id": "F45",
+      "brand": "ZIMA BLUE",
+      "system": 1,
+      "mechanism_type": 1,
+      "name": "Móc J thành vòng ôm S",
+      "video": "assets/reference-library-v4/clips/03_SJ_ZIMA_BLUE.mp4",
+      "full_video": "assets/reference-library-v4/originals/01_SIX_INTERLOCK_CASES_FULL.mp4",
+      "clip_source_frames": [
+        386,
+        536
+      ],
+      "clip_source_pts_s": [
+        12.866667,
+        17.866667
+      ],
+      "pts_evidence": "assets/reference-library-v4/evidence/source1_pts.json",
+      "anatomy_map": [
+        "Eo S là trục chéo chính, không đổi thành khe đứt.",
+        "Móc J thành vòng ngoài dưới; có đầu trên riêng.",
+        "Dải trắng giữa hai cung đáy giữ độ thoáng."
+      ],
+      "implementation_inference": [
+        "Khóa eo S và đáy hai vòng.",
+        "Morph tim móc J và width theo độ dài cung.",
+        "Giao điểm cần owner ổn định khi hai vòng tách."
+      ],
+      "uncertainty": "Không suy cùng tâm toán học tuyệt đối từ hai cung nhìn gần đồng tâm.",
+      "risks": [
+        "Gãy eo S.",
+        "Cung đáy dính chập khi thu lockup."
+      ],
+      "boundary_semantics": "Inclusive source-frame windows bracketing visible changes, not recovered author keyframes; sampled onset uncertainty approximately one or two native frames.",
+      "observed_phases": [
+        {
+          "label": "Ghép Sans lệch trục dọc",
+          "source_frames": [
+            424,
+            435
+          ],
+          "source_pts_s": [
+            14.133333,
+            14.5
+          ]
+        },
+        {
+          "label": "Giữ bố cục Sans",
+          "source_frames": [
+            435,
+            447
+          ],
+          "source_pts_s": [
+            14.5,
+            14.9
+          ]
+        },
+        {
+          "label": "Vuốt S và kéo vòng J",
+          "source_frames": [
+            447,
+            458
+          ],
+          "source_pts_s": [
+            14.9,
+            15.266667
+          ]
+        }
+      ],
+      "contact": "assets/reference-library-v4/evidence/SJ_morph_observed.jpg",
+      "metric_helper_note": "logo_lab reference sampled a CFR study clip at15fps; source frame/PTS table remains authoritative. Visual judgment is separate from motion metrics."
+    },
+    {
+      "id": "QX",
+      "formula_id": "F46",
+      "brand": "QIAO XIANG",
+      "system": 1,
+      "mechanism_type": 1,
+      "name": "Vòng Q ôm X, serif đỉnh và đuôi sóng",
+      "video": "assets/reference-library-v4/clips/04_QX_QIAO_XIANG.mp4",
+      "full_video": "assets/reference-library-v4/originals/01_SIX_INTERLOCK_CASES_FULL.mp4",
+      "clip_source_frames": [
+        536,
+        691
+      ],
+      "clip_source_pts_s": [
+        17.866667,
+        23.033333
+      ],
+      "pts_evidence": "assets/reference-library-v4/evidence/source1_pts.json",
+      "anatomy_map": [
+        "Outer/inner Q có correspondence riêng.",
+        "Hai nhánh X có width khác nhau, cùng nút giao.",
+        "Đuôi Q kéo thành sóng phía dưới-phải."
+      ],
+      "implementation_inference": [
+        "Khóa vòng và nút giao trước đổi width.",
+        "Giữ một nhánh chéo làm lực chính, nhánh kia rút hairline.",
+        "Uốn đuôi từ đúng đầu Q; kiểm tất cả miền âm của target."
+      ],
+      "uncertainty": "Số miền âm có thể thay đổi theo topology đích; không ép mọi frame giữ một số lỗ chung.",
+      "risks": [
+        "Bệt đen tại nút X.",
+        "Đuôi sóng mọc rời."
+      ],
+      "boundary_semantics": "Inclusive source-frame windows bracketing visible changes, not recovered author keyframes; sampled onset uncertainty approximately one or two native frames.",
+      "observed_phases": [
+        {
+          "label": "Đặt X trong vòng Q",
+          "source_frames": [
+            576,
+            585
+          ],
+          "source_pts_s": [
+            19.2,
+            19.5
+          ]
+        },
+        {
+          "label": "Giữ cấu trúc giao Sans",
+          "source_frames": [
+            585,
+            606
+          ],
+          "source_pts_s": [
+            19.5,
+            20.2
+          ]
+        },
+        {
+          "label": "Mở serif, phân hóa chéo và uốn đuôi",
+          "source_frames": [
+            606,
+            621
+          ],
+          "source_pts_s": [
+            20.2,
+            20.7
+          ]
+        }
+      ],
+      "contact": "assets/reference-library-v4/evidence/QX_morph_observed.jpg",
+      "metric_helper_note": "logo_lab reference sampled a CFR study clip at15fps; source frame/PTS table remains authoritative. Visual judgment is separate from motion metrics."
+    },
+    {
+      "id": "CJ",
+      "formula_id": "F47",
+      "brand": "XJJIE BEAUTY",
+      "system": 1,
+      "mechanism_type": 1,
+      "name": "Ghép vòng chéo và tạo terminal giọt nước",
+      "video": "assets/reference-library-v4/clips/05_CJ_XJJIE_BEAUTY.mp4",
+      "full_video": "assets/reference-library-v4/originals/01_SIX_INTERLOCK_CASES_FULL.mp4",
+      "clip_source_frames": [
+        706,
+        856
+      ],
+      "clip_source_pts_s": [
+        23.533333,
+        28.533333
+      ],
+      "pts_evidence": "assets/reference-library-v4/evidence/source1_pts.json",
+      "anatomy_map": [
+        "Lưng trái C giữ dày; hai đầu C có cổ mảnh và bầu giọt.",
+        "J ôm đáy và dựng thanh trên dưới terminal C."
+      ],
+      "implementation_inference": [
+        "Đặt hai móc trước khi vuốt nét.",
+        "Tạo terminal bằng tim/cổ/width liên tục.",
+        "Cho hai terminal có offset tiến độ nếu bám mẫu, giữ tangent G1."
+      ],
+      "uncertainty": "Hai terminal không hoàn tất đồng thời: terminal dưới còn đổi sau khi giọt trên đã rõ.",
+      "risks": [
+        "Giọt bị chắp như hình tròn rời.",
+        "Cổ nối gãy hoặc tự giao."
+      ],
+      "boundary_semantics": "Inclusive source-frame windows bracketing visible changes, not recovered author keyframes; sampled onset uncertainty approximately one or two native frames.",
+      "observed_phases": [
+        {
+          "label": "Ghép C/J lệch chéo",
+          "source_frames": [
+            744,
+            755
+          ],
+          "source_pts_s": [
+            24.8,
+            25.166667
+          ]
+        },
+        {
+          "label": "Giữ Sans đã ghép",
+          "source_frames": [
+            755,
+            767
+          ],
+          "source_pts_s": [
+            25.166667,
+            25.566667
+          ]
+        },
+        {
+          "label": "Vuốt cung và tạo terminal trên",
+          "source_frames": [
+            767,
+            779
+          ],
+          "source_pts_s": [
+            25.566667,
+            25.966667
+          ]
+        },
+        {
+          "label": "Terminal dưới hoàn thiện muộn hơn",
+          "source_frames": [
+            776,
+            792
+          ],
+          "source_pts_s": [
+            25.866667,
+            26.4
+          ]
+        }
+      ],
+      "contact": "assets/reference-library-v4/evidence/CJ_morph_observed.jpg",
+      "metric_helper_note": "logo_lab reference sampled a CFR study clip at15fps; source frame/PTS table remains authoritative. Visual judgment is separate from motion metrics."
+    },
+    {
+      "id": "CR",
+      "formula_id": "F48",
+      "brand": "CARINO",
+      "system": 1,
+      "mechanism_type": 1,
+      "name": "C ôm trụ R và chuyển italic có khe",
+      "video": "assets/reference-library-v4/clips/06_CR_CARINO.mp4",
+      "full_video": "assets/reference-library-v4/originals/01_SIX_INTERLOCK_CASES_FULL.mp4",
+      "clip_source_frames": [
+        856,
+        1021
+      ],
+      "clip_source_pts_s": [
+        28.533333,
+        34.033333
+      ],
+      "pts_evidence": "assets/reference-library-v4/evidence/source1_pts.json",
+      "anatomy_map": [
+        "C có hai đầu mở, giữ quan hệ với trụ R.",
+        "Trụ R, bowl và chân xiên có vai riêng.",
+        "Khe quanh giao cung/trụ phải còn đọc được ở cỡ nhỏ."
+      ],
+      "implementation_inference": [
+        "Một parent skew cho độ nghiêng chung.",
+        "Morph bowl/leg và serif từ các nút nguồn.",
+        "Boolean giao cục bộ theo target, không xóa trụ."
+      ],
+      "uncertainty": "Video raster không chứng minh phần mềm gốc đã dùng skew hay sửa path trực tiếp.",
+      "risks": [
+        "C và R nghiêng khác góc.",
+        "Khe biến mất lúc thu."
+      ],
+      "boundary_semantics": "Inclusive source-frame windows bracketing visible changes, not recovered author keyframes; sampled onset uncertainty approximately one or two native frames.",
+      "observed_phases": [
+        {
+          "label": "Ghép C vào trụ R",
+          "source_frames": [
+            904,
+            914
+          ],
+          "source_pts_s": [
+            30.133333,
+            30.466667
+          ]
+        },
+        {
+          "label": "Giữ khung Sans",
+          "source_frames": [
+            914,
+            930
+          ],
+          "source_pts_s": [
+            30.466667,
+            31.0
+          ]
+        },
+        {
+          "label": "Nghiêng, đổi serif và mở giao",
+          "source_frames": [
+            930,
+            942
+          ],
+          "source_pts_s": [
+            31.0,
+            31.4
+          ]
+        }
+      ],
+      "contact": "assets/reference-library-v4/evidence/CR_morph_observed.jpg",
+      "metric_helper_note": "logo_lab reference sampled a CFR study clip at15fps; source frame/PTS table remains authoritative. Visual judgment is separate from motion metrics."
+    },
+    {
+      "id": "TR",
+      "formula_id": "F49",
+      "brand": "TRUE-N",
+      "system": 2,
+      "mechanism_type": 2,
+      "name": "Chập trụ cùng đổi serif rồi mở băng cổ",
+      "video": "assets/reference-library-v4/clips/09_TR_TRUE-N.mp4",
+      "full_video": "assets/reference-library-v4/originals/04_OFFSET_REDUCTION_CASES_FULL.mp4",
+      "clip_source_frames": [
+        71,
+        246
+      ],
+      "clip_source_pts_s": [
+        2.366667,
+        8.2
+      ],
+      "pts_evidence": "assets/reference-library-v4/evidence/source2_pts.json",
+      "anatomy_map": [
+        "Trụ T và trụ R chập thành vai chung.",
+        "Thanh T gắn bên trái phần trên thân.",
+        "Băng cổ tách đỉnh R với thanh T; bowl và chân R giữ liên tục."
+      ],
+      "implementation_inference": [
+        "Một progress liên kết translation, width và serif.",
+        "Khóa pose thân chung trước khi mở cổ.",
+        "Thực hiện khoảng âm bằng miền cổ có biên theo artwork; opacity cục bộ có thể tái tạo mẫu nếu được phép."
+      ],
+      "uncertainty": "Frame 5.567–5.933s cho thấy băng toàn bề rộng sáng dần. Không xác nhận wipe trái→phải như brief. Wordmark lọt hốc dưới-phải là đặc điểm lockup, không mặc định cho logo khác.",
+      "risks": [
+        "Mất đầu trụ R.",
+        "Khe bị lệch do hai trụ còn di chuyển."
+      ],
+      "boundary_semantics": "Inclusive source-frame windows bracketing visible changes, not recovered author keyframes; sampled onset uncertainty approximately one or two native frames.",
+      "observed_phases": [
+        {
+          "label": "Trượt chập và đổi serif cùng lúc",
+          "source_frames": [
+            149,
+            161
+          ],
+          "source_pts_s": [
+            4.966667,
+            5.366667
+          ]
+        },
+        {
+          "label": "Băng ngang cổ sáng dần thành khe",
+          "source_frames": [
+            167,
+            179
+          ],
+          "source_pts_s": [
+            5.566667,
+            5.966667
+          ]
+        }
+      ],
+      "contact": "assets/reference-library-v4/evidence/TR_morph_observed.jpg",
+      "metric_helper_note": "logo_lab reference sampled a CFR study clip at15fps; source frame/PTS table remains authoritative. Visual judgment is separate from motion metrics."
+    },
+    {
+      "id": "SX",
+      "formula_id": "F50",
+      "brand": "SEADR XUED",
+      "system": 2,
+      "mechanism_type": 2,
+      "name": "Cung S kiêm nhánh X, rút nhánh thừa trong khi ghép",
+      "video": "assets/reference-library-v4/clips/10_SX_SEADR_XUED.mp4",
+      "full_video": "assets/reference-library-v4/originals/04_OFFSET_REDUCTION_CASES_FULL.mp4",
+      "clip_source_frames": [
+        246,
+        426
+      ],
+      "clip_source_pts_s": [
+        8.2,
+        14.2
+      ],
+      "pts_evidence": "assets/reference-library-v4/evidence/source2_pts.json",
+      "anatomy_map": [
+        "Cung dưới S cung cấp vai dưới-trái cho cụm đọc X.",
+        "Nhánh chéo chính X và đầu trên phải vẫn có nguồn rõ.",
+        "Khe mảnh cạnh lưng S chia vai hai chữ."
+      ],
+      "implementation_inference": [
+        "Gán owner vùng cung dùng chung trước.",
+        "Co prefix/chiều dài nhánh thừa về nút giao với q cục bộ.",
+        "Cho co nhánh và merge chồng thời gian; không thêm một hold giả."
+      ],
+      "uncertainty": "Rút nhánh đã bắt đầu khi merge/đổi nét đang diễn ra; không phải hai pha tách rời hoàn toàn.",
+      "risks": [
+        "Nhánh biến mất bằng fade cả X.",
+        "Lưng S phình để che thiếu mapping."
+      ],
+      "boundary_semantics": "Inclusive source-frame windows bracketing visible changes, not recovered author keyframes; sampled onset uncertainty approximately one or two native frames.",
+      "observed_phases": [
+        {
+          "label": "Vừa chập vừa vuốt serif",
+          "source_frames": [
+            330,
+            340
+          ],
+          "source_pts_s": [
+            11.0,
+            11.333333
+          ]
+        },
+        {
+          "label": "Nhánh dưới-trái X ngắn dần, chồng thời gian ghép",
+          "source_frames": [
+            333,
+            343
+          ],
+          "source_pts_s": [
+            11.1,
+            11.433333
+          ]
+        }
+      ],
+      "contact": "assets/reference-library-v4/evidence/SX_morph_observed.jpg",
+      "metric_helper_note": "logo_lab reference sampled a CFR study clip at15fps; source frame/PTS table remains authoritative. Visual judgment is separate from motion metrics."
+    },
+    {
+      "id": "AR",
+      "formula_id": "F51",
+      "brand": "AEON RCO",
+      "system": 2,
+      "mechanism_type": 3,
+      "name": "Tách A, ghép thân nghiêng rồi mọc hairline thay thế",
+      "video": "assets/reference-library-v4/clips/11_AR_AEON_RCO.mp4",
+      "full_video": "assets/reference-library-v4/originals/04_OFFSET_REDUCTION_CASES_FULL.mp4",
+      "clip_source_frames": [
+        496,
+        676
+      ],
+      "clip_source_pts_s": [
+        16.533333,
+        22.533333
+      ],
+      "pts_evidence": "assets/reference-library-v4/evidence/source2_pts.json",
+      "anatomy_map": [
+        "Chân phải A có quan hệ với trụ nghiêng chung.",
+        "Phần trái A/thanh ngang cũ được nhường khỏi sân.",
+        "Cung mảnh mới nối từ eo về chân trái; bowl/leg R không bị thay bằng A."
+      ],
+      "implementation_inference": [
+        "Tách layer/section cho phần A rời và thân chung.",
+        "Cho phần rời exit theo đường được chọn; không tự giả định phải scale nhỏ.",
+        "Hold lõi R đã ổn định rồi reveal cung theo arc-length từ eo xuống chân."
+      ],
+      "uncertainty": "Trong mẫu phần trái A đi vượt mép trái. Không có bằng chứng nó chỉ thu ngắn/tan biến tại chỗ như mô tả brief.",
+      "risks": [
+        "Hairline xuất hiện trước khi lõi đứng vững.",
+        "Đầu cung mọc rời khỏi eo."
+      ],
+      "boundary_semantics": "Inclusive source-frame windows bracketing visible changes, not recovered author keyframes; sampled onset uncertainty approximately one or two native frames.",
+      "observed_phases": [
+        {
+          "label": "Phần trái A tách và đi ra phía trái",
+          "source_frames": [
+            578,
+            588
+          ],
+          "source_pts_s": [
+            19.266667,
+            19.6
+          ]
+        },
+        {
+          "label": "Chân phải A ghép cùng trụ R nghiêng",
+          "source_frames": [
+            580,
+            588
+          ],
+          "source_pts_s": [
+            19.333333,
+            19.6
+          ]
+        },
+        {
+          "label": "Đọc lõi R nghiêng sạch",
+          "source_frames": [
+            588,
+            593
+          ],
+          "source_pts_s": [
+            19.6,
+            19.766667
+          ]
+        },
+        {
+          "label": "Hairline mọc từ eo ra trái-xuống",
+          "source_frames": [
+            594,
+            608
+          ],
+          "source_pts_s": [
+            19.8,
+            20.266667
+          ]
+        }
+      ],
+      "contact": "assets/reference-library-v4/evidence/AR_morph_observed.jpg",
+      "metric_helper_note": "logo_lab reference sampled a CFR study clip at15fps; source frame/PTS table remains authoritative. Visual judgment is separate from motion metrics."
+    },
+    {
+      "id": "SG",
+      "formula_id": "F52",
+      "brand": "SLIR GOEIK",
+      "system": 2,
+      "mechanism_type": 2,
+      "name": "Lệch tầng cùng tạo hai dải sóng và khe trong",
+      "video": "assets/reference-library-v4/clips/12_SG_SLIR_GOEIK.mp4",
+      "full_video": "assets/reference-library-v4/originals/04_OFFSET_REDUCTION_CASES_FULL.mp4",
+      "clip_source_frames": [
+        676,
+        861
+      ],
+      "clip_source_pts_s": [
+        22.533333,
+        28.7
+      ],
+      "pts_evidence": "assets/reference-library-v4/evidence/source2_pts.json",
+      "anatomy_map": [
+        "G là tầng trên, S xuống dưới với hai thân chéo song hành.",
+        "Vòm trên G và vòm dưới S rút mảnh.",
+        "Đầu trong tạo dải trắng dạng S giữa hai dải đậm."
+      ],
+      "implementation_inference": [
+        "Morph hai tim sóng và width liên kết.",
+        "Giữ riêng hai đầu taper và corridor trắng.",
+        "Cleanup cục bộ đi cùng đoạn cuối morph; không buộc một pha xóa độc lập nếu mẫu không đọc ra."
+      ],
+      "uncertainty": "Tách riêng cleanup khỏi morph chỉ là mô hình triển khai; raster chưa chứng minh đây là hai thao tác độc lập.",
+      "risks": [
+        "Hai dải đậm dính thành một cục.",
+        "Khoảng trắng chạm 0 ở eo."
+      ],
+      "boundary_semantics": "Inclusive source-frame windows bracketing visible changes, not recovered author keyframes; sampled onset uncertainty approximately one or two native frames.",
+      "observed_phases": [
+        {
+          "label": "Dịch lệch và đổi width/cung đồng thời",
+          "source_frames": [
+            764,
+            775
+          ],
+          "source_pts_s": [
+            25.466667,
+            25.833333
+          ]
+        },
+        {
+          "label": "Hoàn thiện đầu trong và dải trắng",
+          "source_frames": [
+            774,
+            783
+          ],
+          "source_pts_s": [
+            25.8,
+            26.1
+          ]
+        }
+      ],
+      "contact": "assets/reference-library-v4/evidence/SG_morph_observed.jpg",
+      "metric_helper_note": "logo_lab reference sampled a CFR study clip at15fps; source frame/PTS table remains authoritative. Visual judgment is separate from motion metrics."
+    },
+    {
+      "id": "ML2",
+      "formula_id": "F53",
+      "brand": "MCARVEY LEYAH",
+      "system": 2,
+      "mechanism_type": 2,
+      "name": "Chập trụ và lược M trái, sau đó kéo khung hairline",
+      "video": "assets/reference-library-v4/clips/13_ML2_MCARVEY_LEYAH.mp4",
+      "full_video": "assets/reference-library-v4/originals/04_OFFSET_REDUCTION_CASES_FULL.mp4",
+      "clip_source_frames": [
+        861,
+        1036
+      ],
+      "clip_source_pts_s": [
+        28.7,
+        34.533333
+      ],
+      "pts_evidence": "assets/reference-library-v4/evidence/source2_pts.json",
+      "anatomy_map": [
+        "Trụ phải M chia vai cùng trụ L.",
+        "Trụ trái M còn một chân serif ngắn làm neo.",
+        "Nét chéo M giữ nhận diện; đường khung sinh từ chân trái còn lại."
+      ],
+      "implementation_inference": [
+        "Giữ cùng timeline cho chập trụ và phần M rút.",
+        "Co chiều dài trụ trái về chân, bảo toàn mẩu serif mục tiêu.",
+        "Sau khi lõi ổn định mới vẽ hairline; chỉ đặt wordmark dưới khung khi artwork đích có bố cục đó."
+      ],
+      "uncertainty": "Rút trụ trái chồng thời gian với merge; không được ép thành chỉ xảy ra sau khi mọi trụ đã dừng.",
+      "risks": [
+        "Xóa cả chân neo M.",
+        "Đường khung nhảy sẵn toàn chiều dài."
+      ],
+      "boundary_semantics": "Inclusive source-frame windows bracketing visible changes, not recovered author keyframes; sampled onset uncertainty approximately one or two native frames.",
+      "observed_phases": [
+        {
+          "label": "Ghép trụ và đổi serif",
+          "source_frames": [
+            955,
+            964
+          ],
+          "source_pts_s": [
+            31.833333,
+            32.133333
+          ]
+        },
+        {
+          "label": "Trụ trái M rút trong cùng cửa sổ ghép",
+          "source_frames": [
+            958,
+            965
+          ],
+          "source_pts_s": [
+            31.933333,
+            32.166667
+          ]
+        },
+        {
+          "label": "Hairline từ chân trái mở sang trái",
+          "source_frames": [
+            974,
+            987
+          ],
+          "source_pts_s": [
+            32.466667,
+            32.9
+          ]
+        }
+      ],
+      "contact": "assets/reference-library-v4/evidence/ML2_morph_observed.jpg",
+      "metric_helper_note": "logo_lab reference sampled a CFR study clip at15fps; source frame/PTS table remains authoritative. Visual judgment is separate from motion metrics."
+    },
+    {
+      "id": "WD",
+      "formula_id": "F54",
+      "brand": "WAKE&DRUNK",
+      "system": 2,
+      "mechanism_type": 4,
+      "name": "Mở khe chéo trước, rồi duỗi D thành góc sắc",
+      "video": "assets/reference-library-v4/clips/14_WD_WAKE&DRUNK.mp4",
+      "full_video": "assets/reference-library-v4/originals/04_OFFSET_REDUCTION_CASES_FULL.mp4",
+      "clip_source_frames": [
+        1036,
+        1226
+      ],
+      "clip_source_pts_s": [
+        34.533333,
+        40.866667
+      ],
+      "pts_evidence": "assets/reference-library-v4/evidence/source2_pts.json",
+      "anatomy_map": [
+        "Các nhánh W tách theo mặt vát mục tiêu.",
+        "Trụ và bowl D chia tại khe có định hướng.",
+        "Bowl D và counter trở thành cạnh/tam giác cùng góc với W."
+      ],
+      "implementation_inference": [
+        "Định nghĩa topology phân mảnh có chủ đích và vai từng mảnh.",
+        "Đồng bộ translation với đổi cung ra cạnh; giữ corner landmarks.",
+        "Khóa hai mặt khe theo cùng slope và kiểm counter tam giác."
+      ],
+      "uncertainty": "Khe đã thấy khoảng37.600s, sớm hơn mốc37.83s của brief. Không thêm mảnh chỉ để che giao.",
+      "risks": [
+        "Mảnh rời không có ancestry.",
+        "Bụng D thành blob trước khi ra tam giác."
+      ],
+      "boundary_semantics": "Inclusive source-frame windows bracketing visible changes, not recovered author keyframes; sampled onset uncertainty approximately one or two native frames.",
+      "observed_phases": [
+        {
+          "label": "Khe chéo bắt đầu ở W và cổ D",
+          "source_frames": [
+            1127,
+            1136
+          ],
+          "source_pts_s": [
+            37.566667,
+            37.866667
+          ]
+        },
+        {
+          "label": "Trượt ghép đồng thời duỗi cung thành tam giác",
+          "source_frames": [
+            1136,
+            1148
+          ],
+          "source_pts_s": [
+            37.866667,
+            38.266667
+          ]
+        }
+      ],
+      "contact": "assets/reference-library-v4/evidence/WD_morph_observed.jpg",
+      "metric_helper_note": "logo_lab reference sampled a CFR study clip at15fps; source frame/PTS table remains authoritative. Visual judgment is separate from motion metrics."
+    },
+    {
+      "id": "AROFDIEM",
+      "formula_id": "F55",
+      "brand": "AROFDIEM",
+      "system": 3,
+      "mechanism_type": 5,
+      "name": "Rút về lõi P, thêm vòng rồi đan một nét kiêm hai chữ",
+      "video": "assets/reference-library-v4/clips/07_AROFDIEM.mp4",
+      "full_video": "assets/reference-library-v4/originals/02_AROFDIEM_FULL.mp4",
+      "clip_source_frames": [
+        0,
+        288
+      ],
+      "clip_source_pts_s": [
+        0.0,
+        4.8
+      ],
+      "pts_evidence": "assets/reference-library-v4/evidence/source3_pts.json",
+      "anatomy_map": [
+        "Trụ/bowl R trở thành P lõi; chân R có pha rút riêng.",
+        "Chi tiết o— neo giữa thân P.",
+        "Vòm A tiếp tục thành chân R; một strand có hai vai đọc."
+      ],
+      "implementation_inference": [
+        "Làm sạch glyph lõi trước khi thêm trang trí.",
+        "Vẽ ornament từ nút gắn theo arc-length.",
+        "Reveal strand liên tục qua nút giao với ownership rõ."
+      ],
+      "uncertainty": "Đây là mẫu dự án đã có trên máy, không chứng minh tác giả các video khác dùng cùng engine/path.",
+      "risks": [
+        "Lõi P còn stump chân R.",
+        "Nét vòm/leg đan bệt tại nút chung."
+      ],
+      "boundary_semantics": "Inclusive source-frame windows bracketing visible changes, not recovered author keyframes; sampled onset uncertainty approximately one or two native frames.",
+      "observed_phases": [
+        {
+          "label": "A nhường sân",
+          "source_frames": [
+            36,
+            49
+          ],
+          "source_pts_s": [
+            0.6,
+            0.816667
+          ]
+        },
+        {
+          "label": "R rút chân thành P",
+          "source_frames": [
+            48,
+            70
+          ],
+          "source_pts_s": [
+            0.8,
+            1.166667
+          ]
+        },
+        {
+          "label": "Giữ P lõi",
+          "source_frames": [
+            70,
+            84
+          ],
+          "source_pts_s": [
+            1.166667,
+            1.4
+          ]
+        },
+        {
+          "label": "P đổi serif thư pháp",
+          "source_frames": [
+            84,
+            109
+          ],
+          "source_pts_s": [
+            1.4,
+            1.816667
+          ]
+        },
+        {
+          "label": "Thanh mảnh và vòng hở bên trái",
+          "source_frames": [
+            114,
+            145
+          ],
+          "source_pts_s": [
+            1.9,
+            2.416667
+          ]
+        },
+        {
+          "label": "Vòm A đi xuyên lõi, kiêm chân R",
+          "source_frames": [
+            150,
+            181
+          ],
+          "source_pts_s": [
+            2.5,
+            3.016667
+          ]
+        }
+      ],
+      "contact": "assets/reference-library-v4/evidence/AROFDIEM_morph_observed.jpg",
+      "metric_helper_note": "logo_lab reference sampled a CFR study clip at15fps; source frame/PTS table remains authoritative. Visual judgment is separate from motion metrics."
+    },
+    {
+      "id": "e",
+      "formula_id": "F56",
+      "brand": "Energy loop",
+      "system": 4,
+      "source_key": 5,
+      "mechanism_type": 6,
+      "name": "Mở e thành vòng có mỏ rồi chia nan xuyên tâm",
+      "detail_reveal": "radial_gap_coverage",
+      "video": "assets/reference-library-v5/clips/15_e_ENERGY_LOOP.mp4",
+      "full_video": "assets/reference-library-v5/originals/05_SINGLE_GLYPH_CASES_FULL.mp4",
+      "clip_source_frames": [
+        80,
+        240
+      ],
+      "clip_source_pts_s": [
+        2.666667,
+        8.0
+      ],
+      "pts_evidence": "assets/reference-library-v5/evidence/source5_pts.json",
+      "anatomy_map": [
+        "Thanh ngang e → mỏ nhọn chĩa vào tâm vòng C.",
+        "Thân cong e → dải vòng có các khe âm xuyên tâm; nan giữ profile theo artwork."
+      ],
+      "implementation_inference": [
+        "Fit e và vòng đích bằng outer/inner landmarks riêng; map thanh ngang vào mỏ, giữ khoảng mở ở họng.",
+        "Tạo các miền khe âm theo đúng artwork rồi tăng độ mở/coverage trong cửa sổ riêng; bảo vệ đầu nan hướng tâm.",
+        "Chỉ áp màu đích sau cấu trúc; không giả định mọi nan là một module quay giống hệt nhau."
+      ],
+      "uncertainty": "Video cho thấy khe xuất hiện quanh vòng; không khôi phục được boolean/mask gốc, số nan chính xác hoặc các nan có đồng dạng hoàn toàn. Không biến con số gần 30 trong brief thành hằng số.",
+      "risks": [
+        "Khe quá nông làm nan dính thành vòng",
+        "Mỏ tâm đổi owner hoặc nhảy vị trí",
+        "Dùng clone radial trước khi kiểm profile từng nan"
+      ],
+      "contact": "assets/reference-library-v5/evidence/e_morph_observed.jpg",
+      "boundary_semantics": "Inclusive source-frame windows bracket observed states, not recovered author keyframes. Onset uncertainty approximately one or two native frames.",
+      "observed_phases": [
+        {
+          "label": "Thanh ngang tách, nghiêng thành mỏ tâm; thân mở tròn",
+          "source_frames": [
+            108,
+            126
+          ],
+          "source_pts_s": [
+            3.6,
+            4.2
+          ]
+        },
+        {
+          "label": "Các khe xuyên tâm hiện dần, tách vòng thành nan",
+          "source_frames": [
+            129,
+            145
+          ],
+          "source_pts_s": [
+            4.3,
+            4.833333
+          ]
+        },
+        {
+          "label": "Màu gradient thay lớp đen sau khi cấu trúc nan rõ",
+          "source_frames": [
+            149,
+            166
+          ],
+          "source_pts_s": [
+            4.966667,
+            5.533333
+          ]
+        }
+      ],
+      "metric_helper_note": "15fps helper on a native30fps CFR scene supports metrics only; source frame/PTS table is authoritative and visual review decides appearance."
+    },
+    {
+      "id": "H1",
+      "formula_id": "F57",
+      "brand": "HOST SYSTEMS",
+      "system": 4,
+      "source_key": 5,
+      "mechanism_type": 7,
+      "name": "Bẻ bridge H thành mái rồi thêm node và rãnh mạch",
+      "detail_reveal": "overlapping_nodes_and_circuit",
+      "video": "assets/reference-library-v5/clips/16_H1_HOST_SYSTEMS.mp4",
+      "full_video": "assets/reference-library-v5/originals/05_SINGLE_GLYPH_CASES_FULL.mp4",
+      "clip_source_frames": [
+        240,
+        400
+      ],
+      "clip_source_pts_s": [
+        8.0,
+        13.333333
+      ],
+      "pts_evidence": "assets/reference-library-v5/evidence/source5_pts.json",
+      "anatomy_map": [
+        "Hai trụ H → hai cột kiến trúc có serif.",
+        "Bridge giữa → mái ^ còn nối hai trụ.",
+        "Node tròn và rãnh trắng → chi tiết mạch có tâm và đường trục khớp nhau."
+      ],
+      "implementation_inference": [
+        "Map bridge bằng hai nhánh mái nối vào điểm trên trụ đang biến hình; dùng chung landmark tại nút.",
+        "Gán tâm node vào đường mạch; reveal theo nhánh xiên/dọc với cửa sổ overlap như mẫu.",
+        "Rãnh cần miền âm/alpha thật nếu đầu ra yêu cầu trong suốt; màu hai tông chỉ theo artwork mới."
+      ],
+      "uncertainty": "Node đã xuất hiện khoảng 9.8s, sớm hơn brief; node và rãnh chồng thời gian. Raster trắng không chứng minh tác giả dùng path âm hay lớp trắng. Màu/thu icon bắt đầu khoảng 11.3s, không ép đúng 11.0s.",
+      "risks": [
+        "Mái rời trụ khi nâng bridge",
+        "Node lệch tâm rãnh",
+        "Dùng cơ chế hoa văn H2 chỉ vì cùng chữ H"
+      ],
+      "contact": "assets/reference-library-v5/evidence/H1_morph_observed.jpg",
+      "boundary_semantics": "Inclusive source-frame windows bracket observed states, not recovered author keyframes. Onset uncertainty approximately one or two native frames.",
+      "observed_phases": [
+        {
+          "label": "Bridge nâng thành mái; hai trụ có chân serif kiến trúc",
+          "source_frames": [
+            269,
+            288
+          ],
+          "source_pts_s": [
+            8.966667,
+            9.6
+          ]
+        },
+        {
+          "label": "Node mái và node trụ trái lần lượt hiện",
+          "source_frames": [
+            293,
+            304
+          ],
+          "source_pts_s": [
+            9.766667,
+            10.133333
+          ]
+        },
+        {
+          "label": "Rãnh xiên và dọc xuất hiện, có overlap với node",
+          "source_frames": [
+            300,
+            328
+          ],
+          "source_pts_s": [
+            10.0,
+            10.933333
+          ]
+        },
+        {
+          "label": "Tô màu và thu icon vào lockup",
+          "source_frames": [
+            338,
+            351
+          ],
+          "source_pts_s": [
+            11.266667,
+            11.7
+          ]
+        }
+      ],
+      "metric_helper_note": "15fps helper on a native30fps CFR scene supports metrics only; source frame/PTS table is authoritative and visual review decides appearance."
+    },
+    {
+      "id": "M",
+      "formula_id": "F58",
+      "brand": "EMOULI",
+      "system": 4,
+      "source_key": 5,
+      "mechanism_type": 6,
+      "name": "Lộ viền M rồi uốn khung và hiện mặt dây tâm",
+      "detail_reveal": "whole_pendant_coverage",
+      "video": "assets/reference-library-v5/clips/17_M_EMOULI.mp4",
+      "full_video": "assets/reference-library-v5/originals/05_SINGLE_GLYPH_CASES_FULL.mp4",
+      "clip_source_frames": [
+        465,
+        645
+      ],
+      "clip_source_pts_s": [
+        15.5,
+        21.5
+      ],
+      "pts_evidence": "assets/reference-library-v5/evidence/source5_pts.json",
+      "anatomy_map": [
+        "Vùng trong nét M đặc → vùng được rút coverage để lộ outline.",
+        "Hai chân ngoài và V giữa → khung đối xứng dạng vương miện/cánh.",
+        "Nút V giữa → điểm treo vòng giọt nước hoàn chỉnh."
+      ],
+      "implementation_inference": [
+        "Tách outline đích và coverage vùng ruột; hạ coverage ruột đồng đều để khớp quan sát, không mặc định wipe trong→ngoài.",
+        "Map cặp trái/phải bằng các landmarks đối xứng; kiểm width theo pháp tuyến tại góc và đoạn cong.",
+        "Dựng vòng pendant hoàn chỉnh bám nút V rồi tăng coverage cục bộ như clip; chỉ dùng draw-prefix nếu concept mới yêu cầu khác."
+      ],
+      "uncertainty": "F542–555 cho thấy toàn vòng giọt nước nhạt rồi đậm, không chứng minh vòng nở từ một chấm xuống dưới. Không đo được độ dày nét bằng nhau tuyệt đối ở mọi frame từ raster nén.",
+      "risks": [
+        "Ép pendant thành draw-on không giống mẫu",
+        "Góc M phình khi chuyển outline",
+        "Giao điểm V bệt hoặc pendant hở cổ"
+      ],
+      "contact": "assets/reference-library-v5/evidence/M_morph_observed.jpg",
+      "boundary_semantics": "Inclusive source-frame windows bracket observed states, not recovered author keyframes. Onset uncertainty approximately one or two native frames.",
+      "observed_phases": [
+        {
+          "label": "Lòng đặc sáng đều, khung viền đen còn lại",
+          "source_frames": [
+            488,
+            500
+          ],
+          "source_pts_s": [
+            16.266667,
+            16.666667
+          ]
+        },
+        {
+          "label": "Giữ dáng M viền để đọc cấu trúc",
+          "source_frames": [
+            500,
+            516
+          ],
+          "source_pts_s": [
+            16.666667,
+            17.2
+          ]
+        },
+        {
+          "label": "Các chân và nét V chuyển thành khung cánh đối xứng",
+          "source_frames": [
+            518,
+            534
+          ],
+          "source_pts_s": [
+            17.266667,
+            17.8
+          ]
+        },
+        {
+          "label": "Toàn vòng giọt nước hiện nhạt rồi đậm dần",
+          "source_frames": [
+            542,
+            555
+          ],
+          "source_pts_s": [
+            18.066667,
+            18.5
+          ]
+        }
+      ],
+      "metric_helper_note": "15fps helper on a native30fps CFR scene supports metrics only; source frame/PTS table is authoritative and visual review decides appearance."
+    },
+    {
+      "id": "Q",
+      "formula_id": "F59",
+      "brand": "QUIER",
+      "system": 4,
+      "source_key": 5,
+      "mechanism_type": 7,
+      "name": "Đổi góc Q rồi nhường đuôi dày cho cuống và lá",
+      "detail_reveal": "tail_retirement_and_stem_leaf_reveal",
+      "video": "assets/reference-library-v5/clips/18_Q_QUIER.mp4",
+      "full_video": "assets/reference-library-v5/originals/05_SINGLE_GLYPH_CASES_FULL.mp4",
+      "clip_source_frames": [
+        645,
+        795
+      ],
+      "clip_source_pts_s": [
+        21.5,
+        26.5
+      ],
+      "pts_evidence": "assets/reference-library-v5/evidence/source5_pts.json",
+      "anatomy_map": [
+        "Vòng Q → vòng mở đỉnh, profile thanh đậm.",
+        "Đuôi dày → phần được nhường coverage; không đồng nhất nó với toàn contour lá.",
+        "Cuống cong trong vòng → cổ lá → phiến lá nhọn."
+      ],
+      "implementation_inference": [
+        "Kiểm fit tĩnh trước khi chọn quay cứng toàn glyph; đuôi quan sát đổi góc khoảng 90° CCW nhưng vòng gần tròn làm phép quay thân khó phân biệt.",
+        "Khóa tâm vòng và khe đỉnh; retire coverage của đuôi dày trong lúc reveal cung trong, giữ hai owner rõ.",
+        "Dựng cuống/phiến lá với tiếp tuyến G1 tại cổ; reveal cục bộ rồi khóa đích, không fade cả chữ để che mapping."
+      ],
+      "uncertainty": "Đuôi dày thấy xám F699–705, cuống xuất hiện bên trong rồi lá hiện F707–714. Không đủ bằng chứng gọi toàn quá trình là point-morph một contour. Quay toàn Q là mô hình tái dựng sau static-fit, không source tác giả khôi phục.",
+      "risks": [
+        "Đuôi dày và lá chồng thành hai đầu đen",
+        "Cổ lá gãy tangent",
+        "Tâm vòng trôi hoặc nảy thêm nhịp trước morph"
+      ],
+      "contact": "assets/reference-library-v5/evidence/Q_morph_observed.jpg",
+      "boundary_semantics": "Inclusive source-frame windows bracket observed states, not recovered author keyframes. Onset uncertainty approximately one or two native frames.",
+      "observed_phases": [
+        {
+          "label": "Đuôi từ dưới-phải qua phải lên trên-phải, khoảng 90° CCW",
+          "source_frames": [
+            673,
+            686
+          ],
+          "source_pts_s": [
+            22.433333,
+            22.866667
+          ]
+        },
+        {
+          "label": "Giữ dáng đã đổi góc trước thay nét",
+          "source_frames": [
+            686,
+            696
+          ],
+          "source_pts_s": [
+            22.866667,
+            23.2
+          ]
+        },
+        {
+          "label": "Đuôi dày sáng đi; khe đỉnh và cung trong xuất hiện",
+          "source_frames": [
+            697,
+            707
+          ],
+          "source_pts_s": [
+            23.233333,
+            23.566667
+          ]
+        },
+        {
+          "label": "Lá hình thành phía trên-phải, vòng đổi thanh đậm",
+          "source_frames": [
+            707,
+            719
+          ],
+          "source_pts_s": [
+            23.566667,
+            23.966667
+          ]
+        }
+      ],
+      "metric_helper_note": "15fps helper on a native30fps CFR scene supports metrics only; source frame/PTS table is authoritative and visual review decides appearance."
+    },
+    {
+      "id": "G",
+      "formula_id": "F60",
+      "brand": "GDO FITNESS",
+      "system": 4,
+      "source_key": 5,
+      "mechanism_type": 7,
+      "name": "Góc hóa G rồi nhân riêng module mũi tên",
+      "detail_reveal": "two_local_arrow_copies",
+      "video": "assets/reference-library-v5/clips/19_G_GDO_FITNESS.mp4",
+      "full_video": "assets/reference-library-v5/originals/05_SINGLE_GLYPH_CASES_FULL.mp4",
+      "clip_source_frames": [
+        815,
+        975
+      ],
+      "clip_source_pts_s": [
+        27.166667,
+        32.5
+      ],
+      "pts_evidence": "assets/reference-library-v5/evidence/source5_pts.json",
+      "anatomy_map": [
+        "Cung ngoài/trong G → vành đa giác có slope mục tiêu.",
+        "Vai mũi tên phải của G → nguồn hình học cho một chevron đầy đủ.",
+        "Hai vạch bên phải → hai bản của local_arrow, không phải bản toàn G."
+      ],
+      "implementation_inference": [
+        "Đặt landmarks ở góc đa giác và map từng cung vào cạnh tương ứng; không kéo toàn contour theo bounding box.",
+        "Phục dựng module chevron cục bộ đầy đủ; overlay hai vạch đích bằng translation để kiểm slope, width và spacing.",
+        "Sinh bản trùng module nguồn rồi dịch phải hai window; coverage/motion blur cục bộ chỉ khi cần khớp mẫu; thân G giữ nguyên."
+      ],
+      "uncertainty": "Vạch mới có trạng thái xám/chuyển động, không khôi phục được layer alpha gốc. Static-fit bắt buộc áp cho local_arrow; video không cho phép kết luận cả glyph G là module lặp.",
+      "risks": [
+        "Nhân cả G thay vì mũi tên",
+        "Crop một mảnh thiếu rồi gọi là chevron đầy đủ",
+        "Các khe không cùng slope hoặc khoảng cách lệch"
+      ],
+      "contact": "assets/reference-library-v5/evidence/G_morph_observed.jpg",
+      "boundary_semantics": "Inclusive source-frame windows bracket observed states, not recovered author keyframes. Onset uncertainty approximately one or two native frames.",
+      "observed_phases": [
+        {
+          "label": "Cung G thành các cạnh lục giác nghiêng",
+          "source_frames": [
+            850,
+            864
+          ],
+          "source_pts_s": [
+            28.333333,
+            28.8
+          ]
+        },
+        {
+          "label": "Giữ khung góc trước lặp vạch",
+          "source_frames": [
+            864,
+            878
+          ],
+          "source_pts_s": [
+            28.8,
+            29.266667
+          ]
+        },
+        {
+          "label": "Một bản mũi tên cục bộ dịch sang phải",
+          "source_frames": [
+            880,
+            889
+          ],
+          "source_pts_s": [
+            29.333333,
+            29.633333
+          ]
+        },
+        {
+          "label": "Bản mũi tên thứ hai tiếp tục dịch sang phải",
+          "source_frames": [
+            893,
+            905
+          ],
+          "source_pts_s": [
+            29.766667,
+            30.166667
+          ]
+        }
+      ],
+      "metric_helper_note": "15fps helper on a native30fps CFR scene supports metrics only; source frame/PTS table is authoritative and visual review decides appearance."
+    },
+    {
+      "id": "H2",
+      "formula_id": "F61",
+      "brand": "SHANGHUAJIAO",
+      "system": 4,
+      "source_key": 5,
+      "mechanism_type": 8,
+      "name": "Uốn H thành sóng rồi bọc hoa văn và chuyển sang khoảng âm",
+      "detail_reveal": "ornament_groups_then_black_retirement",
+      "negative_space_export": "true_alpha_with_multibackground_qa",
+      "video": "assets/reference-library-v5/clips/20_H2_SHANGHUAJIAO.mp4",
+      "full_video": "assets/reference-library-v5/originals/05_SINGLE_GLYPH_CASES_FULL.mp4",
+      "clip_source_frames": [
+        975,
+        1165
+      ],
+      "clip_source_pts_s": [
+        32.5,
+        38.833333
+      ],
+      "pts_evidence": "assets/reference-library-v5/evidence/source5_pts.json",
+      "anatomy_map": [
+        "Hai trụ H → hai dải sóng song song nối qua bridge.",
+        "Silhouette H sóng → corridor âm bên trong khối hoa văn.",
+        "Hoa văn vàng → vùng dương quanh corridor, không phủ kín corridor sau khi H rút."
+      ],
+      "implementation_inference": [
+        "Nối bridge vào trụ đang uốn bằng cùng landmark; khóa corridor đích trước dựng hoa văn.",
+        "Dựng hoa văn với miền trừ corridor ngay từ đầu; reveal theo nhóm có neo, không tự bịa thứ tự từng nét cuộn từ raster.",
+        "Giảm coverage H đen để lộ khoảng âm thật; nếu xuất alpha thì compositing phải trong suốt trong corridor. Kiểm trên nền trắng, đen và màu khác."
+      ],
+      "uncertainty": "Nền trắng chỉ cho thấy H trở thành trắng, không chứng minh file gốc có alpha. Miền trừ thật là đề xuất để xuất logo tái sử dụng. Thứ tự draw-prefix của mỗi nét hoa văn chưa được chứng minh.",
+      "risks": [
+        "Tô trắng giả khoảng âm làm lộ mảng trên nền khác",
+        "Bridge đứt lúc uốn",
+        "Dư viền xám sau khi đã hoàn tất; xám trong pha chuyển là chủ ý"
+      ],
+      "contact": "assets/reference-library-v5/evidence/H2_morph_observed.jpg",
+      "boundary_semantics": "Inclusive source-frame windows bracket observed states, not recovered author keyframes. Onset uncertainty approximately one or two native frames.",
+      "observed_phases": [
+        {
+          "label": "Hai trụ H thành hai dải sóng; bridge vẫn nối",
+          "source_frames": [
+            1015,
+            1025
+          ],
+          "source_pts_s": [
+            33.833333,
+            34.166667
+          ]
+        },
+        {
+          "label": "Giữ chữ H sóng đọc được",
+          "source_frames": [
+            1025,
+            1038
+          ],
+          "source_pts_s": [
+            34.166667,
+            34.6
+          ]
+        },
+        {
+          "label": "Các nhóm hoa văn vàng lan ra quanh chữ",
+          "source_frames": [
+            1039,
+            1064
+          ],
+          "source_pts_s": [
+            34.633333,
+            35.466667
+          ]
+        },
+        {
+          "label": "Giữ cụm vàng bao H đen",
+          "source_frames": [
+            1064,
+            1075
+          ],
+          "source_pts_s": [
+            35.466667,
+            35.833333
+          ]
+        },
+        {
+          "label": "H đen chuyển xám rồi trắng trong vùng hoa văn",
+          "source_frames": [
+            1075,
+            1087
+          ],
+          "source_pts_s": [
+            35.833333,
+            36.233333
+          ]
+        }
+      ],
+      "metric_helper_note": "15fps helper on a native30fps CFR scene supports metrics only; source frame/PTS table is authoritative and visual review decides appearance."
+    }
+  ],
+  "bonus_P180": {
+    "formula_id": "F22",
+    "video": "assets/reference-library-v4/clips/08_P_CLONE_180_LOGO_ONLY.mp4",
+    "pts_evidence": "assets/reference-library-v4/evidence/source4_pts.json",
+    "source_frames": [
+      39,
+      49
+    ],
+    "source_pts_s": [
+      1.433333,
+      1.766667
+    ],
+    "note": "Rigid clockwise180, coincident birth pose and compact fixed pivot; no outward arc."
+  }
+}

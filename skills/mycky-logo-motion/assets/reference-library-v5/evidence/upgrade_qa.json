@@ -1,0 +1,228 @@
+{
+  "version": 5,
+  "studied_cases": 19,
+  "formula_count": 61,
+  "clips": 20,
+  "full_sources": 5,
+  "mechanism_types": 8,
+  "legacy_F01_F55_preserved_sha256": "348617ea32896a91672602c61d95999f211fc47c52058ff5cd3411a4a8d3f2e5",
+  "all25_media_sha256_and_full_decode": "PASS",
+  "new6clips_native_frame_alignment": [
+    {
+      "case": "e",
+      "frames": 160,
+      "mean_abs_gray_error": 0.12537891026877573,
+      "max_frame_mean_abs_gray_error": 0.2520126028806584,
+      "result": "PASS"
+    },
+    {
+      "case": "H1",
+      "frames": 160,
+      "mean_abs_gray_error": 0.05079048313721708,
+      "max_frame_mean_abs_gray_error": 0.11363490226337448,
+      "result": "PASS"
+    },
+    {
+      "case": "M",
+      "frames": 180,
+      "mean_abs_gray_error": 0.08290414594764518,
+      "max_frame_mean_abs_gray_error": 0.16390817901234567,
+      "result": "PASS"
+    },
+    {
+      "case": "Q",
+      "frames": 150,
+      "mean_abs_gray_error": 0.04987829003772291,
+      "max_frame_mean_abs_gray_error": 0.09489454732510288,
+      "result": "PASS"
+    },
+    {
+      "case": "G",
+      "frames": 160,
+      "mean_abs_gray_error": 0.05068139347029321,
+      "max_frame_mean_abs_gray_error": 0.09625932355967078,
+      "result": "PASS"
+    },
+    {
+      "case": "H2",
+      "frames": 190,
+      "mean_abs_gray_error": 0.07307927902317522,
+      "max_frame_mean_abs_gray_error": 0.14702289094650206,
+      "result": "PASS"
+    }
+  ],
+  "embedded25_media_sha256": "PASS",
+  "tests": [
+    {
+      "suite": "repo_self",
+      "exit_code": 0,
+      "summary": "test_study_catalog.StudyCatalogTests.test_single_glyph_roles_and_local_repeat_scope) ... ok\ntest_append_hold_2x (__main__.TimingTests.test_append_hold_2x) ... ok\ntest_bad_timing_rejected (__main__.TimingTests.test_bad_timing_rejected) ... ok\ntest_plain_speed_2x (__main__.TimingTests.test_plain_speed_2x) ... ok\ntest_replace_existing_hold_2x (__main__.TimingTests.test_replace_existing_hold_2x) ... ok\n\n----------------------------------------------------------------------\nRan 30 tests in 1.267s\n\nOK"
+    },
+    {
+      "suite": "timeline",
+      "exit_code": 0,
+      "summary": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.001s\n\nOK"
+    },
+    {
+      "suite": "raster",
+      "exit_code": 0,
+      "summary": ".....\n----------------------------------------------------------------------\nRan 5 tests in 1.390s\n\nOK"
+    },
+    {
+      "suite": "motion",
+      "exit_code": 0,
+      "summary": "SS clones begin at previous stopped parent; original stays frozen\nPASS subdivision preserves the complete source curve, not just endpoint count\nPASS multi-cubic prefix uses global length instead of equal per-curve time\nPASS projected front moves between samples and fully reaches artwork\nPASS selective shortening keeps 8s only with an explicit hold policy\nPASS reject degenerate and non-finite geometry/timing\n6 precision-motion tests passed.\nTeaching lesson finite coordinates and seek replay: PASS"
+    },
+    {
+      "suite": "installed_self",
+      "exit_code": 0,
+      "summary": "test_study_catalog.StudyCatalogTests.test_single_glyph_roles_and_local_repeat_scope) ... ok\ntest_append_hold_2x (__main__.TimingTests.test_append_hold_2x) ... ok\ntest_bad_timing_rejected (__main__.TimingTests.test_bad_timing_rejected) ... ok\ntest_plain_speed_2x (__main__.TimingTests.test_plain_speed_2x) ... ok\ntest_replace_existing_hold_2x (__main__.TimingTests.test_replace_existing_hold_2x) ... ok\n\n----------------------------------------------------------------------\nRan 30 tests in 0.389s\n\nOK"
+    }
+  ],
+  "gallery_metadata_and_phase_controls": [
+    {
+      "variant": "standalone",
+      "media_loaded": 25,
+      "playback": {
+        "rate": 0.25,
+        "t": 3.5955,
+        "paused": false,
+        "bookmark_count": 5
+      }
+    },
+    {
+      "variant": "portable",
+      "media_loaded": 25,
+      "playback": {
+        "rate": 0.25,
+        "t": 3.6082,
+        "paused": false,
+        "bookmark_count": 5
+      }
+    }
+  ],
+  "new_window_playback": [
+    {
+      "case": "e",
+      "rate": 1,
+      "clip_window": [
+        0.8533330000000002,
+        2.946666
+      ],
+      "decoded_callbacks": 64,
+      "captured_states": 2
+    },
+    {
+      "case": "e",
+      "rate": 0.25,
+      "clip_window": [
+        0.8533330000000002,
+        2.946666
+      ],
+      "decoded_callbacks": 63,
+      "captured_states": 3
+    },
+    {
+      "case": "H1",
+      "rate": 1,
+      "clip_window": [
+        0.8866669999999993,
+        3.7799999999999994
+      ],
+      "decoded_callbacks": 88,
+      "captured_states": 2
+    },
+    {
+      "case": "H1",
+      "rate": 0.25,
+      "clip_window": [
+        0.8866669999999993,
+        3.7799999999999994
+      ],
+      "decoded_callbacks": 87,
+      "captured_states": 4
+    },
+    {
+      "case": "M",
+      "rate": 1,
+      "clip_window": [
+        0.6866670000000018,
+        3.08
+      ],
+      "decoded_callbacks": 73,
+      "captured_states": 2
+    },
+    {
+      "case": "M",
+      "rate": 0.25,
+      "clip_window": [
+        0.6866670000000018,
+        3.08
+      ],
+      "decoded_callbacks": 72,
+      "captured_states": 4
+    },
+    {
+      "case": "Q",
+      "rate": 1,
+      "clip_window": [
+        0.8533330000000011,
+        2.546667000000001
+      ],
+      "decoded_callbacks": 51,
+      "captured_states": 2
+    },
+    {
+      "case": "Q",
+      "rate": 0.25,
+      "clip_window": [
+        0.8533330000000011,
+        2.546667000000001
+      ],
+      "decoded_callbacks": 51,
+      "captured_states": 4
+    },
+    {
+      "case": "G",
+      "rate": 1,
+      "clip_window": [
+        1.0866659999999992,
+        3.08
+      ],
+      "decoded_callbacks": 60,
+      "captured_states": 2
+    },
+    {
+      "case": "G",
+      "rate": 0.25,
+      "clip_window": [
+        1.0866659999999992,
+        3.08
+      ],
+      "decoded_callbacks": 60,
+      "captured_states": 4
+    },
+    {
+      "case": "H2",
+      "rate": 1,
+      "clip_window": [
+        1.2533330000000031,
+        3.813333000000002
+      ],
+      "decoded_callbacks": 78,
+      "captured_states": 2
+    },
+    {
+      "case": "H2",
+      "rate": 0.25,
+      "clip_window": [
+        1.2533330000000031,
+        3.813333000000002
+      ],
+      "decoded_callbacks": 77,
+      "captured_states": 5
+    }
+  ],
+  "visual_review": "Three playback contact sheets reviewed alongside six dense native-frame contacts and H1/M/Q detail sheets; observed states/order documented, not recovered vector source. Prior13 cases were reviewed at1x/.25x in V4.",
+  "skill_pressure_review": "Baseline lacked single-glyph evidence. V5 retest passed H1/H2 distinction, local-arrow repeat scope, M/Q coverage boundary, e count trap, H2 true-alpha contract and source5 routing after reconciling the fade rule."
+}

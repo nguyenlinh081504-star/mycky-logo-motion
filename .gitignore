@@ -15,3 +15,6 @@ outputs/
 
 # This exact reference set is explicitly approved for public storage by Linh.
 !skills/mycky-logo-motion/assets/reference-library-v4/**/*.mp4
+
+# New single-glyph references are in the same explicitly approved public set.
+!skills/mycky-logo-motion/assets/reference-library-v5/**/*.mp4

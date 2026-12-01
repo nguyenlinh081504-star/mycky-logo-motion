@@ -337,3 +337,145 @@ Các ca bên dưới dùng video do Linh chỉ định công khai. Cửa sổ đ
 ### Mẫu bổ sung P180 — F22
 
 [Clip crop logo](../assets/reference-library-v4/clips/08_P_CLONE_180_LOGO_ONLY.mp4) · [Bản đầy đủ](../assets/reference-library-v4/originals/03_P_CLONE_SCREENRECORD_FULL.mp4). Clone sinh trùng khít rồi quay Z thuận chiều180° quanh một tâm cố định; không suy sang flipY hoặc đường bay vòng. F39=1.433333s,F49=1.766667s ở source VFR.
+
+## Bộ mẫu đo v5 — 6 ca chữ đơn, nâng tổng study lên 19 ca
+
+[Thư viện 20 clip và 5 bản đầy đủ](reference-library-v5.md) · [JSON hợp nhất](measured-study-v5.json). F01–F55 giữ nguyên; F56–F61 là phần bổ sung. Frame nguồn đánh số từ 0, window inclusive, sai số onset thường 1–2 frame. Quan sát và mô hình dựng được ghi riêng.
+
+### e — Energy loop · F56 · nhánh 6
+
+[Clip riêng](../assets/reference-library-v5/clips/15_e_ENERGY_LOOP.mp4) · [Bản đầy đủ](../assets/reference-library-v5/originals/05_SINGLE_GLYPH_CASES_FULL.mp4) · [Contact đoạn biến](../assets/reference-library-v5/evidence/e_morph_observed.jpg)
+
+**Quan sát trên frame nguồn:**
+
+- F108–F126 / 3.600–4.200s: Thanh ngang tách, nghiêng thành mỏ tâm; thân mở tròn.
+- F129–F145 / 4.300–4.833s: Các khe xuyên tâm hiện dần, tách vòng thành nan.
+- F149–F166 / 4.967–5.533s: Màu gradient thay lớp đen sau khi cấu trúc nan rõ.
+
+**Bản đồ vai nét:** Thanh ngang e → mỏ nhọn chĩa vào tâm vòng C. Thân cong e → dải vòng có các khe âm xuyên tâm; nan giữ profile theo artwork.
+
+**Cách dựng đề xuất:**
+
+1. Fit e và vòng đích bằng outer/inner landmarks riêng; map thanh ngang vào mỏ, giữ khoảng mở ở họng.
+2. Tạo các miền khe âm theo đúng artwork rồi tăng độ mở/coverage trong cửa sổ riêng; bảo vệ đầu nan hướng tâm.
+3. Chỉ áp màu đích sau cấu trúc; không giả định mọi nan là một module quay giống hệt nhau.
+
+**Giới hạn chứng cứ:** Video cho thấy khe xuất hiện quanh vòng; không khôi phục được boolean/mask gốc, số nan chính xác hoặc các nan có đồng dạng hoàn toàn. Không biến con số gần 30 trong brief thành hằng số.
+
+**Soi ở 0,25×:** Khe quá nông làm nan dính thành vòng; Mỏ tâm đổi owner hoặc nhảy vị trí; Dùng clone radial trước khi kiểm profile từng nan.
+
+### H1 — HOST SYSTEMS · F57 · nhánh 7
+
+[Clip riêng](../assets/reference-library-v5/clips/16_H1_HOST_SYSTEMS.mp4) · [Bản đầy đủ](../assets/reference-library-v5/originals/05_SINGLE_GLYPH_CASES_FULL.mp4) · [Contact đoạn biến](../assets/reference-library-v5/evidence/H1_morph_observed.jpg)
+
+**Quan sát trên frame nguồn:**
+
+- F269–F288 / 8.967–9.600s: Bridge nâng thành mái; hai trụ có chân serif kiến trúc.
+- F293–F304 / 9.767–10.133s: Node mái và node trụ trái lần lượt hiện.
+- F300–F328 / 10.000–10.933s: Rãnh xiên và dọc xuất hiện, có overlap với node.
+- F338–F351 / 11.267–11.700s: Tô màu và thu icon vào lockup.
+
+**Bản đồ vai nét:** Hai trụ H → hai cột kiến trúc có serif. Bridge giữa → mái ^ còn nối hai trụ. Node tròn và rãnh trắng → chi tiết mạch có tâm và đường trục khớp nhau.
+
+**Cách dựng đề xuất:**
+
+1. Map bridge bằng hai nhánh mái nối vào điểm trên trụ đang biến hình; dùng chung landmark tại nút.
+2. Gán tâm node vào đường mạch; reveal theo nhánh xiên/dọc với cửa sổ overlap như mẫu.
+3. Rãnh cần miền âm/alpha thật nếu đầu ra yêu cầu trong suốt; màu hai tông chỉ theo artwork mới.
+
+**Giới hạn chứng cứ:** Node đã xuất hiện khoảng 9.8s, sớm hơn brief; node và rãnh chồng thời gian. Raster trắng không chứng minh tác giả dùng path âm hay lớp trắng. Màu/thu icon bắt đầu khoảng 11.3s, không ép đúng 11.0s.
+
+**Soi ở 0,25×:** Mái rời trụ khi nâng bridge; Node lệch tâm rãnh; Dùng cơ chế hoa văn H2 chỉ vì cùng chữ H.
+
+### M — EMOULI · F58 · nhánh 6
+
+[Clip riêng](../assets/reference-library-v5/clips/17_M_EMOULI.mp4) · [Bản đầy đủ](../assets/reference-library-v5/originals/05_SINGLE_GLYPH_CASES_FULL.mp4) · [Contact đoạn biến](../assets/reference-library-v5/evidence/M_morph_observed.jpg)
+
+**Quan sát trên frame nguồn:**
+
+- F488–F500 / 16.267–16.667s: Lòng đặc sáng đều, khung viền đen còn lại.
+- F500–F516 / 16.667–17.200s: Giữ dáng M viền để đọc cấu trúc.
+- F518–F534 / 17.267–17.800s: Các chân và nét V chuyển thành khung cánh đối xứng.
+- F542–F555 / 18.067–18.500s: Toàn vòng giọt nước hiện nhạt rồi đậm dần.
+
+**Bản đồ vai nét:** Vùng trong nét M đặc → vùng được rút coverage để lộ outline. Hai chân ngoài và V giữa → khung đối xứng dạng vương miện/cánh. Nút V giữa → điểm treo vòng giọt nước hoàn chỉnh.
+
+**Cách dựng đề xuất:**
+
+1. Tách outline đích và coverage vùng ruột; hạ coverage ruột đồng đều để khớp quan sát, không mặc định wipe trong→ngoài.
+2. Map cặp trái/phải bằng các landmarks đối xứng; kiểm width theo pháp tuyến tại góc và đoạn cong.
+3. Dựng vòng pendant hoàn chỉnh bám nút V rồi tăng coverage cục bộ như clip; chỉ dùng draw-prefix nếu concept mới yêu cầu khác.
+
+**Giới hạn chứng cứ:** F542–555 cho thấy toàn vòng giọt nước nhạt rồi đậm, không chứng minh vòng nở từ một chấm xuống dưới. Không đo được độ dày nét bằng nhau tuyệt đối ở mọi frame từ raster nén.
+
+**Soi ở 0,25×:** Ép pendant thành draw-on không giống mẫu; Góc M phình khi chuyển outline; Giao điểm V bệt hoặc pendant hở cổ.
+
+### Q — QUIER · F59 · nhánh 7
+
+[Clip riêng](../assets/reference-library-v5/clips/18_Q_QUIER.mp4) · [Bản đầy đủ](../assets/reference-library-v5/originals/05_SINGLE_GLYPH_CASES_FULL.mp4) · [Contact đoạn biến](../assets/reference-library-v5/evidence/Q_morph_observed.jpg)
+
+**Quan sát trên frame nguồn:**
+
+- F673–F686 / 22.433–22.867s: Đuôi từ dưới-phải qua phải lên trên-phải, khoảng 90° CCW.
+- F686–F696 / 22.867–23.200s: Giữ dáng đã đổi góc trước thay nét.
+- F697–F707 / 23.233–23.567s: Đuôi dày sáng đi; khe đỉnh và cung trong xuất hiện.
+- F707–F719 / 23.567–23.967s: Lá hình thành phía trên-phải, vòng đổi thanh đậm.
+
+**Bản đồ vai nét:** Vòng Q → vòng mở đỉnh, profile thanh đậm. Đuôi dày → phần được nhường coverage; không đồng nhất nó với toàn contour lá. Cuống cong trong vòng → cổ lá → phiến lá nhọn.
+
+**Cách dựng đề xuất:**
+
+1. Kiểm fit tĩnh trước khi chọn quay cứng toàn glyph; đuôi quan sát đổi góc khoảng 90° CCW nhưng vòng gần tròn làm phép quay thân khó phân biệt.
+2. Khóa tâm vòng và khe đỉnh; retire coverage của đuôi dày trong lúc reveal cung trong, giữ hai owner rõ.
+3. Dựng cuống/phiến lá với tiếp tuyến G1 tại cổ; reveal cục bộ rồi khóa đích, không fade cả chữ để che mapping.
+
+**Giới hạn chứng cứ:** Đuôi dày thấy xám F699–705, cuống xuất hiện bên trong rồi lá hiện F707–714. Không đủ bằng chứng gọi toàn quá trình là point-morph một contour. Quay toàn Q là mô hình tái dựng sau static-fit, không source tác giả khôi phục.
+
+**Soi ở 0,25×:** Đuôi dày và lá chồng thành hai đầu đen; Cổ lá gãy tangent; Tâm vòng trôi hoặc nảy thêm nhịp trước morph.
+
+### G — GDO FITNESS · F60 · nhánh 7
+
+[Clip riêng](../assets/reference-library-v5/clips/19_G_GDO_FITNESS.mp4) · [Bản đầy đủ](../assets/reference-library-v5/originals/05_SINGLE_GLYPH_CASES_FULL.mp4) · [Contact đoạn biến](../assets/reference-library-v5/evidence/G_morph_observed.jpg)
+
+**Quan sát trên frame nguồn:**
+
+- F850–F864 / 28.333–28.800s: Cung G thành các cạnh lục giác nghiêng.
+- F864–F878 / 28.800–29.267s: Giữ khung góc trước lặp vạch.
+- F880–F889 / 29.333–29.633s: Một bản mũi tên cục bộ dịch sang phải.
+- F893–F905 / 29.767–30.167s: Bản mũi tên thứ hai tiếp tục dịch sang phải.
+
+**Bản đồ vai nét:** Cung ngoài/trong G → vành đa giác có slope mục tiêu. Vai mũi tên phải của G → nguồn hình học cho một chevron đầy đủ. Hai vạch bên phải → hai bản của local_arrow, không phải bản toàn G.
+
+**Cách dựng đề xuất:**
+
+1. Đặt landmarks ở góc đa giác và map từng cung vào cạnh tương ứng; không kéo toàn contour theo bounding box.
+2. Phục dựng module chevron cục bộ đầy đủ; overlay hai vạch đích bằng translation để kiểm slope, width và spacing.
+3. Sinh bản trùng module nguồn rồi dịch phải hai window; coverage/motion blur cục bộ chỉ khi cần khớp mẫu; thân G giữ nguyên.
+
+**Giới hạn chứng cứ:** Vạch mới có trạng thái xám/chuyển động, không khôi phục được layer alpha gốc. Static-fit bắt buộc áp cho local_arrow; video không cho phép kết luận cả glyph G là module lặp.
+
+**Soi ở 0,25×:** Nhân cả G thay vì mũi tên; Crop một mảnh thiếu rồi gọi là chevron đầy đủ; Các khe không cùng slope hoặc khoảng cách lệch.
+
+### H2 — SHANGHUAJIAO · F61 · nhánh 8
+
+[Clip riêng](../assets/reference-library-v5/clips/20_H2_SHANGHUAJIAO.mp4) · [Bản đầy đủ](../assets/reference-library-v5/originals/05_SINGLE_GLYPH_CASES_FULL.mp4) · [Contact đoạn biến](../assets/reference-library-v5/evidence/H2_morph_observed.jpg)
+
+**Quan sát trên frame nguồn:**
+
+- F1015–F1025 / 33.833–34.167s: Hai trụ H thành hai dải sóng; bridge vẫn nối.
+- F1025–F1038 / 34.167–34.600s: Giữ chữ H sóng đọc được.
+- F1039–F1064 / 34.633–35.467s: Các nhóm hoa văn vàng lan ra quanh chữ.
+- F1064–F1075 / 35.467–35.833s: Giữ cụm vàng bao H đen.
+- F1075–F1087 / 35.833–36.233s: H đen chuyển xám rồi trắng trong vùng hoa văn.
+
+**Bản đồ vai nét:** Hai trụ H → hai dải sóng song song nối qua bridge. Silhouette H sóng → corridor âm bên trong khối hoa văn. Hoa văn vàng → vùng dương quanh corridor, không phủ kín corridor sau khi H rút.
+
+**Cách dựng đề xuất:**
+
+1. Nối bridge vào trụ đang uốn bằng cùng landmark; khóa corridor đích trước dựng hoa văn.
+2. Dựng hoa văn với miền trừ corridor ngay từ đầu; reveal theo nhóm có neo, không tự bịa thứ tự từng nét cuộn từ raster.
+3. Giảm coverage H đen để lộ khoảng âm thật; nếu xuất alpha thì compositing phải trong suốt trong corridor. Kiểm trên nền trắng, đen và màu khác.
+
+**Giới hạn chứng cứ:** Nền trắng chỉ cho thấy H trở thành trắng, không chứng minh file gốc có alpha. Miền trừ thật là đề xuất để xuất logo tái sử dụng. Thứ tự draw-prefix của mỗi nét hoa văn chưa được chứng minh.
+
+**Soi ở 0,25×:** Tô trắng giả khoảng âm làm lộ mảng trên nền khác; Bridge đứt lúc uốn; Dư viền xám sau khi đã hoàn tất; xám trong pha chuyển là chủ ý.
