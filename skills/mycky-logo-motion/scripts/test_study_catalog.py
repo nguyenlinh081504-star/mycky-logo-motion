@@ -104,4 +104,25 @@ class StudyCatalogTests(unittest.TestCase):
    self.assertTrue((S/by[key]['radial_measurement_evidence']).is_file())
   for key in ['X','B2','W']:self.assertEqual(by[key]['module_transition'],'source_retirement_and_draw_reveal')
 
+
+ def test_workflow_section0_atlas_and_original_playbook_are_present(self):
+  play=(S/'references/ideation-playbook.md').read_text(encoding='utf-8')
+  self.assertIn('## 0. Quy trình thực thi 4 bước',play)
+  self.assertIn('(motion-knowledge-atlas.md)',play)
+  self.assertIn('<!-- END_WORKFLOW_V8 -->',play)
+  rest=play.split('<!-- END_WORKFLOW_V8 -->',1)[-1].lstrip('\n')
+  self.assertEqual(hashlib.sha256(rest.encode()).hexdigest(),'a1a61230e18c75185d4695854916aeb0623fa24b03ce3ede2608f1ffd64ac88d')
+  atlas=S/'references/motion-knowledge-atlas.md';self.assertTrue(atlas.is_file())
+  if atlas.is_file():
+   text=atlas.read_text(encoding='utf-8')
+   for part in ['## 1. Tám họ logo','## 2. Sáu ngành hàng','## 3. Mười lỗi','## 4. Bốn nguyên tắc','## 5. Sáu cách']:self.assertIn(part,text)
+  skill=(S/'SKILL.md').read_text(encoding='utf-8')
+  self.assertIn('(references/motion-knowledge-atlas.md)',skill)
+  self.assertIn('ideation-playbook.md#0-',skill)
+ def test_existing_73_are_preserved_for_workflow_upgrade(self):
+  a=json.loads((S/'references/formulas.json').read_text(encoding='utf-8'))
+  self.assertEqual(len(a['formulas']),73)
+  b=json.dumps(a['formulas'],ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()
+  self.assertEqual(hashlib.sha256(b).hexdigest(),'6003604c264c25911ad30d985a74f7adbdd07652cfcf025095e3aa578bf495b0')
+
 if __name__=='__main__':unittest.main()

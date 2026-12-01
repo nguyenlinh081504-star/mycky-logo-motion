@@ -10,6 +10,8 @@ hiểu hình bằng thị giác; script đi kèm đo hình, tách frame và ki�
 giả là mô hình AI tự hiểu logo. Không có một phép morph chung đảm bảo mọi chữ
 thành mọi icon đều đẹp. Mỗi nét phải có nguồn, đích và quá trình rõ ràng.
 
+**Quy trình lên time/triển khai mới:** bắt đầu ở [Mục0 — bốn bước](references/ideation-playbook.md#0-4step), rồi mở [Motion Knowledge Atlas](references/motion-knowledge-atlas.md) khi gặp họ logo/dấu/màu/khung hoặc lỗi tương ứng. Đo và tách vai → chọn mẫu có chứng cứ → khóa tọa độ/time/owner → kiểm cửa sổ khó và playback trước MP4. IoU chỉ sàng lọc, không tự xác nhận module; ngưỡng điểm không thay QA. Brief đã khóa thì giữ quyết định, giao làm thì thực hiện tới đầu ra.
+
 **Bản v2 có bài nhìn + video + code:** trước khi dựng hoặc sửa morph, đọc
 [visual playbook](references/visual-playbook.md), mở bài đúng họ hình học trong
 [SVG laboratory](references/visual-lessons.html), xem video và ảnh được liên kết.

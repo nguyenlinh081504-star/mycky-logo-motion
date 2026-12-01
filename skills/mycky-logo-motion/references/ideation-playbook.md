@@ -1,5 +1,194 @@
 # Chọn cơ chế từ anatomy của logo đích
 
+<a id="0-4step"></a>
+## 0. Quy trình thực thi 4 bước
+
+Đọc mục này trước khi lên time hoặc dựng logo mới; sau đó chỉ mở nhánh hình học
+cần dùng ở bên dưới. [Atlas mở rộng](motion-knowledge-atlas.md) xử lý tám họ logo,
+nhịp theo ngành và lỗi thường gặp. Quy trình là công cụ suy luận có chứng cứ,
+không là bộ phân loại tự động hoặc cam kết mọi logo khớp100%.
+
+**Chọn chế độ ngay:** xin ý tưởng/brief → đo, tách vai, fit tĩnh, viết3–5 phương
+án khả thi nếu cần; không tự render toàn phim. Brief đã khóa hoặc user giao tự
+làm → giữ quyết định đã có, thử cửa sổ khó, sửa rồi hoàn tất MP4. Không hỏi duyệt
+lại, không thêm slogan/hold mà user đã bỏ. Được phép thử ngắn để giải quyết một
+nghi ngờ hình học cần thiết; không biến thử nghiệm thành vòng brainstorm mới.
+
+### Bước 1 — Giải mã, đo và tách nét
+
+Gộp các phép đo vào một script theo dự án, tái dùng `logo_lab.ink_mask`,
+`mask_metrics`, OpenCV và helper đã có; ghi JSON đầy đủ vào ổ làm việc, báo gọn
+khoảng25dòng và một ảnh debug. Một batch đo không có nghĩa cấm đo lại khi thay
+artwork, threshold hoặc registration. Script đo không tự phục dựng chữ bị che.
+
+1. **Tách icon/wordmark/slogan và bảo vệ alpha.** Đo ink bbox, không lấy canvas
+   PNG. Nếu RGBA có transparency thật, coverage dựa alpha; RGB đen dưới alpha0
+   không là mực. Giữ ảnh alpha/anti-alias gốc để render, mask nhị phân chỉ đo.
+   Các dải `row_sum==0` trên mask là ứng viên ngắt hàng, không tự đặt tên ba cụm.
+   Dấu, ornament, chữ nghiêng, nhiều màu hoặc slogan chạm icon có thể phá phép
+   tách này: dùng layer/vector gốc, ROI đã kiểm bằng mắt hoặc mask có chú giải.
+   Ghi `unresolved` nếu chưa biết; đọc wordmark chỉ gợi ý chữ nguồn, không suy chắc.
+2. **Thử đối xứng trên icon riêng.** Register scale và tìm pivot/axis trong miền
+   hợp lý; ±15px là cửa sổ thử ban đầu của ảnh mẫu720px, không giới hạn mọi ảnh.
+   Khi đổi kích thước, đổi miền tìm hoặc dùng đa tỉ lệ. Giữ ROI/padding đủ để
+   phép xoay không bị crop tạo điểm số giả. Đo self-IoU của silhouette cho
+   rot180/mirror ngang/rot90/120/45; ghi transform, center, threshold và scope.
+
+   | IoU sàng lọc | Được kết luận | Việc còn phải làm |
+   |---|---|---|
+   | >=0.95 | Silhouette khá giống sau transform | Fit module thật và vai trên/dưới, outer/hole, khe, accent |
+   | 0.70–<0.95 | Có ứng viên đáng thử | Xem residual; giữ các nhánh cạnh tranh nếu chưa rõ |
+   | 0.55–<0.70 | Mơ hồ | Kiểm alpha/crop/scale/pivot và anatomy trước chọn |
+   | <0.55 | Phép thử hiện tại yếu | Không ép clone; có thể thử registration/scope khác có căn cứ |
+
+   Đây là ngưỡng **heuristic**, chưa được hiệu chuẩn làm bộ phân loại. Self-IoU
+   toàn icon không chứng minh một chữ rời clone được; vòng O và ornament có thể
+   đạt nhiều phép cùng lúc. Không tự gán Fxx, đặt `repeat_structure=verified`,
+   hoặc bắt buộc Optical Contour Settle vì IoU0.70/0.95. Kiểm3cặp landmark trở
+   lên và contour của module theo [symmetry math](symmetry-math.md), kiểm cohort
+   và quỹ đạo theo [radial math](radial-math.md). POUPOUJES là phản ví dụ clone
+   nguyên glyph dù icon nhìn có đối xứng.
+3. **Đo anatomy, gắn nghĩa sau.** `RETR_CCOMP` hỗ trợ hole ở cấu trúc hai tầng;
+   khi có đảo/hole lồng nhau dùng `RETR_TREE` và depth parity như `mask_metrics`.
+   Hai khoang của B cần map riêng nếu artwork giữ chúng; không gọi mọi hai lỗ
+   là chữB hoặc bắt mọi glyph0lỗ chỉ có một contour. Nhiều component, dấu và
+   ornament có nhiều outer contour; khe mở và hole kín là hai topology khác.
+   Chiếu cột chỉ gợi ý trụ/khe, chưa biết owner. `2*max(distanceTransform(mask))`
+   ước lượng bề dày lớn nhất, không tự chọn đúng font/Sans hoặc width tại junction.
+   Khe43px của JB là số đo riêng, không là hằng số áp cho logo khác.
+4. **Tách theo vai và dòng nét.** Module phải đầy đủ phần mà nó đại diện: R có
+   bowl/eo/chân, G cần chevron đầy đủ. Không cắt bbox ngang/dọc rồi nhận một mảnh
+   D bẹp là nguyên R. Crop ROI để đo/debug vẫn hợp lệ. Phần bị che cần phục dựng
+   có căn cứ; ghi nét cha giữ riêng, phần clone và crossing owner. Tổ hợp2–3chữ
+   tách nét riêng từng chữ, vùng dùng chung, miền âm và thứ tự over/under.
+5. **Xuất `stroke_split_debug.png` ba ô:** artwork đen | vai/module1 đỏ |
+   vai/module2 xanh. Radial ghi child/cohort; chữ đơn có thể dùng ô2 cho nét giữ,
+   ô3 cho chi tiết mới/miền âm. Ghi rõ đây là semantic masks đã được kiểm, không
+   giả một tách tự động chưa có. Module cần đọc đúng vai; module lõi không bắt
+   buộc là nguyên glyph nếu evidence/đích cần core riêng. Chưa khớp thì sửa
+   split/register trước khi chọn nhịp. Nền debug không thay alpha bản bàn giao.
+
+### Bước 2 — Mở mẫu, chọn cơ chế và chấm có cổng loại
+
+Mở1–2clip gần nhất của nhánh ứng viên và contact đúng cửa sổ, thay vì đọc toàn
+catalog/media mỗi lượt. Có hai giả thuyết còn hợp lý thì giữ hai nhánh để so fit;
+không ép đúng một nhánh chỉ để giảm token. Các link dưới dẫn tới clip thật:
+
+| IF sau kiểm module/target | THEN: mẫu và Fxx | Thích ứng theo artwork mới |
+|---|---|---|
+| Mirror giữ chiều trên/dưới, chung body trụ | [B/BOHEMIA](../assets/reference-library-v6/clips/22_B_BOHEMIA.mp4), F63 | Union/body một owner; serif hai phía theo đích |
+| Mirror, hai trụ có khe | [J](../assets/reference-library-v6/clips/25_J_JINGMEIQI.mp4), F66 | Axis=edge±gap/2 theo phía clone; giữ hai trụ |
+| Half-turn cần pose nghiêng trước | [C](../assets/reference-library-v6/clips/24_C_COSHECI.mp4), F65 | Fit pre-angle, snapshot; không bắt mọi C nghiêng25° |
+| Half-turn module khác nhau | [P](../assets/reference-library-v6/clips/21_P_POUPOUJES.mp4)/[L1](../assets/reference-library-v6/clips/23_L1_LISTUDIO.mp4)/[L2](../assets/reference-library-v6/clips/26_L2_LUCKY%20LIFE.mp4), F62/F64/F67 | Chọn core hay nguyên module; fit pivot và dịch cụm |
+| Radial3/4, child lấy parent vừa dừng | [S](../assets/reference-library-v7/clips/27_S_SOER_OAFY.mp4)/[X](../assets/reference-library-v7/clips/28_X_XLERTOET.mp4)/[P2](../assets/reference-library-v7/clips/29_P2_POTNMLAE.mp4)/[B2](../assets/reference-library-v7/clips/31_B2_BOET_YODI.mp4)/[W](../assets/reference-library-v7/clips/32_W_WAHY_UYOD.mp4), F68–F70/F72–F73 | Pre-place và chained; timing theo độ đọc, accent chỉ nếu có |
+| Radial8 có copy cohort | [A](../assets/reference-library-v7/clips/30_A_AIETC_LATY.mp4), F71 |1→2→4→8;180°→90°→45°, không7birth nối đuôi |
+| Một chữ không lặp toàn glyph | [6ca chữ đơn](reference-library-v5.md), F56–F61 | Chọn viền/nan/mái/lá/chevron/âm bản bằng anatomy |
+| Hai glyph Sans lắp khung đọc được | [ML1/DQ/SJ/QX/CJ/CR](reference-library-v4.md), F43–F48; F19/F02/F03/F17 khi đúng cấu trúc | Đặt→giữ nếu cần→đổi nét riêng; giữ counter/giao |
+| Chung trục/cung, lược nét lớn | [TR/SX/AR/SG/ML2/WD](reference-library-v4.md), F49–F54 | Ghép/morph có overlap; rút/thay nét đúng vai |
+| Đan đồng thời quá rối, có glyph lõi | [AROFDIEM](../assets/reference-library-v4/clips/07_AROFDIEM.mp4), F55 | Nhường chữ phụ→lõi→chi tiết→strand kiêm nhiệm |
+
+**Sáu cổng loại trước điểm:** (1) semantic split mất vai/chữ hoặc nét không có
+nguồn; (2) transform sai trên/dưới hoặc module không fit dù self-IoU cao;
+(3) registration/trụ/khe không đúng đích; (4) counter/junction hỏng ngoài topology
+change đã định; (5) ancestry mất không có cơ chế đã nêu; (6) whole-glyph
+crossfade/blur che mapping, alpha chồng hoặc boundary snap ngoài chuyển động
+đã định. Source retirement+module reveal của X/B2/W và chi tiết M/Q/H2 là cơ chế
+hợp lệ có owner/evidence; không bị loại chỉ vì một lớp nguồn biến mất.
+
+| Tiêu chí đã có evidence | Điểm |
+|---|---|
+| Ancestry/vai nét đọc được và đúng cơ chế |30 |
+| Topology: counter/khe/junction/owner |30 |
+| Endpoint và registration, không tráo hình |25 |
+| Nhịp hợp artwork, mục đích, yêu cầu Linh |15 |
+
+Profile100đ này là `workflow_tools.score_candidate`; mỗi điểm con có value0..1
+và basis. `logo_lab select` cũ có profile5tiêu chí khác, **không gọi score cũ là
+30/30/25/15**. Fail cổng→rejected/0đ; thiếu evidence→pending, không xếp thắng;
+chỉ so những ứng viên đã kiểm thật. Báo ngắn “Loại A vì…; chọn B gần clip…,
+điều chỉnh…”. Điểm cao không chứng minh tối ưu tuyệt đối.
+
+### Bước 3 — Tọa độ, owner và time theo frame
+
+Preset sau là điểm xuất phát cho portrait1080×1920/60fps, không bắt mọi logo có
+cùng cỡ hoặc5.20s. Đổi theo format/user; giữ float và ink bbox. Với source icon
+Wi×Hi, full lockup Wl×Hl (cùng đơn vị đã register):
+
+```text
+sHero = min(560/Wi,520/Hi)              hero center=(540,960)
+sLock = min(900/Wl,Hsafe/Hl)            lockup center=(540,940)
+ratio = sLock/sHero                    Hsafe=760 là ví dụ có thể đổi
+T = Translate(center) Scale(s) Translate(-source_bbox_center)
+```
+
+Chỉ khi giới hạn900px chiều rộng đang chi phối mới có lề90px mỗi bên. Lockup
+cao cần height guard; ratio có thể không phải shrink, không tự ép0.5×. Helper
+`fit_layout` kiểm envelope trong safe canvas. Dấu/wordmark/slogan thuộc full
+bbox nếu có trong artwork; user bỏ slogan thì không đưa nó vào lại.
+
+Áp **một parent matrix** cho các phần đã register, icon/text dùng visibility
+window riêng. Nếu đổi từ hero sang full-lockup origin, bù vị trí icon đã register
+để không nhảy tại frame đầu shrink. Phân rõ owner x/y/scale/rotation/shape,
+không để hai tween cùng property đẩy thêm một nhịp.
+
+Ví dụ đúng312frame (0–311), khoảng `[start,end)`; không cộng các khoảng xấp xỉ
+trong brief rồi vẫn nhận bằng5.20s. Đây là một lịch8pha khả thi:
+
+| Pha | Frame | Giây |
+|---|---|---|
+| Entry |[0,21) |0–0.35 |
+| Hold đọc |[21,51) |0.35–0.85 |
+| Prepare: place21f+hold24f hoặc đổi module45f |[51,96) |0.85–1.60 |
+| Morph/quay/lật theo cơ chế đã chọn |[96,138) |1.60–2.30 |
+| Hold icon |[138,165) |2.30–2.75 |
+| Group shrink |[165,189) |2.75–3.15 |
+| Wordmark và slogan nếu có |[189,225) khi có slogan |3.15–3.75 |
+| Hold cuối |[225,312) khi có slogan |3.75–5.20 |
+
+Wordmark[189,213):24frame/0.40s, dy từ−14px về0. Slogan chỉ khi cần:
+[204,225):21frame/0.35s, trễ15frame/0.25s tính từ **đầu wordmark**, dy−10px.
+Không slogan: text phase[189,213), hold[213,312); không thêm thời lượng giả.
+Hold cuối lần lượt1.45s hoặc1.65s, đều≥1.15s. Một radial ba thế hệ có thể cần
+lịch dài hơn; không nén sáu thao tác vào42frame để ép mẫu này.
+
+Dùng `smootherstep` hoặc `motion_progress(ramp=.18)` khi phù hợp; ramp=.14/.22
+và thời gian từng ngành là gợi ý để thử, không sửa topology bằng easing.
+Optical Contour Settle chỉ là hiệu chỉnh có correspondence/owner rõ sau khi
+module fit được chứng minh: nếu cần có thể dành15–20% cuối, kiểm tangent,
+width/counter và q cuối; không lấy nó bẻ logo sai thành đúng hoặc crossfade đích.
+
+Helper kiểm toán lịch/cỡ, không tạo video:
+
+```text
+python scripts/workflow_tools.py --icon 400 400 --lockup 1200 200 --slogan --out D:/job/qa/workflow_plan.json
+```
+
+### Bước 4 — QA, sửa tại nguồn và hoàn tất
+
+Tạo `qa_contact.png` với **ít nhất20frame độc nhất**, dày cửa sổ khó và đủ các
+triplet `b−1,b,b+1` tại biên pha và biên event con (birth, draw, wordmark, slogan). b là frame đầu pha mới, không tự đồng nhất với
+frame cuối pha cũ. `qa_frames` giữ mọi triplet; cần hơn20thì thêm ô/trang, không
+bỏ biên để vừa lưới. Dùng annotation frame/PTS, crop lớn chỗ hairline/giao khi
+cần. Một contact sheet khởi đầu giúp gom lỗi; không giới hạn được phép soi đúng
+một ảnh nếu ô nhỏ che lỗi.
+
+Kiểm counter bẹp/nêm, nấc width, alpha/giao bệt và boundary jump. Với morph→hold
+cùng pose: render cùng rasterizer/registration, so coverage và local contours
+của `b−1,b,b+1`. IoU>=0.995 là cờ kiểm tham khảo ở cùng pose; không cho PASS nếu
+mất dấu/hairline1px dù globalIoU cao. Ghi dịch chuyển local, mask diff và visual
+review. Với biên vẫn có chuyển động hợp lệ, so continuity/velocity/property
+owner và frame kỳ vọng, **không đòi hai ảnh liên tiếp giống nhau**.
+
+Sửa đúng hàm/phase có nguyên nhân, giữ phần đạt; render lại cửa sổ và frame
+liên quan. Sau geometry QA, phát1×/0,25×; contact không phát hiện hết khựng/nhịp
+thừa. Đạt rồi render full MP4; mặc định lịch sử H.264 High level4.2, yuv420p,
+faststart,1080×1920/60fps nếu format đó được yêu cầu. Chạy `$tool qa` với duration,
+fps và dimensions thực tế, giải mã hết file. Codec/frame count không nghiệm thu
+thẩm mỹ. Bàn giao MP4 chính và source cần mở/chỉnh lại theo yêu cầu lưu D; chat
+gọn3–4dòng, không đổ code/log. Xin brief chỉ giao brief/evidence, không báo đã có MP4.
+
+<!-- END_WORKFLOW_V8 -->
+
 Khi Linh đưa chữ thường và logo đích để xin ý tưởng, đọc [31 ca đo từ video](measured-study-v7.json)
 và mở đúng [clip mẫu](reference-library-v7.md) trước khi chọn. Brief đã khóa thì
 thực hiện phương án đó; không tự mở lại vòng duyệt. Các ca là quan sát trên artwork

@@ -5,6 +5,16 @@ có quan hệ hình học rõ, triển khai và tự kiểm tra chuyển động
 
 ## Có gì trong skill?
 
+### Quy trình4bước và atlas mở rộng (v8)
+
+- [Mục0: giải mã/tách vai → chọn mẫu → tọa độ/time → QA](skills/mycky-logo-motion/references/ideation-playbook.md#0-4step), giữ nguyên10nhánh và4luồng đã có.
+- [Motion Knowledge Atlas](skills/mycky-logo-motion/references/motion-knowledge-atlas.md):8họ logo,6nhóm nhịp để thử,10lỗi chẩn đoán,4nguyên tắc geometry và6cách giảm công việc thừa.
+- Helper [workflow_tools.py](skills/mycky-logo-motion/scripts/workflow_tools.py) có test cho layout giới hạn chiều cao, lịch312frame có/không slogan, QA tối thiểu20frame+các boundarytriplet và profile100đ có cổng loại. Giữ selector cũ với profile riêng.
+- IoU0.70/.95 là probe chưa hiệu chuẩn, không tự chọn clone/ép settle. Thông số ngành,2px,0.995 và5.20s là điểm thử có điều kiện; xem localcounter/alpha và playback thật.
+- Giữ nguyên **73công thức,31ca,32clip và7nguồn**. Đây là nâng cấp cách áp dụng, không thêm ca đã xem hay cam kết chính xác/thẩm mỹ100%.
+
+
+
 ### Bộ nghiên cứu v7 — 31 ca, 10 cơ chế và radial theo thế hệ
 
 - **73 công thức**: giữ nguyên F01–F67, bổ sung F68–F73 cho S, X, P2, A, B2, W.

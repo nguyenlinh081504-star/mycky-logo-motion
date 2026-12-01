@@ -1,0 +1,39 @@
+{
+  "version": 8,
+  "scope": "four_step_workflow_and_knowledge_atlas",
+  "formulas": 73,
+  "studied_cases": 31,
+  "media_changed": false,
+  "formula_sha256": "6003604c264c25911ad30d985a74f7adbdd07652cfcf025095e3aa578bf495b0",
+  "local_links_verified": 33,
+  "tests": [
+    {
+      "suite": "repo_self",
+      "exit_code": 0,
+      "summary": "st_qa_short_video_and_invalid_windows) ... ok\ntest_slogan_delay_is_relative_to_wordmark_start (test_workflow_tools.WorkflowToolsTests.test_slogan_delay_is_relative_to_wordmark_start) ... ok\ntest_symmetry_thresholds_never_auto_verify_modules_or_select_formula (test_workflow_tools.WorkflowToolsTests.test_symmetry_thresholds_never_auto_verify_modules_or_select_formula) ... ok\ntest_wide_lockup_has_ninety_pixel_margins_only_when_width_binds (test_workflow_tools.WorkflowToolsTests.test_wide_lockup_has_ninety_pixel_margins_only_when_width_binds) ... ok\n\n----------------------------------------------------------------------\nRan 63 tests in 0.797s\n\nOK"
+    },
+    {
+      "suite": "timeline",
+      "exit_code": 0,
+      "summary": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.000s\n\nOK"
+    },
+    {
+      "suite": "raster",
+      "exit_code": 0,
+      "summary": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.200s\n\nOK"
+    },
+    {
+      "suite": "motion",
+      "exit_code": 0,
+      "summary": "PASS clones begin at previous stopped parent; original stays frozen\nPASS subdivision preserves the complete source curve, not just endpoint count\nPASS multi-cubic prefix uses global length instead of equal per-curve time\nPASS projected front moves between samples and fully reaches artwork\nPASS selective shortening keeps 8s only with an explicit hold policy\nPASS reject degenerate and non-finite geometry/timing\n6 precision-motion tests passed.\nTeaching lesson finite coordinates and seek replay: PASS"
+    },
+    {
+      "suite": "installed_self",
+      "exit_code": 0,
+      "summary": "st_qa_short_video_and_invalid_windows) ... ok\ntest_slogan_delay_is_relative_to_wordmark_start (test_workflow_tools.WorkflowToolsTests.test_slogan_delay_is_relative_to_wordmark_start) ... ok\ntest_symmetry_thresholds_never_auto_verify_modules_or_select_formula (test_workflow_tools.WorkflowToolsTests.test_symmetry_thresholds_never_auto_verify_modules_or_select_formula) ... ok\ntest_wide_lockup_has_ninety_pixel_margins_only_when_width_binds (test_workflow_tools.WorkflowToolsTests.test_wide_lockup_has_ninety_pixel_margins_only_when_width_binds) ... ok\n\n----------------------------------------------------------------------\nRan 63 tests in 0.458s\n\nOK"
+    }
+  ],
+  "pressure_review": "Baseline identified layout/timing/profile/QA/atlas gaps. Final12test reviewer pass after nested text boundary regression fixed. IoU, geometry-settle, source-retirement, union and local-pixel caveats reviewed.",
+  "qa_example_frame_count": 32,
+  "note": "Helper verifies planning constraints only, not semantic logo recognition or artistic quality."
+}
