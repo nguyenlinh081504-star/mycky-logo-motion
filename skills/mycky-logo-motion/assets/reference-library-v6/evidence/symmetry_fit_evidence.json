@@ -1,0 +1,597 @@
+[
+  {
+    "case": "P",
+    "source_frame": 48,
+    "target_frame": 69,
+    "whole_glyph_union_halfturn_fit_iou": 0.6447532045150182,
+    "prepared_core_plus_persistent_parent_tail": {
+      "pivot_source_pixels": [
+        359.5,
+        440.0
+      ],
+      "clone_core_source_cutoff_y_exclusive": 566,
+      "endpoint_union_iou": 0.9816309323054686,
+      "parent_tail_remains": "source y>=cutoff is not copied in this reconstruction"
+    },
+    "direction_inbetweens": [
+      {
+        "frame": 54,
+        "fits": [
+          {
+            "sign": 1,
+            "angle_degrees": 25,
+            "iou": 0.718049834954576
+          },
+          {
+            "sign": -1,
+            "angle_degrees": -5,
+            "iou": 0.5613449533345695
+          }
+        ]
+      },
+      {
+        "frame": 57,
+        "fits": [
+          {
+            "sign": 1,
+            "angle_degrees": 70,
+            "iou": 0.6235415150678745
+          },
+          {
+            "sign": -1,
+            "angle_degrees": -5,
+            "iou": 0.5057037409830565
+          }
+        ]
+      },
+      {
+        "frame": 60,
+        "fits": [
+          {
+            "sign": 1,
+            "angle_degrees": 115,
+            "iou": 0.6590628684232172
+          },
+          {
+            "sign": -1,
+            "angle_degrees": -5,
+            "iou": 0.5488821352270333
+          }
+        ]
+      },
+      {
+        "frame": 63,
+        "fits": [
+          {
+            "sign": 1,
+            "angle_degrees": 155,
+            "iou": 0.7711699540664685
+          },
+          {
+            "sign": -1,
+            "angle_degrees": -175,
+            "iou": 0.5024866624468759
+          }
+        ]
+      }
+    ],
+    "claim_boundary": "A full unchanged P half-turn about the icon bbox center fails. A shorter prepared core plus persistent parent tail fits the observed endpoint much better. This does not recover whether the author used a separate short glyph, clipping or another layer setup; do not claim six whole-glyph identical clones."
+  },
+  {
+    "case": "B",
+    "source_frame": 186,
+    "target_frame": 210,
+    "endpoint_model": "mirror_y",
+    "pivot_or_axis_source_pixels": 359.5,
+    "parent_translation_px": [
+      0,
+      0
+    ],
+    "union_mask_iou_at_gray_threshold180": 0.9944153887066749,
+    "interpretation": "Raster endpoint fit, not original author pivot or proof of intermediate easing. Pixel-center coordinate convention; registration uncertainty about1px.",
+    "shared_stem_row450_px": {
+      "before": [
+        344,
+        376
+      ],
+      "after": [
+        344,
+        376
+      ],
+      "width_before_after": 32,
+      "interval_semantics": "right endpoint exclusive"
+    },
+    "model_landmark_pairs": [
+      {
+        "parent": [
+          345.0,
+          351.0
+        ],
+        "clone_target_model": [
+          374.0,
+          351.0
+        ]
+      },
+      {
+        "parent": [
+          500.0,
+          384.0
+        ],
+        "clone_target_model": [
+          219.0,
+          384.0
+        ]
+      },
+      {
+        "parent": [
+          352.0,
+          422.0
+        ],
+        "clone_target_model": [
+          367.0,
+          422.0
+        ]
+      },
+      {
+        "parent": [
+          487.0,
+          459.0
+        ],
+        "clone_target_model": [
+          232.0,
+          459.0
+        ]
+      },
+      {
+        "parent": [
+          517.0,
+          493.0
+        ],
+        "clone_target_model": [
+          202.0,
+          493.0
+        ]
+      },
+      {
+        "parent": [
+          539.0,
+          525.0
+        ],
+        "clone_target_model": [
+          180.0,
+          525.0
+        ]
+      },
+      {
+        "parent": [
+          509.0,
+          558.0
+        ],
+        "clone_target_model": [
+          210.0,
+          558.0
+        ]
+      },
+      {
+        "parent": [
+          484.0,
+          591.0
+        ],
+        "clone_target_model": [
+          235.0,
+          591.0
+        ]
+      }
+    ],
+    "landmark_note": "Derived from the fitted endpoint model, not independent manual measurements or proof by themselves."
+  },
+  {
+    "case": "L1",
+    "source_frame": 379,
+    "target_frame": 396,
+    "endpoint_model": "rotation_z",
+    "pivot_or_axis_source_pixels": [
+      360.0,
+      485.5
+    ],
+    "parent_translation_px": [
+      -78,
+      -25
+    ],
+    "union_mask_iou_at_gray_threshold180": 0.9607936286153417,
+    "interpretation": "Raster endpoint fit, not original author pivot or proof of intermediate easing. Pixel-center coordinate convention; registration uncertainty about1px.",
+    "model_landmark_pairs": [
+      {
+        "parent": [
+          249.0,
+          321.0
+        ],
+        "clone_target_model": [
+          471.0,
+          650.0
+        ]
+      },
+      {
+        "parent": [
+          279.0,
+          348.0
+        ],
+        "clone_target_model": [
+          441.0,
+          623.0
+        ]
+      },
+      {
+        "parent": [
+          268.0,
+          394.0
+        ],
+        "clone_target_model": [
+          452.0,
+          577.0
+        ]
+      },
+      {
+        "parent": [
+          275.0,
+          440.0
+        ],
+        "clone_target_model": [
+          445.0,
+          531.0
+        ]
+      },
+      {
+        "parent": [
+          256.0,
+          487.0
+        ],
+        "clone_target_model": [
+          464.0,
+          484.0
+        ]
+      },
+      {
+        "parent": [
+          335.0,
+          533.0
+        ],
+        "clone_target_model": [
+          385.0,
+          438.0
+        ]
+      },
+      {
+        "parent": [
+          326.0,
+          556.0
+        ],
+        "clone_target_model": [
+          394.0,
+          415.0
+        ]
+      },
+      {
+        "parent": [
+          315.0,
+          576.0
+        ],
+        "clone_target_model": [
+          405.0,
+          395.0
+        ]
+      }
+    ],
+    "landmark_note": "Derived from the fitted endpoint model, not independent manual measurements or proof by themselves."
+  },
+  {
+    "case": "C",
+    "source_frame": 499,
+    "target_frame": 520,
+    "endpoint_model": "rotation_z",
+    "pivot_or_axis_source_pixels": [
+      359.5,
+      485.5
+    ],
+    "parent_translation_px": [
+      0,
+      0
+    ],
+    "union_mask_iou_at_gray_threshold180": 0.9813875816001214,
+    "interpretation": "Raster endpoint fit, not original author pivot or proof of intermediate easing. Pixel-center coordinate convention; registration uncertainty about1px.",
+    "model_landmark_pairs": [
+      {
+        "parent": [
+          313.0,
+          344.0
+        ],
+        "clone_target_model": [
+          406.0,
+          627.0
+        ]
+      },
+      {
+        "parent": [
+          306.0,
+          362.0
+        ],
+        "clone_target_model": [
+          413.0,
+          609.0
+        ]
+      },
+      {
+        "parent": [
+          427.0,
+          374.0
+        ],
+        "clone_target_model": [
+          292.0,
+          597.0
+        ]
+      },
+      {
+        "parent": [
+          452.0,
+          396.0
+        ],
+        "clone_target_model": [
+          267.0,
+          575.0
+        ]
+      },
+      {
+        "parent": [
+          491.0,
+          420.0
+        ],
+        "clone_target_model": [
+          228.0,
+          551.0
+        ]
+      },
+      {
+        "parent": [
+          234.0,
+          453.0
+        ],
+        "clone_target_model": [
+          485.0,
+          518.0
+        ]
+      },
+      {
+        "parent": [
+          310.0,
+          508.0
+        ],
+        "clone_target_model": [
+          409.0,
+          463.0
+        ]
+      },
+      {
+        "parent": [
+          394.0,
+          538.0
+        ],
+        "clone_target_model": [
+          325.0,
+          433.0
+        ]
+      }
+    ],
+    "landmark_note": "Derived from the fitted endpoint model, not independent manual measurements or proof by themselves."
+  },
+  {
+    "case": "J",
+    "source_frame": 652,
+    "target_frame": 673,
+    "endpoint_model": "mirror_y",
+    "pivot_or_axis_source_pixels": 359.5,
+    "parent_translation_px": [
+      0,
+      0
+    ],
+    "union_mask_iou_at_gray_threshold180": 0.9846779003877125,
+    "interpretation": "Raster endpoint fit, not original author pivot or proof of intermediate easing. Pixel-center coordinate convention; registration uncertainty about1px.",
+    "stem_gap_row400_px": 11,
+    "mirror_axis_side_vs_original_facing_edge": "left",
+    "brief_correction": "Source facing edge atrow400 is365 before clone and366 after; final band gap11 yields edge-midpoint360.5, while whole-contour fit axis359.5 differs1px. Use consistent definitions and report raster residual rather than asserting exact equality.",
+    "model_landmark_pairs": [
+      {
+        "parent": [
+          361.0,
+          325.0
+        ],
+        "clone_target_model": [
+          358.0,
+          325.0
+        ]
+      },
+      {
+        "parent": [
+          393.0,
+          365.0
+        ],
+        "clone_target_model": [
+          326.0,
+          365.0
+        ]
+      },
+      {
+        "parent": [
+          391.0,
+          419.0
+        ],
+        "clone_target_model": [
+          328.0,
+          419.0
+        ]
+      },
+      {
+        "parent": [
+          374.0,
+          473.0
+        ],
+        "clone_target_model": [
+          345.0,
+          473.0
+        ]
+      },
+      {
+        "parent": [
+          388.0,
+          501.0
+        ],
+        "clone_target_model": [
+          331.0,
+          501.0
+        ]
+      },
+      {
+        "parent": [
+          388.0,
+          543.0
+        ],
+        "clone_target_model": [
+          331.0,
+          543.0
+        ]
+      },
+      {
+        "parent": [
+          389.0,
+          587.0
+        ],
+        "clone_target_model": [
+          330.0,
+          587.0
+        ]
+      },
+      {
+        "parent": [
+          273.0,
+          623.0
+        ],
+        "clone_target_model": [
+          446.0,
+          623.0
+        ]
+      }
+    ],
+    "landmark_note": "Derived from the fitted endpoint model, not independent manual measurements or proof by themselves.",
+    "final_band_edge_midpoint_px": 360.5
+  },
+  {
+    "case": "L2",
+    "source_frame": 799,
+    "target_frame": 829,
+    "endpoint_model": "rotation_z",
+    "pivot_or_axis_source_pixels": [
+      359.5,
+      485.5
+    ],
+    "parent_translation_px": [
+      0,
+      0
+    ],
+    "union_mask_iou_at_gray_threshold180": 0.9953982101013523,
+    "interpretation": "Raster endpoint fit, not original author pivot or proof of intermediate easing. Pixel-center coordinate convention; registration uncertainty about1px.",
+    "model_landmark_pairs": [
+      {
+        "parent": [
+          299.0,
+          283.0
+        ],
+        "clone_target_model": [
+          420.0,
+          688.0
+        ]
+      },
+      {
+        "parent": [
+          327.0,
+          367.0
+        ],
+        "clone_target_model": [
+          392.0,
+          604.0
+        ]
+      },
+      {
+        "parent": [
+          315.0,
+          424.0
+        ],
+        "clone_target_model": [
+          404.0,
+          547.0
+        ]
+      },
+      {
+        "parent": [
+          487.0,
+          469.0
+        ],
+        "clone_target_model": [
+          232.0,
+          502.0
+        ]
+      },
+      {
+        "parent": [
+          467.0,
+          509.0
+        ],
+        "clone_target_model": [
+          252.0,
+          462.0
+        ]
+      },
+      {
+        "parent": [
+          440.0,
+          543.0
+        ],
+        "clone_target_model": [
+          279.0,
+          428.0
+        ]
+      },
+      {
+        "parent": [
+          321.0,
+          570.0
+        ],
+        "clone_target_model": [
+          398.0,
+          401.0
+        ]
+      },
+      {
+        "parent": [
+          316.0,
+          589.0
+        ],
+        "clone_target_model": [
+          403.0,
+          382.0
+        ]
+      }
+    ],
+    "landmark_note": "Derived from the fitted endpoint model, not independent manual measurements or proof by themselves."
+  },
+  {
+    "case": "C_pre_rotation",
+    "source_frame": 481,
+    "target_frame": 499,
+    "cw_angle_degrees_best_raster_fit": 34.75,
+    "centroid_aligned_iou": 0.969764366434239,
+    "affine_translation_px": [
+      402.8069205306981,
+      -206.72197081486007
+    ],
+    "note": "Rotation plus translation is fitted between raster poses; not a measured original pivot. Initial C already has serif terminals; preceding width/position changes are not proof of a Sans-to-serif morph."
+  }
+]

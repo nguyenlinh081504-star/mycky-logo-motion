@@ -479,3 +479,140 @@ Các ca bên dưới dùng video do Linh chỉ định công khai. Cửa sổ đ
 **Giới hạn chứng cứ:** Nền trắng chỉ cho thấy H trở thành trắng, không chứng minh file gốc có alpha. Miền trừ thật là đề xuất để xuất logo tái sử dụng. Thứ tự draw-prefix của mỗi nét hoa văn chưa được chứng minh.
 
 **Soi ở 0,25×:** Tô trắng giả khoảng âm làm lộ mảng trên nền khác; Bridge đứt lúc uốn; Dư viền xám sau khi đã hoàn tất; xám trong pha chuyển là chủ ý.
+
+## Bộ mẫu đo v6 — 6 ca đối xứng, tổng25ca
+
+[Thư viện26clip/6nguồn](reference-library-v6.md) · [Toán học và giới hạn fit](symmetry-math.md) · [PTS thật](measured-study-v6.json). Giữ nguyên F01–F61. Nguồn6 VFR nên frame không tương đương k/30.
+
+### P — POUPOUJES · F62 · nhánh9
+
+[Clip](../assets/reference-library-v6/clips/21_P_POUPOUJES.mp4) · [Nguồn](../assets/reference-library-v6/originals/06_SYMMETRY_CASES_FULL.mp4) · [Contact](../assets/reference-library-v6/evidence/P_morph_observed.jpg) · [Fit raster](../assets/reference-library-v6/evidence/symmetry_fit_evidence.json)
+
+**Quan sát theo frame/PTS nguồn:**
+
+- F27–F39 / 0.900–1.300s: P đặc đổi thanh đậm, mở đáy bowl và vát chân.
+- F39–F49 / 1.300–1.633s: Giữ dáng P trước khi bản thứ hai chuyển động.
+- F49–F68 / 1.633–2.267s: Module thứ hai quay CW; phần đuôi cha còn giữ.
+
+**Bản đồ vai nét:** Bowl và đoạn trụ P → core dùng để tạo bản quay. Phần trụ kéo dài ở bản cha → strand giữ riêng; toàn P không phải module đối xứng nguyên vẹn đã được chứng minh.
+
+**Cách dựng đề xuất:**
+
+1. Register parent và target; thử half-turn toàn glyph trước, kiểm residual contour thay vì lấy tâm bbox làm pivot ngay.
+2. Mô hình tái dựng phù hợp hơn: tách core P ngắn và phần đuôi trụ cha; spawn core trùng source, quay CW quanh pivot đã fit, giữ đuôi cha.
+3. Kiểm birth coverage không nhảy, bowl đảo đúng xuống-trái, hai trụ có khe; không thêm trượt bù ở cuối.
+
+**Giới hạn chứng cứ:** Fit toàn P quanh tâm bbox icon chỉ IoU~0.645. Core ngắn + đuôi cha riêng đạt~0.982. Không khôi phục được tác giả dùng glyph ngắn, clip hay layer khác. Pivot fit core gần(359.5,440), không phải tâm bbox toàn icon; nằm bên phải trụ cha. Không học câu cả6ca đều clone nguyên glyph từ brief.
+
+**Soi0,25×:** Quay nguyên P làm thừa đuôi ở phía trên và lệch bowl; Dùng tâm bbox thay pivot module; Dùng endpoint180° để đoán CW/CCW.
+
+### B — BOHEMIA · F63 · nhánh9
+
+[Clip](../assets/reference-library-v6/clips/22_B_BOHEMIA.mp4) · [Nguồn](../assets/reference-library-v6/originals/06_SYMMETRY_CASES_FULL.mp4) · [Contact](../assets/reference-library-v6/evidence/B_morph_observed.jpg) · [Fit raster](../assets/reference-library-v6/evidence/symmetry_fit_evidence.json)
+
+**Quan sát theo frame/PTS nguồn:**
+
+- F162–F183 / 5.400–6.100s: B mở khe giữa bowl và trụ, đổi thanh đậm/serif.
+- F183–F193 / 6.100–6.433s: Giữ B cách điệu trước phản chiếu.
+- F193–F207 / 6.433–6.900s: Bowl bản sao hẹp qua cạnh rồi mở sang trái.
+
+**Bản đồ vai nét:** Hai bowl B nhỏ trên/lớn dưới → hai cánh giữ chiều cao sau phản chiếu. Thân giữa → một miền dùng chung; serif hai phía hoàn thiện theo artwork.
+
+**Cách dựng đề xuất:**
+
+1. Fit phản chiếu trái–phải trên ít nhất3 cặp landmark, kiểm cả outer/inner contour và độ cao hai bowl.
+2. Giữ body trụ một owner; union coverage trước render, hoặc tách wing/serif đúng đích. Không cộng alpha và không ép mọi serif bất đối xứng của trụ đứng yên.
+3. Mô hình trực giao dùng cos(pi*s) trên x, y giữ nguyên; kiểm hẹp qua trục mà không tráo sang glyph khác.
+
+**Giới hạn chứng cứ:** Đích và các trạng thái hẹp tương thích phản chiếu trái–phải, không chứng minh tác giả dựng layer3D. Fit union mask endpoint~0.994. Row450 của source và đích đều có trụ[344,376), rộng32px; serif trên/dưới có mở rộng đối xứng theo đích.
+
+**Soi0,25×:** Quay Z180 làm đổi bowl nhỏ/lớn trên–dưới; Alpha chồng làm bẩn viền trụ chung; Xóa cả serif bên mới để giữ trụ cứng quá mức.
+
+### L1 — LISTUDIO · F64 · nhánh9
+
+[Clip](../assets/reference-library-v6/clips/23_L1_LISTUDIO.mp4) · [Nguồn](../assets/reference-library-v6/originals/06_SYMMETRY_CASES_FULL.mp4) · [Contact](../assets/reference-library-v6/evidence/L1_morph_observed.jpg) · [Fit raster](../assets/reference-library-v6/evidence/symmetry_fit_evidence.json)
+
+**Quan sát theo frame/PTS nguồn:**
+
+- F361–F374 / 12.600–13.067s: L đổi italic, serif và terminal giọt ở chân.
+- F374–F382 / 13.067–13.400s: Giữ L đã hoàn thiện.
+- F382–F399 / 13.400–14.000s: Clone quay CW; cả cặp đổi vị trí vào khung đích.
+
+**Bản đồ vai nét:** Trụ L và chân → module italic có terminal giọt. Module quay180 → đầu đối diện của khung ngắm; giọt giữ hình tròn trong phép quay cứng.
+
+**Cách dựng đề xuất:**
+
+1. Fit source/target ở cùng scale; đóng băng module italic trước spawn.
+2. Tính pivot trong không gian module đã register, áp cùng translation căn tâm cho parent và clone. Không yêu cầu parent đứng yên ở tọa độ màn hình nếu mẫu có dịch cụm.
+3. Giữ góc italic trong snapshot; quay thêm180° trên góc đã có, không gán rotation tuyệt đối làm mất pose nguồn.
+
+**Giới hạn chứng cứ:** Fit endpoint bằng quay+dịch parent xấp xỉ(-78,-25)px đạtIoU~0.961; đây là phép đo raster có residual, không là tọa độ gốc. Timing VFR không lấy frame/30. Không khóa góc italic14° từ ước lượng brief.
+
+**Soi0,25×:** Mất góc italic do overwrite rotation; Parent đứng im còn clone tự sửa tâm; Giọt méo vì scaleX/Y lẫn trong rotation.
+
+### C — COSHECI · F65 · nhánh9
+
+[Clip](../assets/reference-library-v6/clips/24_C_COSHECI.mp4) · [Nguồn](../assets/reference-library-v6/originals/06_SYMMETRY_CASES_FULL.mp4) · [Contact](../assets/reference-library-v6/evidence/C_morph_observed.jpg) · [Fit raster](../assets/reference-library-v6/evidence/symmetry_fit_evidence.json)
+
+**Quan sát theo frame/PTS nguồn:**
+
+- F465–F481 / 16.533–17.133s: C có serif sẵn; dáng rộng và vị trí đang ổn định.
+- F483–F492 / 17.200–17.567s: C nghiêng CW vào pose chéo trước clone.
+- F492–F500 / 17.567–17.833s: Giữ C đã nghiêng.
+- F500–F520 / 17.833–18.500s: Sinh clone từ pose nghiêng và quay CW thành cặp.
+
+**Bản đồ vai nét:** C đã có terminal serif ở entry → module ổn định trước pre-rotation. Pose C nghiêng → snapshot chung cho parent và bản thứ hai; hai cung giữ khoảng âm chéo.
+
+**Cách dựng đề xuất:**
+
+1. Không bịa source Sans: dùng đúng C có serif đã quan sát; chỉ chuyển contour/pose nếu artwork mới yêu cầu.
+2. Fit pre-rotation riêng; raster F481→F499 gần34.75°CW kèm dịch, không dùng cố định25°. Chụp pose đã nghiêng làm source clone.
+3. Quay snapshot thêm180° quanh pivot đã fit. Nếu dùng group3×3, áp pre-transform trước half-turn; kiểm order ma trận.
+
+**Giới hạn chứng cứ:** C entry đã có serif. Fit pre-angle~34.75° cóIoU~0.970, là ước lượng giữa hai ảnh raster, không góc/pivot source gốc. Cặp cuối fit~0.981. Nghiêng trước là yêu cầu của cấu trúc mẫu này, không là lệnh cho mọi chữ C.
+
+**Soi0,25×:** Clone từ C chưa nghiêng; Dùng25° cứng từ brief dù overlay sai; Gán180° tuyệt đối làm reset góc đã có.
+
+### J — JINGMEIQI · F66 · nhánh9
+
+[Clip](../assets/reference-library-v6/clips/25_J_JINGMEIQI.mp4) · [Nguồn](../assets/reference-library-v6/originals/06_SYMMETRY_CASES_FULL.mp4) · [Contact](../assets/reference-library-v6/evidence/J_morph_observed.jpg) · [Fit raster](../assets/reference-library-v6/evidence/symmetry_fit_evidence.json)
+
+**Quan sát theo frame/PTS nguồn:**
+
+- F622–F637 / 22.100–22.600s: J mảnh hóa, thêm gai lưng và terminal giọt.
+- F637–F658 / 22.600–23.300s: Giữ J hoàn thiện trước phản chiếu.
+- F658–F670 / 23.300–23.700s: Bản thứ hai hẹp qua cạnh rồi mở sang trái.
+
+**Bản đồ vai nét:** Trụ J gốc ở phải → trụ thứ nhất. Module phản chiếu sang trái → trụ thứ hai, giữ độ cao terminal giọt. Hai hook đáy → giao đáy có owner và khoảng âm theo đích.
+
+**Cách dựng đề xuất:**
+
+1. Đo cạnh trụ hướng vào khe; clone ở trái thì axis=edge-gap/2, ở phải thì edge+gap/2. Không dùng dấu cộng vô điều kiện.
+2. Phản chiếu y giữ nguyên; union giao đáy đúng artwork, không hợp hai trụ thành một.
+3. Kiểm midpoint nhiều landmark và full silhouette. Ví dụ toán học edge366/gap12 cho axis360 khi clone trái. Axis fit contour359.5 và midpoint khe cuối360.5 lệch1px do raster/register; không coi là cùng một số đo tuyệt đối.
+
+**Giới hạn chứng cứ:** Fit phản chiếu endpoint~0.985. Row400 cho hai trụ[323,355) và[366,397), khe11px. Brief mô tả clone sang phải/dấu+ không khớp pose nguồn này; định nghĩa cạnh và hướng phải ghi rõ. Raster hẹp không khôi phục được layer3D.
+
+**Soi0,25×:** Quay Z180 làm lật giọt xuống dưới; Dùng edge+gap/2 dù clone sang trái; Union luôn hai trụ làm mất khe.
+
+### L2 — LUCKY LIFE · F67 · nhánh9
+
+[Clip](../assets/reference-library-v6/clips/26_L2_LUCKY LIFE.mp4) · [Nguồn](../assets/reference-library-v6/originals/06_SYMMETRY_CASES_FULL.mp4) · [Contact](../assets/reference-library-v6/evidence/L2_morph_observed.jpg) · [Fit raster](../assets/reference-library-v6/evidence/symmetry_fit_evidence.json)
+
+**Quan sát theo frame/PTS nguồn:**
+
+- F772–F790 / 27.100–27.700s: L thành trụ vát và cung cong nhọn.
+- F790–F809 / 27.700–28.333s: Giữ module cong đã rõ.
+- F809–F829 / 28.333–29.000s: Clone quay CW, hai cung và trụ vào đích.
+
+**Bản đồ vai nét:** Trụ L → thanh vát hai đầu. Chân L → cung lưỡi liềm; cùng trụ tạo một module hoàn chỉnh. Bản quay180 → thanh/cung phía đối diện, giao cắt giữ owner.
+
+**Cách dựng đề xuất:**
+
+1. Đóng băng width/tangent của trụ và cung trước clone; không vừa đổi độ cong vừa quay để che fit sai.
+2. Fit tâm half-turn bằng nhiều cặp landmark và contour; target raster phù hợp tâm~(359.5,485.5).
+3. Sinh bản trùng snapshot và quay CW; giữ giao cung–trụ, khe và đầu nhọn ở toàn bộ các q.
+
+**Giới hạn chứng cứ:** Fit endpoint union~0.995, không chứng minh tất cả frame trung gian sạch hoặc easing tác giả. Cùng chữL và half-turn với L1 nhưng module, pivot tương đối và translation khác.
+
+**Soi0,25×:** Dùng geometry/pivot L1 cho L2; Đầu cung cắt trụ thành mảng đen không có owner; Thêm overshoot/yoyo hoặc trượt bù ở cuối.

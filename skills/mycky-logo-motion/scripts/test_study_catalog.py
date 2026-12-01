@@ -4,6 +4,7 @@ from pathlib import Path
 S=Path(__file__).resolve().parents[1]
 BASE='2ceee4b9056fd270963dcde45d25d8642a0165856f100904b845381ac11fed86'
 BASE55='348617ea32896a91672602c61d95999f211fc47c52058ff5cd3411a4a8d3f2e5'
+BASE61='e9744eda1bbcb92fd006b135b8460da7b68d2e06fbed7352f2b97c4604dbdde4'
 class StudyCatalogTests(unittest.TestCase):
  def test_existing_42_are_preserved(self):
   a=json.loads((S/'references/formulas.json').read_text(encoding='utf-8'))
@@ -13,13 +14,17 @@ class StudyCatalogTests(unittest.TestCase):
   a=json.loads((S/'references/formulas.json').read_text(encoding='utf-8'))
   b=json.dumps(a['formulas'][:55],ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()
   self.assertEqual(hashlib.sha256(b).hexdigest(),BASE55)
- def test_all_19_cases_have_real_evidence_and_reusable_formula(self):
+ def test_existing_61_are_preserved(self):
   a=json.loads((S/'references/formulas.json').read_text(encoding='utf-8'))
-  study=json.loads((S/'references/measured-study-v5.json').read_text(encoding='utf-8'))
-  self.assertEqual(a['count'],61);self.assertEqual(len(a['formulas']),61)
-  cases=study['cases'];self.assertEqual(len(cases),19)
-  self.assertEqual({x['mechanism_type'] for x in cases},set(range(1,9)))
-  self.assertEqual(len({x['id'] for x in cases}),19)
+  b=json.dumps(a['formulas'][:61],ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()
+  self.assertEqual(hashlib.sha256(b).hexdigest(),BASE61)
+ def test_all_25_cases_have_real_evidence_and_reusable_formula(self):
+  a=json.loads((S/'references/formulas.json').read_text(encoding='utf-8'))
+  study=json.loads((S/'references/measured-study-v6.json').read_text(encoding='utf-8'))
+  self.assertEqual(a['count'],67);self.assertEqual(len(a['formulas']),67)
+  cases=study['cases'];self.assertEqual(len(cases),25)
+  self.assertEqual({x['mechanism_type'] for x in cases},set(range(1,10)))
+  self.assertEqual(len({x['id'] for x in cases}),25)
   by_id={f['id']:f for f in a['formulas']}
   for c in cases:
    self.assertIn(c['formula_id'],by_id)
@@ -34,7 +39,7 @@ class StudyCatalogTests(unittest.TestCase):
    f=by_id[c['formula_id']];self.assertEqual(f['evidence']['case_id'],c['id'])
    self.assertTrue(f['requirements']);self.assertTrue(f['acceptance'])
  def test_policy_and_portable_resources(self):
-  a=json.loads((S/'references/measured-study-v5.json').read_text(encoding='utf-8'))
+  a=json.loads((S/'references/measured-study-v6.json').read_text(encoding='utf-8'))
   self.assertFalse(a['policy']['mandatory_placement_hold_for_every_logo'])
   self.assertEqual(a['policy']['minimum_alternative_mechanisms_when_feasible'],3)
   self.assertTrue(a['policy']['target_geometry_decides'])
@@ -44,7 +49,7 @@ class StudyCatalogTests(unittest.TestCase):
  def test_single_glyph_roles_and_local_repeat_scope(self):
   a=json.loads((S/'references/formulas.json').read_text(encoding='utf-8'))
   by_id={f['id']:f for f in a['formulas']}
-  study=json.loads((S/'references/measured-study-v5.json').read_text(encoding='utf-8'))
+  study=json.loads((S/'references/measured-study-v6.json').read_text(encoding='utf-8'))
   cases={c['id']:c for c in study['cases']}
   self.assertEqual(cases['H1']['mechanism_type'],7)
   self.assertEqual(cases['H2']['mechanism_type'],8)
@@ -58,14 +63,28 @@ class StudyCatalogTests(unittest.TestCase):
    self.assertEqual(cases[key]['source_key'],5)
    self.assertEqual(cases[key]['system'],4)
  def test_combined_library_media_and_legacy_paths(self):
-  root=S/'assets/reference-library-v5'
+  root=S/'assets/reference-library-v6'
   m=json.loads((root/'manifest.json').read_text(encoding='utf-8'))
-  self.assertEqual(len(m['cases']),20);self.assertEqual(len(m['originals']),5)
+  self.assertEqual(len(m['cases']),26);self.assertEqual(len(m['originals']),6)
   for c in m['cases']:
    for field in ['file','poster','contact']:self.assertTrue((root/c[field]).is_file())
   for o in m['originals']:self.assertTrue((root/o['path']).is_file())
   self.assertTrue(all(c['file'].startswith('../reference-library-v4/') for c in m['cases'][:14]))
   t=(S/'references/ideation-playbook.md').read_text(encoding='utf-8')
   self.assertIn('H1 / H2',t);self.assertIn('12.',t)
+  self.assertIn('15.',t);self.assertIn('L1 / L2',t)
+ def test_symmetry_cases_scope_and_pts_preserved(self):
+  study=json.loads((S/'references/measured-study-v6.json').read_text(encoding='utf-8'))
+  by={c['id']:c for c in study['cases']}
+  for key in ['P','B','L1','C','J','L2']:
+   c=by[key];self.assertEqual(c['source_key'],6);self.assertEqual(c['mechanism_type'],9)
+   self.assertTrue((S/c['pivot_fit_evidence']).is_file())
+   self.assertTrue(c['native_clip_pts_verified'])
+  self.assertEqual(by['B']['transform_model'],'mirror_y')
+  self.assertEqual(by['J']['transform_model'],'mirror_y')
+  self.assertEqual(by['P']['clone_module_policy'],'prepared_core_plus_parent_tail')
+  self.assertEqual(by['B']['stem_policy'],'shared_union_owner')
+  self.assertEqual(by['J']['stem_policy'],'separated_gap_clone_on_left')
+  self.assertGreater(by['C']['pre_rotation_fit_degrees'],30)
 
 if __name__=='__main__':unittest.main()

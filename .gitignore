@@ -18,3 +18,6 @@ outputs/
 
 # New single-glyph references are in the same explicitly approved public set.
 !skills/mycky-logo-motion/assets/reference-library-v5/**/*.mp4
+
+# Approved symmetry reference set from Linh.
+!skills/mycky-logo-motion/assets/reference-library-v6/**/*.mp4

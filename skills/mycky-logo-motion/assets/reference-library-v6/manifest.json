@@ -1,0 +1,1169 @@
+{
+  "version": 4,
+  "cases": [
+    {
+      "id": "ML",
+      "brand": "MULANJIAJU",
+      "description": "Chồng trụ chung, chuyển serif và mở khe dọc.",
+      "file": "../reference-library-v4/clips/01_ML_MULANJIAJU.mp4",
+      "source": "01_SIX_INTERLOCK_CASES_FULL.mp4",
+      "source_frame_start": 1,
+      "source_frame_end_exclusive": 151,
+      "source_pts_start": 0.033333,
+      "source_pts_end_exclusive": 5.033333,
+      "source_fps": 30,
+      "expected_frames": 150,
+      "extraction": "Frame-aligned re-encode; original 30 fps preserved within this window. Silent study clip; full source retains original audio.",
+      "probe": {
+        "width": 720,
+        "height": 864,
+        "fps": "30/1",
+        "avg_fps": "30/1",
+        "frames": 150,
+        "video_duration": 5.0,
+        "container_duration": 5.0
+      },
+      "sha256": "55769a81112d639d78d1a1e8356366617fd6bb8425e3aba0facb4c3544f14fe3",
+      "poster": "../reference-library-v4/evidence/ML_poster.jpg",
+      "contact": "../reference-library-v4/evidence/ML_contact.jpg",
+      "full_decode": "PASS",
+      "bookmarks": [
+        {
+          "label": "Đặt hai glyph Sans vào trụ chung",
+          "clip_seconds": 1.266667
+        },
+        {
+          "label": "Giữ cấu trúc Sans đã ghép",
+          "clip_seconds": 1.666667
+        },
+        {
+          "label": "Đổi serif và phân hóa nét chéo",
+          "clip_seconds": 1.966667
+        },
+        {
+          "label": "Dải dọc giữa sáng lên thành khe",
+          "clip_seconds": 2.5666670000000003
+        }
+      ]
+    },
+    {
+      "id": "DQ",
+      "brand": "DURGE",
+      "description": "Lồng hai bụng lệch tầng, đổi tương phản nét và tách vùng giao.",
+      "file": "../reference-library-v4/clips/02_DQ_DURGE.mp4",
+      "source": "01_SIX_INTERLOCK_CASES_FULL.mp4",
+      "source_frame_start": 151,
+      "source_frame_end_exclusive": 311,
+      "source_pts_start": 5.033333,
+      "source_pts_end_exclusive": 10.366667,
+      "source_fps": 30,
+      "expected_frames": 160,
+      "extraction": "Frame-aligned re-encode; original 30 fps preserved within this window. Silent study clip; full source retains original audio.",
+      "probe": {
+        "width": 720,
+        "height": 864,
+        "fps": "30/1",
+        "avg_fps": "30/1",
+        "frames": 160,
+        "video_duration": 5.333333,
+        "container_duration": 5.333333
+      },
+      "sha256": "ef6f23fe638296b6af89e3b622ef03f7b8b04f5cf086687fe176818e48b9e382",
+      "poster": "../reference-library-v4/evidence/DQ_poster.jpg",
+      "contact": "../reference-library-v4/evidence/DQ_contact.jpg",
+      "full_decode": "PASS",
+      "bookmarks": [
+        {
+          "label": "D xuống-phải, glyph q/P ngược lên-trái",
+          "clip_seconds": 1.2999999999999998
+        },
+        {
+          "label": "Giữ khung Sans hai tầng",
+          "clip_seconds": 1.7333340000000002
+        },
+        {
+          "label": "Đổi tương phản và mở giao điểm",
+          "clip_seconds": 2.4000000000000004
+        }
+      ]
+    },
+    {
+      "id": "SJ",
+      "brand": "ZIMA BLUE",
+      "description": "Đặt chồng rồi mở móc J ôm và đan với S.",
+      "file": "../reference-library-v4/clips/03_SJ_ZIMA_BLUE.mp4",
+      "source": "01_SIX_INTERLOCK_CASES_FULL.mp4",
+      "source_frame_start": 386,
+      "source_frame_end_exclusive": 536,
+      "source_pts_start": 12.866667,
+      "source_pts_end_exclusive": 17.866667,
+      "source_fps": 30,
+      "expected_frames": 150,
+      "extraction": "Frame-aligned re-encode; original 30 fps preserved within this window. Silent study clip; full source retains original audio.",
+      "probe": {
+        "width": 720,
+        "height": 864,
+        "fps": "30/1",
+        "avg_fps": "30/1",
+        "frames": 150,
+        "video_duration": 5.0,
+        "container_duration": 5.0
+      },
+      "sha256": "afd9a8d9d93d48f6c2083c442b10294230470d1ac9f6ec0447c65395a642ab38",
+      "poster": "../reference-library-v4/evidence/SJ_poster.jpg",
+      "contact": "../reference-library-v4/evidence/SJ_contact.jpg",
+      "full_decode": "PASS",
+      "bookmarks": [
+        {
+          "label": "Ghép Sans lệch trục dọc",
+          "clip_seconds": 1.2666660000000007
+        },
+        {
+          "label": "Giữ bố cục Sans",
+          "clip_seconds": 1.6333330000000004
+        },
+        {
+          "label": "Vuốt S và kéo vòng J",
+          "clip_seconds": 2.0333330000000007
+        }
+      ]
+    },
+    {
+      "id": "QX",
+      "brand": "QIAO XIANG",
+      "description": "Đặt đồng tâm, đổi nét chéo và uốn đuôi vòng.",
+      "file": "../reference-library-v4/clips/04_QX_QIAO_XIANG.mp4",
+      "source": "01_SIX_INTERLOCK_CASES_FULL.mp4",
+      "source_frame_start": 536,
+      "source_frame_end_exclusive": 691,
+      "source_pts_start": 17.866667,
+      "source_pts_end_exclusive": 23.033333,
+      "source_fps": 30,
+      "expected_frames": 155,
+      "extraction": "Frame-aligned re-encode; original 30 fps preserved within this window. Silent study clip; full source retains original audio.",
+      "probe": {
+        "width": 720,
+        "height": 864,
+        "fps": "30/1",
+        "avg_fps": "30/1",
+        "frames": 155,
+        "video_duration": 5.166667,
+        "container_duration": 5.166667
+      },
+      "sha256": "7b57948e20f5ff6be5fb294eb33ae4e7dd992213a780b27e87aa37b8ce0dbd3f",
+      "poster": "../reference-library-v4/evidence/QX_poster.jpg",
+      "contact": "../reference-library-v4/evidence/QX_contact.jpg",
+      "full_decode": "PASS",
+      "bookmarks": [
+        {
+          "label": "Đặt X trong vòng Q",
+          "clip_seconds": 1.3333329999999997
+        },
+        {
+          "label": "Giữ cấu trúc giao Sans",
+          "clip_seconds": 1.6333330000000004
+        },
+        {
+          "label": "Mở serif, phân hóa chéo và uốn đuôi",
+          "clip_seconds": 2.3333329999999997
+        }
+      ]
+    },
+    {
+      "id": "CJ",
+      "brand": "XJJIE BEAUTY",
+      "description": "Ghép lệch chéo, uốn móc và tạo hai đầu giọt nước.",
+      "file": "../reference-library-v4/clips/05_CJ_XJJIE_BEAUTY.mp4",
+      "source": "01_SIX_INTERLOCK_CASES_FULL.mp4",
+      "source_frame_start": 706,
+      "source_frame_end_exclusive": 856,
+      "source_pts_start": 23.533333,
+      "source_pts_end_exclusive": 28.533333,
+      "source_fps": 30,
+      "expected_frames": 150,
+      "extraction": "Frame-aligned re-encode; original 30 fps preserved within this window. Silent study clip; full source retains original audio.",
+      "probe": {
+        "width": 720,
+        "height": 864,
+        "fps": "30/1",
+        "avg_fps": "30/1",
+        "frames": 150,
+        "video_duration": 5.0,
+        "container_duration": 5.0
+      },
+      "sha256": "31e06ead26504711fdf44bb41985f49b4addc9e698ed3c1e9b550384aa44fe4e",
+      "poster": "../reference-library-v4/evidence/CJ_poster.jpg",
+      "contact": "../reference-library-v4/evidence/CJ_contact.jpg",
+      "full_decode": "PASS",
+      "bookmarks": [
+        {
+          "label": "Ghép C/J lệch chéo",
+          "clip_seconds": 1.2666670000000018
+        },
+        {
+          "label": "Giữ Sans đã ghép",
+          "clip_seconds": 1.6333340000000014
+        },
+        {
+          "label": "Vuốt cung và tạo terminal trên",
+          "clip_seconds": 2.033334
+        },
+        {
+          "label": "Terminal dưới hoàn thiện muộn hơn",
+          "clip_seconds": 2.3333340000000007
+        }
+      ]
+    },
+    {
+      "id": "CR",
+      "brand": "CARINO",
+      "description": "C ôm trụ R, đổi nét thanh đậm và khe giao.",
+      "file": "../reference-library-v4/clips/06_CR_CARINO.mp4",
+      "source": "01_SIX_INTERLOCK_CASES_FULL.mp4",
+      "source_frame_start": 856,
+      "source_frame_end_exclusive": 1021,
+      "source_pts_start": 28.533333,
+      "source_pts_end_exclusive": 34.033333,
+      "source_fps": 30,
+      "expected_frames": 165,
+      "extraction": "Frame-aligned re-encode; original 30 fps preserved within this window. Silent study clip; full source retains original audio.",
+      "probe": {
+        "width": 720,
+        "height": 864,
+        "fps": "30/1",
+        "avg_fps": "30/1",
+        "frames": 165,
+        "video_duration": 5.5,
+        "container_duration": 5.5
+      },
+      "sha256": "f90f371cd5c3f7baa23c43c59de42af372c6fa4e9c9cf87b43c4996503ee75ef",
+      "poster": "../reference-library-v4/evidence/CR_poster.jpg",
+      "contact": "../reference-library-v4/evidence/CR_contact.jpg",
+      "full_decode": "PASS",
+      "bookmarks": [
+        {
+          "label": "Ghép C vào trụ R",
+          "clip_seconds": 1.6000000000000014
+        },
+        {
+          "label": "Giữ khung Sans",
+          "clip_seconds": 1.933334000000002
+        },
+        {
+          "label": "Nghiêng, đổi serif và mở giao",
+          "clip_seconds": 2.466667000000001
+        }
+      ]
+    },
+    {
+      "id": "AROFDIEM",
+      "brand": "AROFDIEM",
+      "description": "RA nhường về chữ lõi R/P, đổi serif, thêm vòng nhỏ rồi đan nét còn lại.",
+      "file": "../reference-library-v4/clips/07_AROFDIEM.mp4",
+      "source": "02_AROFDIEM_FULL.mp4",
+      "source_pts_start": 0,
+      "source_pts_end_exclusive": 4.8,
+      "expected_frames": 288,
+      "source_fps": 60,
+      "extraction": "Original video copied byte-for-byte, no retiming.",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "fps": "60/1",
+        "avg_fps": "60/1",
+        "frames": 288,
+        "video_duration": 4.8,
+        "container_duration": 4.8
+      },
+      "sha256": "0995b0a3e41d2a03520afb1c43e4a3bbd968cf4a2e05e8c8e5ea67aeb254147b",
+      "poster": "../reference-library-v4/evidence/AROFDIEM_poster.jpg",
+      "contact": "../reference-library-v4/evidence/AROFDIEM_contact.jpg",
+      "full_decode": "PASS",
+      "bookmarks": [
+        {
+          "label": "A nhường sân",
+          "clip_seconds": 0.6
+        },
+        {
+          "label": "R rút chân thành P",
+          "clip_seconds": 0.8
+        },
+        {
+          "label": "Giữ P lõi",
+          "clip_seconds": 1.166667
+        },
+        {
+          "label": "P đổi serif thư pháp",
+          "clip_seconds": 1.4
+        },
+        {
+          "label": "Thanh mảnh và vòng hở bên trái",
+          "clip_seconds": 1.9
+        },
+        {
+          "label": "Vòm A đi xuyên lõi, kiêm chân R",
+          "clip_seconds": 2.5
+        }
+      ]
+    },
+    {
+      "id": "P180",
+      "brand": "Mẫu nhân đôi xoay 180°",
+      "description": "Bản sao bắt đầu trùng khít, xoay thuận chiều kim đồng hồ 180° quanh tâm cố định; không bay vòng ra ngoài.",
+      "file": "../reference-library-v4/clips/08_P_CLONE_180_LOGO_ONLY.mp4",
+      "source": "03_P_CLONE_SCREENRECORD_FULL.mp4",
+      "source_pts_start": 0,
+      "source_pts_end_exclusive": 4.0,
+      "source_fps": 30,
+      "expected_frames": 109,
+      "extraction": "Logo region cropped without upscaling. VFR presentation timestamps preserved; no frame interpolation or time compression. Full screen recording preserved separately.",
+      "crop_xywh": [
+        130,
+        330,
+        490,
+        450
+      ],
+      "source_frame_pts": "../reference-library-v4/evidence/P180_source_frame_pts.json",
+      "observed_rotation_source_frames": [
+        39,
+        49
+      ],
+      "observed_rotation_source_pts": [
+        1.433333,
+        1.766667
+      ],
+      "probe": {
+        "width": 490,
+        "height": 450,
+        "fps": "30/1",
+        "avg_fps": "3270/119",
+        "frames": 109,
+        "video_duration": 3.966667,
+        "container_duration": 3.966667
+      },
+      "sha256": "dd6cfd9a3bfffe8355930095583129e3b118e14d9649283ac4e7a13e06e68eee",
+      "poster": "../reference-library-v4/evidence/P180_poster.jpg",
+      "contact": "../reference-library-v4/evidence/P180_contact.jpg",
+      "full_decode": "PASS"
+    },
+    {
+      "id": "TR",
+      "brand": "TRUE-N",
+      "description": "Chập trụ cùng đổi serif rồi mở băng cổ",
+      "file": "../reference-library-v4/clips/09_TR_TRUE-N.mp4",
+      "source": "04_OFFSET_REDUCTION_CASES_FULL.mp4",
+      "source_frame_start": 71,
+      "source_frame_end_exclusive": 246,
+      "source_pts_start": 2.366667,
+      "source_pts_end_exclusive": 8.2,
+      "source_fps": 30,
+      "expected_frames": 175,
+      "extraction": "Frame/PTS-aligned silent study crop of the full scene, without retiming.",
+      "probe": {
+        "width": 720,
+        "height": 874,
+        "fps": "30/1",
+        "avg_fps": "30/1",
+        "frames": 175,
+        "video_duration": 5.833333,
+        "container_duration": 5.833333
+      },
+      "sha256": "4aeb5d2e321c67d682868d7d96f11ee949e88892d94e10bb9175528e8d620864",
+      "poster": "../reference-library-v4/evidence/TR_poster.jpg",
+      "contact": "../reference-library-v4/evidence/TR_contact.jpg",
+      "bookmarks": [
+        {
+          "label": "Trượt chập và đổi serif cùng lúc",
+          "clip_seconds": 2.6
+        },
+        {
+          "label": "Băng ngang cổ sáng dần thành khe",
+          "clip_seconds": 3.1999999999999997
+        }
+      ]
+    },
+    {
+      "id": "SX",
+      "brand": "SEADR XUED",
+      "description": "Cung S kiêm nhánh X, rút nhánh thừa trong khi ghép",
+      "file": "../reference-library-v4/clips/10_SX_SEADR_XUED.mp4",
+      "source": "04_OFFSET_REDUCTION_CASES_FULL.mp4",
+      "source_frame_start": 246,
+      "source_frame_end_exclusive": 426,
+      "source_pts_start": 8.2,
+      "source_pts_end_exclusive": 14.2,
+      "source_fps": 30,
+      "expected_frames": 180,
+      "extraction": "Frame/PTS-aligned silent study crop of the full scene, without retiming.",
+      "probe": {
+        "width": 720,
+        "height": 874,
+        "fps": "30/1",
+        "avg_fps": "30/1",
+        "frames": 180,
+        "video_duration": 6.0,
+        "container_duration": 6.0
+      },
+      "sha256": "66eb7e083aae9f0274d099f0346fcfb56b23122375187093a403d10c1168752c",
+      "poster": "../reference-library-v4/evidence/SX_poster.jpg",
+      "contact": "../reference-library-v4/evidence/SX_contact.jpg",
+      "bookmarks": [
+        {
+          "label": "Vừa chập vừa vuốt serif",
+          "clip_seconds": 2.8000000000000007
+        },
+        {
+          "label": "Nhánh dưới-trái X ngắn dần, chồng thời gian ghép",
+          "clip_seconds": 2.9000000000000004
+        }
+      ]
+    },
+    {
+      "id": "AR",
+      "brand": "AEON RCO",
+      "description": "Tách A, ghép thân nghiêng rồi mọc hairline thay thế",
+      "file": "../reference-library-v4/clips/11_AR_AEON_RCO.mp4",
+      "source": "04_OFFSET_REDUCTION_CASES_FULL.mp4",
+      "source_frame_start": 496,
+      "source_frame_end_exclusive": 676,
+      "source_pts_start": 16.533333,
+      "source_pts_end_exclusive": 22.533333,
+      "source_fps": 30,
+      "expected_frames": 180,
+      "extraction": "Frame/PTS-aligned silent study crop of the full scene, without retiming.",
+      "probe": {
+        "width": 720,
+        "height": 874,
+        "fps": "30/1",
+        "avg_fps": "30/1",
+        "frames": 180,
+        "video_duration": 6.0,
+        "container_duration": 6.0
+      },
+      "sha256": "77507361e07a648b2f92ff6ad3f1a6429e250c650552786d930de433a2d553dd",
+      "poster": "../reference-library-v4/evidence/AR_poster.jpg",
+      "contact": "../reference-library-v4/evidence/AR_contact.jpg",
+      "bookmarks": [
+        {
+          "label": "Phần trái A tách và đi ra phía trái",
+          "clip_seconds": 2.733334000000003
+        },
+        {
+          "label": "Chân phải A ghép cùng trụ R nghiêng",
+          "clip_seconds": 2.8000000000000007
+        },
+        {
+          "label": "Đọc lõi R nghiêng sạch",
+          "clip_seconds": 3.0666670000000025
+        },
+        {
+          "label": "Hairline mọc từ eo ra trái-xuống",
+          "clip_seconds": 3.2666670000000018
+        }
+      ]
+    },
+    {
+      "id": "SG",
+      "brand": "SLIR GOEIK",
+      "description": "Lệch tầng cùng tạo hai dải sóng và khe trong",
+      "file": "../reference-library-v4/clips/12_SG_SLIR_GOEIK.mp4",
+      "source": "04_OFFSET_REDUCTION_CASES_FULL.mp4",
+      "source_frame_start": 676,
+      "source_frame_end_exclusive": 861,
+      "source_pts_start": 22.533333,
+      "source_pts_end_exclusive": 28.7,
+      "source_fps": 30,
+      "expected_frames": 185,
+      "extraction": "Frame/PTS-aligned silent study crop of the full scene, without retiming.",
+      "probe": {
+        "width": 720,
+        "height": 874,
+        "fps": "30/1",
+        "avg_fps": "30/1",
+        "frames": 185,
+        "video_duration": 6.166667,
+        "container_duration": 6.166667
+      },
+      "sha256": "cffa691e0a2b7efd88670b03513be50adf0ed1b31bbab0ecedad7028020feeeb",
+      "poster": "../reference-library-v4/evidence/SG_poster.jpg",
+      "contact": "../reference-library-v4/evidence/SG_contact.jpg",
+      "bookmarks": [
+        {
+          "label": "Dịch lệch và đổi width/cung đồng thời",
+          "clip_seconds": 2.933334000000002
+        },
+        {
+          "label": "Hoàn thiện đầu trong và dải trắng",
+          "clip_seconds": 3.2666670000000018
+        }
+      ]
+    },
+    {
+      "id": "ML2",
+      "brand": "MCARVEY LEYAH",
+      "description": "Chập trụ và lược M trái, sau đó kéo khung hairline",
+      "file": "../reference-library-v4/clips/13_ML2_MCARVEY_LEYAH.mp4",
+      "source": "04_OFFSET_REDUCTION_CASES_FULL.mp4",
+      "source_frame_start": 861,
+      "source_frame_end_exclusive": 1036,
+      "source_pts_start": 28.7,
+      "source_pts_end_exclusive": 34.533333,
+      "source_fps": 30,
+      "expected_frames": 175,
+      "extraction": "Frame/PTS-aligned silent study crop of the full scene, without retiming.",
+      "probe": {
+        "width": 720,
+        "height": 874,
+        "fps": "30/1",
+        "avg_fps": "30/1",
+        "frames": 175,
+        "video_duration": 5.833333,
+        "container_duration": 5.833333
+      },
+      "sha256": "bc0f495ead9df4165ef13a4a1a009cd3bdf90091dee8278c074f1e79fb47db5d",
+      "poster": "../reference-library-v4/evidence/ML2_poster.jpg",
+      "contact": "../reference-library-v4/evidence/ML2_contact.jpg",
+      "bookmarks": [
+        {
+          "label": "Ghép trụ và đổi serif",
+          "clip_seconds": 3.1333330000000004
+        },
+        {
+          "label": "Trụ trái M rút trong cùng cửa sổ ghép",
+          "clip_seconds": 3.233333000000002
+        },
+        {
+          "label": "Hairline từ chân trái mở sang trái",
+          "clip_seconds": 3.7666670000000018
+        }
+      ]
+    },
+    {
+      "id": "WD",
+      "brand": "WAKE&DRUNK",
+      "description": "Mở khe chéo trước, rồi duỗi D thành góc sắc",
+      "file": "../reference-library-v4/clips/14_WD_WAKE&DRUNK.mp4",
+      "source": "04_OFFSET_REDUCTION_CASES_FULL.mp4",
+      "source_frame_start": 1036,
+      "source_frame_end_exclusive": 1226,
+      "source_pts_start": 34.533333,
+      "source_pts_end_exclusive": 40.866667,
+      "source_fps": 30,
+      "expected_frames": 190,
+      "extraction": "Frame/PTS-aligned silent study crop of the full scene, without retiming.",
+      "probe": {
+        "width": 720,
+        "height": 874,
+        "fps": "30/1",
+        "avg_fps": "30/1",
+        "frames": 190,
+        "video_duration": 6.333333,
+        "container_duration": 6.333333
+      },
+      "sha256": "45fb391c035b6698bac976fb9390e7c84ffe55353a9f156bb95aec8e4b91dd83",
+      "poster": "../reference-library-v4/evidence/WD_poster.jpg",
+      "contact": "../reference-library-v4/evidence/WD_contact.jpg",
+      "bookmarks": [
+        {
+          "label": "Khe chéo bắt đầu ở W và cổ D",
+          "clip_seconds": 3.0333340000000035
+        },
+        {
+          "label": "Trượt ghép đồng thời duỗi cung thành tam giác",
+          "clip_seconds": 3.3333340000000007
+        }
+      ]
+    },
+    {
+      "id": "e",
+      "brand": "Energy loop",
+      "description": "Mở e thành vòng có mỏ rồi chia nan xuyên tâm",
+      "file": "../reference-library-v5/clips/15_e_ENERGY_LOOP.mp4",
+      "source": "05_SINGLE_GLYPH_CASES_FULL.mp4",
+      "source_frame_start": 80,
+      "source_frame_end_exclusive": 240,
+      "source_pts_start": 2.666667,
+      "source_pts_end_exclusive": 8.0,
+      "source_fps": 30,
+      "expected_frames": 160,
+      "extraction": "Native-frame/PTS-aligned silent study scene at30fps; no retiming. Full source preserves audio.",
+      "probe": {
+        "width": 720,
+        "height": 864,
+        "fps": "30/1",
+        "avg_fps": "30/1",
+        "frames": 160,
+        "video_duration": 5.333333,
+        "container_duration": 5.333333
+      },
+      "sha256": "721a83c2ea1979b134b8fd62435141f09b3930df0ca8c226f854058f786d66e7",
+      "poster": "../reference-library-v5/evidence/e_poster.jpg",
+      "contact": "../reference-library-v5/evidence/e_morph_observed.jpg",
+      "bookmarks": [
+        {
+          "label": "Thanh ngang tách, nghiêng thành mỏ tâm; thân mở tròn",
+          "clip_seconds": 0.9333330000000002
+        },
+        {
+          "label": "Các khe xuyên tâm hiện dần, tách vòng thành nan",
+          "clip_seconds": 1.633333
+        },
+        {
+          "label": "Màu gradient thay lớp đen sau khi cấu trúc nan rõ",
+          "clip_seconds": 2.3000000000000003
+        }
+      ]
+    },
+    {
+      "id": "H1",
+      "brand": "HOST SYSTEMS",
+      "description": "Bẻ bridge H thành mái rồi thêm node và rãnh mạch",
+      "file": "../reference-library-v5/clips/16_H1_HOST_SYSTEMS.mp4",
+      "source": "05_SINGLE_GLYPH_CASES_FULL.mp4",
+      "source_frame_start": 240,
+      "source_frame_end_exclusive": 400,
+      "source_pts_start": 8.0,
+      "source_pts_end_exclusive": 13.333333,
+      "source_fps": 30,
+      "expected_frames": 160,
+      "extraction": "Native-frame/PTS-aligned silent study scene at30fps; no retiming. Full source preserves audio.",
+      "probe": {
+        "width": 720,
+        "height": 864,
+        "fps": "30/1",
+        "avg_fps": "30/1",
+        "frames": 160,
+        "video_duration": 5.333333,
+        "container_duration": 5.333333
+      },
+      "sha256": "603f9dfbda1701d225fc47f7cbf52f69b134ac93d9f490aab36b0251698de988",
+      "poster": "../reference-library-v5/evidence/H1_poster.jpg",
+      "contact": "../reference-library-v5/evidence/H1_morph_observed.jpg",
+      "bookmarks": [
+        {
+          "label": "Bridge nâng thành mái; hai trụ có chân serif kiến trúc",
+          "clip_seconds": 0.9666669999999993
+        },
+        {
+          "label": "Node mái và node trụ trái lần lượt hiện",
+          "clip_seconds": 1.766667
+        },
+        {
+          "label": "Rãnh xiên và dọc xuất hiện, có overlap với node",
+          "clip_seconds": 2.0
+        },
+        {
+          "label": "Tô màu và thu icon vào lockup",
+          "clip_seconds": 3.266667
+        }
+      ]
+    },
+    {
+      "id": "M",
+      "brand": "EMOULI",
+      "description": "Lộ viền M rồi uốn khung và hiện mặt dây tâm",
+      "file": "../reference-library-v5/clips/17_M_EMOULI.mp4",
+      "source": "05_SINGLE_GLYPH_CASES_FULL.mp4",
+      "source_frame_start": 465,
+      "source_frame_end_exclusive": 645,
+      "source_pts_start": 15.5,
+      "source_pts_end_exclusive": 21.5,
+      "source_fps": 30,
+      "expected_frames": 180,
+      "extraction": "Native-frame/PTS-aligned silent study scene at30fps; no retiming. Full source preserves audio.",
+      "probe": {
+        "width": 720,
+        "height": 864,
+        "fps": "30/1",
+        "avg_fps": "30/1",
+        "frames": 180,
+        "video_duration": 6.0,
+        "container_duration": 6.0
+      },
+      "sha256": "27f5684647b0dd458aa2918f65b3ebd5a822cb7d1a303d9507f91e22baecaa72",
+      "poster": "../reference-library-v5/evidence/M_poster.jpg",
+      "contact": "../reference-library-v5/evidence/M_morph_observed.jpg",
+      "bookmarks": [
+        {
+          "label": "Lòng đặc sáng đều, khung viền đen còn lại",
+          "clip_seconds": 0.7666670000000018
+        },
+        {
+          "label": "Giữ dáng M viền để đọc cấu trúc",
+          "clip_seconds": 1.1666670000000003
+        },
+        {
+          "label": "Các chân và nét V chuyển thành khung cánh đối xứng",
+          "clip_seconds": 1.7666670000000018
+        },
+        {
+          "label": "Toàn vòng giọt nước hiện nhạt rồi đậm dần",
+          "clip_seconds": 2.566666999999999
+        }
+      ]
+    },
+    {
+      "id": "Q",
+      "brand": "QUIER",
+      "description": "Đổi góc Q rồi nhường đuôi dày cho cuống và lá",
+      "file": "../reference-library-v5/clips/18_Q_QUIER.mp4",
+      "source": "05_SINGLE_GLYPH_CASES_FULL.mp4",
+      "source_frame_start": 645,
+      "source_frame_end_exclusive": 795,
+      "source_pts_start": 21.5,
+      "source_pts_end_exclusive": 26.5,
+      "source_fps": 30,
+      "expected_frames": 150,
+      "extraction": "Native-frame/PTS-aligned silent study scene at30fps; no retiming. Full source preserves audio.",
+      "probe": {
+        "width": 720,
+        "height": 864,
+        "fps": "30/1",
+        "avg_fps": "30/1",
+        "frames": 150,
+        "video_duration": 5.0,
+        "container_duration": 5.0
+      },
+      "sha256": "d3973ce7704b30bc4955b50f6f061698314b0c0668ccf904596cfd802a6311bc",
+      "poster": "../reference-library-v5/evidence/Q_poster.jpg",
+      "contact": "../reference-library-v5/evidence/Q_morph_observed.jpg",
+      "bookmarks": [
+        {
+          "label": "Đuôi từ dưới-phải qua phải lên trên-phải, khoảng 90° CCW",
+          "clip_seconds": 0.9333330000000011
+        },
+        {
+          "label": "Giữ dáng đã đổi góc trước thay nét",
+          "clip_seconds": 1.3666669999999996
+        },
+        {
+          "label": "Đuôi dày sáng đi; khe đỉnh và cung trong xuất hiện",
+          "clip_seconds": 1.7333329999999982
+        },
+        {
+          "label": "Lá hình thành phía trên-phải, vòng đổi thanh đậm",
+          "clip_seconds": 2.066666999999999
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "brand": "GDO FITNESS",
+      "description": "Góc hóa G rồi nhân riêng module mũi tên",
+      "file": "../reference-library-v5/clips/19_G_GDO_FITNESS.mp4",
+      "source": "05_SINGLE_GLYPH_CASES_FULL.mp4",
+      "source_frame_start": 815,
+      "source_frame_end_exclusive": 975,
+      "source_pts_start": 27.166667,
+      "source_pts_end_exclusive": 32.5,
+      "source_fps": 30,
+      "expected_frames": 160,
+      "extraction": "Native-frame/PTS-aligned silent study scene at30fps; no retiming. Full source preserves audio.",
+      "probe": {
+        "width": 720,
+        "height": 864,
+        "fps": "30/1",
+        "avg_fps": "30/1",
+        "frames": 160,
+        "video_duration": 5.333333,
+        "container_duration": 5.333333
+      },
+      "sha256": "c545ca4f11dc63ef12c0c915873939702477c48af279ff07a52fd111c3b2c5f1",
+      "poster": "../reference-library-v5/evidence/G_poster.jpg",
+      "contact": "../reference-library-v5/evidence/G_morph_observed.jpg",
+      "bookmarks": [
+        {
+          "label": "Cung G thành các cạnh lục giác nghiêng",
+          "clip_seconds": 1.1666659999999993
+        },
+        {
+          "label": "Giữ khung góc trước lặp vạch",
+          "clip_seconds": 1.6333330000000004
+        },
+        {
+          "label": "Một bản mũi tên cục bộ dịch sang phải",
+          "clip_seconds": 2.1666659999999993
+        },
+        {
+          "label": "Bản mũi tên thứ hai tiếp tục dịch sang phải",
+          "clip_seconds": 2.6000000000000014
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "brand": "SHANGHUAJIAO",
+      "description": "Uốn H thành sóng rồi bọc hoa văn và chuyển sang khoảng âm",
+      "file": "../reference-library-v5/clips/20_H2_SHANGHUAJIAO.mp4",
+      "source": "05_SINGLE_GLYPH_CASES_FULL.mp4",
+      "source_frame_start": 975,
+      "source_frame_end_exclusive": 1165,
+      "source_pts_start": 32.5,
+      "source_pts_end_exclusive": 38.833333,
+      "source_fps": 30,
+      "expected_frames": 190,
+      "extraction": "Native-frame/PTS-aligned silent study scene at30fps; no retiming. Full source preserves audio.",
+      "probe": {
+        "width": 720,
+        "height": 864,
+        "fps": "30/1",
+        "avg_fps": "30/1",
+        "frames": 190,
+        "video_duration": 6.333333,
+        "container_duration": 6.333333
+      },
+      "sha256": "3e7f83118e1285575a4b31a05ac7dc00ddb513607bb164a708bc8d44736c29fe",
+      "poster": "../reference-library-v5/evidence/H2_poster.jpg",
+      "contact": "../reference-library-v5/evidence/H2_morph_observed.jpg",
+      "bookmarks": [
+        {
+          "label": "Hai trụ H thành hai dải sóng; bridge vẫn nối",
+          "clip_seconds": 1.3333330000000032
+        },
+        {
+          "label": "Giữ chữ H sóng đọc được",
+          "clip_seconds": 1.6666669999999968
+        },
+        {
+          "label": "Các nhóm hoa văn vàng lan ra quanh chữ",
+          "clip_seconds": 2.1333330000000004
+        },
+        {
+          "label": "Giữ cụm vàng bao H đen",
+          "clip_seconds": 2.966667000000001
+        },
+        {
+          "label": "H đen chuyển xám rồi trắng trong vùng hoa văn",
+          "clip_seconds": 3.333333000000003
+        }
+      ]
+    },
+    {
+      "id": "P",
+      "brand": "POUPOUJES",
+      "description": "P: quay module lõi, giữ phần đuôi trụ của bản cha",
+      "file": "clips/21_P_POUPOUJES.mp4",
+      "source": "06_SYMMETRY_CASES_FULL.mp4",
+      "source_frame_start": 3,
+      "source_frame_end_exclusive": 138,
+      "source_pts_start": 0.1,
+      "source_pts_end_exclusive": 4.6,
+      "source_fps": 30,
+      "expected_frames": 135,
+      "extraction": "Native VFR frame sequence and every source-relative PTS preserved; silent scene clip, no frame interpolation/retime. Full source retains audio.",
+      "probe": {
+        "width": 720,
+        "height": 940,
+        "fps": "30/1",
+        "avg_fps": "30/1",
+        "frames": 135,
+        "video_duration": 4.5,
+        "container_duration": 4.5
+      },
+      "sha256": "d1ceda034f0f4fa98310b18d7da23d3bce463b034385754fb4ab3d5110cc6d87",
+      "poster": "evidence/P_poster.jpg",
+      "contact": "evidence/P_morph_observed.jpg",
+      "bookmarks": [
+        {
+          "label": "P đặc đổi thanh đậm, mở đáy bowl và vát chân",
+          "clip_seconds": 0.8
+        },
+        {
+          "label": "Giữ dáng P trước khi bản thứ hai chuyển động",
+          "clip_seconds": 1.2
+        },
+        {
+          "label": "Module thứ hai quay CW; phần đuôi cha còn giữ",
+          "clip_seconds": 1.5333329999999998
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "brand": "BOHEMIA",
+      "description": "B: mở khe rồi phản chiếu hai bowl, dùng chung trụ",
+      "file": "clips/22_B_BOHEMIA.mp4",
+      "source": "06_SYMMETRY_CASES_FULL.mp4",
+      "source_frame_start": 138,
+      "source_frame_end_exclusive": 275,
+      "source_pts_start": 4.6,
+      "source_pts_end_exclusive": 9.266667,
+      "source_fps": 30,
+      "expected_frames": 137,
+      "extraction": "Native VFR frame sequence and every source-relative PTS preserved; silent scene clip, no frame interpolation/retime. Full source retains audio.",
+      "probe": {
+        "width": 720,
+        "height": 940,
+        "fps": "30/1",
+        "avg_fps": "411/14",
+        "frames": 137,
+        "video_duration": 4.666667,
+        "container_duration": 4.666667
+      },
+      "sha256": "8dbb247c916c66ab4cb617902c17838f6462816c009b34e04d4d5b2b01583509",
+      "poster": "evidence/B_poster.jpg",
+      "contact": "evidence/B_morph_observed.jpg",
+      "bookmarks": [
+        {
+          "label": "B mở khe giữa bowl và trụ, đổi thanh đậm/serif",
+          "clip_seconds": 0.8000000000000007
+        },
+        {
+          "label": "Giữ B cách điệu trước phản chiếu",
+          "clip_seconds": 1.5
+        },
+        {
+          "label": "Bowl bản sao hẹp qua cạnh rồi mở sang trái",
+          "clip_seconds": 1.8333330000000005
+        }
+      ]
+    },
+    {
+      "id": "L1",
+      "brand": "LISTUDIO",
+      "description": "L1: khóa italic và giọt rồi quay, căn tâm cả cặp",
+      "file": "clips/23_L1_LISTUDIO.mp4",
+      "source": "06_SYMMETRY_CASES_FULL.mp4",
+      "source_frame_start": 339,
+      "source_frame_end_exclusive": 458,
+      "source_pts_start": 11.766667,
+      "source_pts_end_exclusive": 16.266667,
+      "source_fps": 30,
+      "expected_frames": 119,
+      "extraction": "Native VFR frame sequence and every source-relative PTS preserved; silent scene clip, no frame interpolation/retime. Full source retains audio.",
+      "probe": {
+        "width": 720,
+        "height": 940,
+        "fps": "30/1",
+        "avg_fps": "238/9",
+        "frames": 119,
+        "video_duration": 4.5,
+        "container_duration": 4.5
+      },
+      "sha256": "7594071bcd6bdb3534cf81773f93544c4369e633ee31831ad1e016f318fbc271",
+      "poster": "evidence/L1_poster.jpg",
+      "contact": "evidence/L1_morph_observed.jpg",
+      "bookmarks": [
+        {
+          "label": "L đổi italic, serif và terminal giọt ở chân",
+          "clip_seconds": 0.8333329999999997
+        },
+        {
+          "label": "Giữ L đã hoàn thiện",
+          "clip_seconds": 1.3000000000000007
+        },
+        {
+          "label": "Clone quay CW; cả cặp đổi vị trí vào khung đích",
+          "clip_seconds": 1.6333330000000004
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "brand": "COSHECI",
+      "description": "C: register dáng, nghiêng trước rồi sinh bản quay180",
+      "file": "clips/24_C_COSHECI.mp4",
+      "source": "06_SYMMETRY_CASES_FULL.mp4",
+      "source_frame_start": 458,
+      "source_frame_end_exclusive": 583,
+      "source_pts_start": 16.266667,
+      "source_pts_end_exclusive": 20.766667,
+      "source_fps": 30,
+      "expected_frames": 125,
+      "extraction": "Native VFR frame sequence and every source-relative PTS preserved; silent scene clip, no frame interpolation/retime. Full source retains audio.",
+      "probe": {
+        "width": 720,
+        "height": 940,
+        "fps": "30/1",
+        "avg_fps": "250/9",
+        "frames": 125,
+        "video_duration": 4.5,
+        "container_duration": 4.5
+      },
+      "sha256": "e15800045e53bc6a27136aeddfa08ceaf0b913aef8d456ca24b74fef62e1cf47",
+      "poster": "evidence/C_poster.jpg",
+      "contact": "evidence/C_morph_observed.jpg",
+      "bookmarks": [
+        {
+          "label": "C có serif sẵn; dáng rộng và vị trí đang ổn định",
+          "clip_seconds": 0.2666659999999972
+        },
+        {
+          "label": "C nghiêng CW vào pose chéo trước clone",
+          "clip_seconds": 0.9333329999999975
+        },
+        {
+          "label": "Giữ C đã nghiêng",
+          "clip_seconds": 1.2999999999999972
+        },
+        {
+          "label": "Sinh clone từ pose nghiêng và quay CW thành cặp",
+          "clip_seconds": 1.566665999999998
+        }
+      ]
+    },
+    {
+      "id": "J",
+      "brand": "JINGMEIQI",
+      "description": "J: phản chiếu sang trái với hai trụ và khe thật",
+      "file": "clips/25_J_JINGMEIQI.mp4",
+      "source": "06_SYMMETRY_CASES_FULL.mp4",
+      "source_frame_start": 597,
+      "source_frame_end_exclusive": 742,
+      "source_pts_start": 21.266667,
+      "source_pts_end_exclusive": 26.1,
+      "source_fps": 30,
+      "expected_frames": 145,
+      "extraction": "Native VFR frame sequence and every source-relative PTS preserved; silent scene clip, no frame interpolation/retime. Full source retains audio.",
+      "probe": {
+        "width": 720,
+        "height": 940,
+        "fps": "30/1",
+        "avg_fps": "30/1",
+        "frames": 145,
+        "video_duration": 4.833333,
+        "container_duration": 4.833333
+      },
+      "sha256": "80a9dc20f0292a67a7b3e7d50ecbad914454c7916cdc9c2c77c5bbeab585189c",
+      "poster": "evidence/J_poster.jpg",
+      "contact": "evidence/J_morph_observed.jpg",
+      "bookmarks": [
+        {
+          "label": "J mảnh hóa, thêm gai lưng và terminal giọt",
+          "clip_seconds": 0.8333329999999997
+        },
+        {
+          "label": "Giữ J hoàn thiện trước phản chiếu",
+          "clip_seconds": 1.3333329999999997
+        },
+        {
+          "label": "Bản thứ hai hẹp qua cạnh rồi mở sang trái",
+          "clip_seconds": 2.033332999999999
+        }
+      ]
+    },
+    {
+      "id": "L2",
+      "brand": "LUCKY LIFE",
+      "description": "L2: module trụ vát và cung lưỡi liềm quay thành cặp",
+      "file": "clips/26_L2_LUCKY LIFE.mp4",
+      "source": "06_SYMMETRY_CASES_FULL.mp4",
+      "source_frame_start": 742,
+      "source_frame_end_exclusive": 907,
+      "source_pts_start": 26.1,
+      "source_pts_end_exclusive": 31.6,
+      "source_fps": 30,
+      "expected_frames": 165,
+      "extraction": "Native VFR frame sequence and every source-relative PTS preserved; silent scene clip, no frame interpolation/retime. Full source retains audio.",
+      "probe": {
+        "width": 720,
+        "height": 940,
+        "fps": "30/1",
+        "avg_fps": "30/1",
+        "frames": 165,
+        "video_duration": 5.5,
+        "container_duration": 5.5
+      },
+      "sha256": "1395a5ef17d535fc461bcbbcacb98c800766f2090be849cf901d9ef33ff8dad1",
+      "poster": "evidence/L2_poster.jpg",
+      "contact": "evidence/L2_morph_observed.jpg",
+      "bookmarks": [
+        {
+          "label": "L thành trụ vát và cung cong nhọn",
+          "clip_seconds": 1.0
+        },
+        {
+          "label": "Giữ module cong đã rõ",
+          "clip_seconds": 1.5999999999999979
+        },
+        {
+          "label": "Clone quay CW, hai cung và trụ vào đích",
+          "clip_seconds": 2.2333329999999982
+        }
+      ]
+    }
+  ],
+  "originals": [
+    {
+      "path": "../reference-library-v4/originals/01_SIX_INTERLOCK_CASES_FULL.mp4",
+      "sha256": "57815783a6e2e77aa26a6c91891f5d12999955733976ea08ddf850781e971ca6",
+      "probe": {
+        "width": 720,
+        "height": 864,
+        "fps": "30/1",
+        "avg_fps": "39180/1309",
+        "frames": 1306,
+        "video_duration": 43.633333,
+        "container_duration": 43.668141
+      }
+    },
+    {
+      "path": "../reference-library-v4/originals/02_AROFDIEM_FULL.mp4",
+      "sha256": "0995b0a3e41d2a03520afb1c43e4a3bbd968cf4a2e05e8c8e5ea67aeb254147b",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "fps": "60/1",
+        "avg_fps": "60/1",
+        "frames": 288,
+        "video_duration": 4.8,
+        "container_duration": 4.8
+      }
+    },
+    {
+      "path": "../reference-library-v4/originals/03_P_CLONE_SCREENRECORD_FULL.mp4",
+      "sha256": "8a467bbf0de1e02625c3b3e3e0089e6d4d20fa460326a37581d4710925778460",
+      "probe": {
+        "width": 720,
+        "height": 1556,
+        "fps": "30/1",
+        "avg_fps": "109/4",
+        "frames": 109,
+        "video_duration": 4.0,
+        "container_duration": 4.008345
+      }
+    },
+    {
+      "path": "../reference-library-v4/originals/04_OFFSET_REDUCTION_CASES_FULL.mp4",
+      "sha256": "8af1fa727a11de9e07135491a37251d851b23cb44c8aba92159b59f66239c10c",
+      "probe": {
+        "width": 720,
+        "height": 874,
+        "fps": "30/1",
+        "avg_fps": "4458/149",
+        "frames": 1486,
+        "video_duration": 49.666667,
+        "container_duration": 49.666667
+      }
+    },
+    {
+      "path": "../reference-library-v5/originals/05_SINGLE_GLYPH_CASES_FULL.mp4",
+      "sha256": "056fdf8af687194ed303ddae58ce9d3192299f0c0b9f219908f655d85521db7f",
+      "probe": {
+        "width": 720,
+        "height": 864,
+        "fps": "30/1",
+        "avg_fps": "30/1",
+        "frames": 1315,
+        "video_duration": 43.833333,
+        "container_duration": 43.833333
+      }
+    },
+    {
+      "path": "originals/06_SYMMETRY_CASES_FULL.mp4",
+      "sha256": "239acc56178f8c3ed0a5fea48013577d75777f5b6985c687b0a3d9775142d7d7",
+      "probe": {
+        "width": 720,
+        "height": 940,
+        "fps": "30/1",
+        "avg_fps": "13905/484",
+        "frames": 927,
+        "video_duration": 32.266667,
+        "container_duration": 32.266667
+      }
+    }
+  ],
+  "timing_note": "Source6 and P180 are VFR. Every new clip preserves native source-relative frame PTS. Frame controls use explicit decoded PTS for all26clips.",
+  "public_media_authorization": "Linh explicitly requested both sample videos and documentation in this public repository; other project media remain outside this scope.",
+  "layout_note": "Keep reference-library-v4,v5,v6 siblings; old assets remain at their existing locations."
+}

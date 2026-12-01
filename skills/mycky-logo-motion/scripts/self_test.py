@@ -147,5 +147,6 @@ class ExportTests(unittest.TestCase):
             self.assertGreater(float(frames[8][:,:,0].mean()),180)
 
 from test_study_catalog import StudyCatalogTests
+from test_symmetry_geometry import SymmetryGeometryTests
 
 if __name__=='__main__':unittest.main(verbosity=2)

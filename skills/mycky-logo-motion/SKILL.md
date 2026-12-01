@@ -22,7 +22,9 @@ chỉ tăng tốc một phase, đọc [precision refinements](references/precisi
 Có helper và test chạy được; giữ thứ tự riêng trong brief, không mặc định mọi
 logo phải morph trước clone hoặc clone trước morph.
 
-**Xin ý tưởng từ chữ thường + logo đích:** đọc [Ideation playbook](references/ideation-playbook.md) và mở đúng [video mẫu v5](references/reference-library-v5.md). Bộ 19 ca, 8 cơ chế có nhánh riêng cho chữ đơn và tổ hợp chữ; so ML1/ML2, AR/RA, H1/H2 theo artwork đích. Brief đã khóa thì tiếp tục thực hiện, không mở lại vòng chọn.
+**Xin ý tưởng từ chữ thường + logo đích:** đọc [Ideation playbook](references/ideation-playbook.md) và mở đúng [video mẫu v6](references/reference-library-v6.md). Bộ 25 ca, 9 cơ chế có nhánh riêng cho chữ đơn và tổ hợp chữ; so ML1/ML2, AR/RA, H1/H2, L1/L2 theo artwork đích. Brief đã khóa thì tiếp tục thực hiện, không mở lại vòng chọn.
+
+**Quay/lật đối xứng:** đọc [symmetry math](references/symmetry-math.md). Phân biệt Z180° với reflection giữ y; fit pivot/axis bằng nhiều landmark và contour. POUPOUJES cần core riêng, C có pre-angle khoảng35° trong mẫu; không áp tâm bbox hoặc dấu+gap/2 cho mọi pose.
 
 ## Cổng hình học cho mọi logo mới
 
@@ -226,6 +228,12 @@ ID là cơ chế có thể kết hợp, không phải preset ép mọi logo. Đ�
 | F59 | Đổi góc Q rồi nhường đuôi dày cho cuống và lá | Xem Q; khớp anatomy và vai nét trước khi chọn |
 | F60 | Góc hóa G rồi nhân riêng module mũi tên | Xem G; khớp anatomy và vai nét trước khi chọn |
 | F61 | Uốn H thành sóng rồi bọc hoa văn và chuyển sang khoảng âm | Xem H2; khớp anatomy và vai nét trước khi chọn |
+| F62 | P: quay module lõi, giữ phần đuôi trụ của bản cha | Xem P và symmetry-math; fit scope/pivot trước khi animate |
+| F63 | B: mở khe rồi phản chiếu hai bowl, dùng chung trụ | Xem B và symmetry-math; fit scope/pivot trước khi animate |
+| F64 | L1: khóa italic và giọt rồi quay, căn tâm cả cặp | Xem L1 và symmetry-math; fit scope/pivot trước khi animate |
+| F65 | C: register dáng, nghiêng trước rồi sinh bản quay180 | Xem C và symmetry-math; fit scope/pivot trước khi animate |
+| F66 | J: phản chiếu sang trái với hai trụ và khe thật | Xem J và symmetry-math; fit scope/pivot trước khi animate |
+| F67 | L2: module trụ vát và cung lưỡi liềm quay thành cặp | Xem L2 và symmetry-math; fit scope/pivot trước khi animate |
 
 Không chọn bằng tên chữ đơn thuần: B có thể F02 hoặc F31; G có thể vòng mở hoặc
 module lật. F30/F33 không được tự thêm vào concept chữ đã khóa. Module cứng chỉ

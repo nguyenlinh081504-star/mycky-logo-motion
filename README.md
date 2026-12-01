@@ -5,14 +5,15 @@ có quan hệ hình học rõ, triển khai và tự kiểm tra chuyển động
 
 ## Có gì trong skill?
 
-### Bộ nghiên cứu v5 — 19 ca, 8 cơ chế từ video thật
+### Bộ nghiên cứu v6 — 25 ca, 9 cơ chế và toán học đối xứng
 
-- **61 công thức**: giữ nguyên F01–F55, bổ sung F56–F61 cho e, H1, M, Q, G, H2.
-- **20 clip riêng + 5 video đầy đủ**: 19 ca nghiên cứu và mẫu P180 nhân đôi xoay.
-- [Cây chọn 8 cơ chế, 12 câu hỏi](skills/mycky-logo-motion/references/ideation-playbook.md), [casebook](skills/mycky-logo-motion/references/production-casebook.md), [frame/PTS và vai nét](skills/mycky-logo-motion/references/measured-study-v5.json).
-- [Thư viện video và MP4](skills/mycky-logo-motion/references/reference-library-v5.md) · [Player HTML ngoại tuyến](skills/mycky-logo-motion/assets/reference-library-v5/index.html). Tải repository rồi mở player để xem 1×/0,25× và nhảy từng tiểu pha; GitHub chỉ hiển thị source HTML.
-- So sánh ML1/ML2, AR/RA và H1/H2 để chọn theo hình học đích. G chỉ nhân module mũi tên; M hiện cả vòng pendant; Q nhường đuôi dày cho cuống/lá. Không suy source vector hoặc alpha từ raster nền trắng.
-- Linh chỉ định công khai video và tài liệu **của bộ tham khảo này**. Các media khác vẫn cần phạm vi cho phép riêng.
+- **67 công thức**: giữ nguyên F01–F61, bổ sung F62–F67 cho P, B, L1, C, J, L2.
+- **26 clip riêng + 6 nguồn đầy đủ**: 25 ca nghiên cứu và mẫu bổ sung P180.
+- [Cây chọn 9 cơ chế, 15 câu hỏi](skills/mycky-logo-motion/references/ideation-playbook.md), [casebook](skills/mycky-logo-motion/references/production-casebook.md), [frame/PTS](skills/mycky-logo-motion/references/measured-study-v6.json).
+- [Toán học pivot, Z180° và reflection](skills/mycky-logo-motion/references/symmetry-math.md), helper có8test riêng. Một midpoint chưa chứng minh full fit; endpoint180° không xác định chiều quay.
+- [Thư viện MP4](skills/mycky-logo-motion/references/reference-library-v6.md) · [Player HTML ngoại tuyến](skills/mycky-logo-motion/assets/reference-library-v6/index.html). Tải repo rồi mở player; xem1×/0,25×, bookmark tiểu pha và bước bằng PTS thật.
+- Soi lại nguồn đã sửa brief: P nguyên glyph không fit, cần tách core/đuôi cha; C pre-angle gần35°; J clone nằm trái nên dấu gap phải theo phía clone. Nguồn mới làVFR,927frame/32.266667s; không lấyk/30.
+- Video và tài liệu của bộ tham khảo này được Linh chỉ định công khai; media ngoài phạm vi này vẫn giữ riêng.
 
 ### Timeline & Production Director (bổ sung v3)
 
@@ -48,7 +49,7 @@ Kiểm helper mới: `node scripts/test-precision-motion.cjs` và
 
 ### Nội dung nền tảng
 
-- 61 công thức có thể kết hợp (42 nền tảng + 19 ca đo): thu nét, uốn bowl/đuôi, ghép trụ, đan chữ, vẽ cung,
+- 67 công thức có thể kết hợp (42 nền tảng + 25 ca đo): thu nét, uốn bowl/đuôi, ghép trụ, đan chữ, vẽ cung,
   nhân bản, xoay/lật, lắp module, thu icon và hiện wordmark.
 - Phân tích từ 15 video tổng hợp của [@mycky1508](https://www.tiktok.com/@mycky1508),
   khoảng 75 đoạn logo; có ảnh chứng cứ và timecode. Danh mục 189 link là metadata,
