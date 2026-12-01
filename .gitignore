@@ -12,3 +12,6 @@ outputs/
 # Teaching videos are deliberate skill resources.
 !skills/mycky-logo-motion/assets/lessons/*.mp4
 !skills/mycky-logo-motion/assets/lessons/references/*.mp4
+
+# This exact reference set is explicitly approved for public storage by Linh.
+!skills/mycky-logo-motion/assets/reference-library-v4/**/*.mp4

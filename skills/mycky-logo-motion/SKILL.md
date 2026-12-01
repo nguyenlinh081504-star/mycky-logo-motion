@@ -22,6 +22,8 @@ chỉ tăng tốc một phase, đọc [precision refinements](references/precisi
 Có helper và test chạy được; giữ thứ tự riêng trong brief, không mặc định mọi
 logo phải morph trước clone hoặc clone trước morph.
 
+**Xin ý tưởng từ chữ thường + logo đích:** đọc [Ideation playbook](references/ideation-playbook.md) và mở đúng [video mẫu v4](references/reference-library-v4.md). Bộ13ca phân biệt đặt→morph, ghép+morph có overlap, thay hairline, góc hóa và glyph lõi. Brief đã khóa thì tiếp tục triển khai, không mở lại vòng chọn.
+
 ## Cổng hình học cho mọi logo mới
 
 1. **Chuẩn bị chữ:** artwork → glyph rời đầy đủ → bản đồ màu từng vai nét →
@@ -205,6 +207,19 @@ ID là cơ chế có thể kết hợp, không phải preset ép mọi logo. Đ�
 | F40 | Radial k module tùy logo | đếm cánh thật, không ép mọi logo bậc 4 |
 | F41 | Ghép theo lưới vuông góc | LTT, giữ trục/khoảng cách/width chuẩn |
 | F42 | Ba chữ dùng chung diagonal | NYX/ARN, mapping từng nét trước khi ghép |
+| F43 | Chồng trụ rồi mở khe dọc sau đổi serif | Xem ML1 và anatomy đích trước khi chọn |
+| F44 | Lồng lệch tầng và phân lớp hai bụng | Xem DQ và anatomy đích trước khi chọn |
+| F45 | Móc J thành vòng ôm S | Xem SJ và anatomy đích trước khi chọn |
+| F46 | Vòng Q ôm X, serif đỉnh và đuôi sóng | Xem QX và anatomy đích trước khi chọn |
+| F47 | Ghép vòng chéo và tạo terminal giọt nước | Xem CJ và anatomy đích trước khi chọn |
+| F48 | C ôm trụ R và chuyển italic có khe | Xem CR và anatomy đích trước khi chọn |
+| F49 | Chập trụ cùng đổi serif rồi mở băng cổ | Xem TR và anatomy đích trước khi chọn |
+| F50 | Cung S kiêm nhánh X, rút nhánh thừa trong khi ghép | Xem SX và anatomy đích trước khi chọn |
+| F51 | Tách A, ghép thân nghiêng rồi mọc hairline thay thế | Xem AR và anatomy đích trước khi chọn |
+| F52 | Lệch tầng cùng tạo hai dải sóng và khe trong | Xem SG và anatomy đích trước khi chọn |
+| F53 | Chập trụ và lược M trái, sau đó kéo khung hairline | Xem ML2 và anatomy đích trước khi chọn |
+| F54 | Mở khe chéo trước, rồi duỗi D thành góc sắc | Xem WD và anatomy đích trước khi chọn |
+| F55 | Rút về lõi P, thêm vòng rồi đan một nét kiêm hai chữ | Xem AROFDIEM và anatomy đích trước khi chọn |
 
 Không chọn bằng tên chữ đơn thuần: B có thể F02 hoặc F31; G có thể vòng mở hoặc
 module lật. F30/F33 không được tự thêm vào concept chữ đã khóa. Module cứng chỉ

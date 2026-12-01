@@ -1,0 +1,25 @@
+{
+  "reference_media_files": 18,
+  "study_clips": 14,
+  "full_sources": 4,
+  "measured_cases": 13,
+  "formula_count": 55,
+  "all_media_full_decode": "PASS",
+  "all_media_sha256": "PASS",
+  "standalone_embedded_media_sha256": "PASS",
+  "background_playback_windows": 26,
+  "playback_rates": [
+    1,
+    0.25
+  ],
+  "gallery_metadata_loads": 18,
+  "python_tests": {
+    "self_test": 27,
+    "timeline_evidence": 5,
+    "precision_raster": 5
+  },
+  "node_precision_tests": 6,
+  "existing42_semantic_hash_preserved": true,
+  "pressure_review": "No material failure in5 scenarios. Qualified F53 wordmark placement by target artwork.",
+  "visual_review": "Reviewed PTS-labelled native contacts for13cases; all13encoded critical windows played1x/.25x off-screen and playback captures reviewed. Raster does not reveal original vector/boolean/easing code."
+}

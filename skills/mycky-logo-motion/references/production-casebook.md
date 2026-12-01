@@ -1,6 +1,6 @@
-# Production casebook — 12 bài thực chiến / công thức chọn theo geometry
+# Production casebook — ca gốc và13ca đo v4
 
-**Nguồn:** Bản tóm tắt từ các lượt phân tích video/brief thực tế của người dùng. Những mốc sau là ghi chép từ quá trình phân tích trước, **không phải keyframe gốc**. Khi có clip trong project mới, đo lại bằng ffprobe/PTS và đối chiếu frame. Không đặt video/logo của khách vào repository công khai. Các ca chỉ minh họa **cơ chế**; không tái sử dụng hình dạng hoặc tọa độ.
+**Nguồn:** Bản tóm tắt từ các lượt phân tích video/brief thực tế của người dùng. Những mốc sau là ghi chép từ quá trình phân tích trước, **không phải keyframe gốc**. Khi có clip trong project mới, đo lại bằng ffprobe/PTS và đối chiếu frame. Chỉ bộ media tham khảo v4 đã được Linh chỉ định công khai mới được kèm trong repo; media khách khác giữ theo phạm vi riêng. Các ca chỉ minh họa **cơ chế**; không tái sử dụng hình dạng hoặc tọa độ.
 
 ## 1. CIMUNA — C/M thường → vòng C và hai trụ M cong
 
@@ -93,3 +93,247 @@
 4. Để làm mượt: sửa geometry correspondence trước, timing/velocity sau.
 5. Khi user chỉ yêu cầu sửa một đoạn, không rebuild toàn video; nhưng full-regression QA trước giao.
 6. Không hứa khớp 100% nếu thiếu asset, không có clip thực hoặc chưa xem full render.
+
+## Bộ mẫu đo v4 — 13 ca có video và PTS
+
+Các ca bên dưới dùng video do Linh chỉ định công khai. Cửa sổ được đo trên frame thật; sai số onset khoảng1–2frame. Bản đồ nét và gợi ý path là cách triển khai tái dựng, không nhận là source tác giả. [Thư viện14clip](reference-library-v4.md) · [JSON đầy đủ](measured-study-v4.json).
+
+### ML1 — MULANJIAJU · F43 · nhánh1
+
+[Video riêng](../assets/reference-library-v4/clips/01_ML_MULANJIAJU.mp4) · [Video đầy đủ](../assets/reference-library-v4/originals/01_SIX_INTERLOCK_CASES_FULL.mp4) · [Contact đoạn khó](../assets/reference-library-v4/evidence/ML1_morph_observed.jpg)
+
+**Quan sát theo frame nguồn:**
+
+- F39–F51 / 1.300–1.700s: Đặt hai glyph Sans vào trụ chung.
+- F51–F60 / 1.700–2.000s: Giữ cấu trúc Sans đã ghép.
+- F60–F74 / 2.000–2.467s: Đổi serif và phân hóa nét chéo.
+- F78–F85 / 2.600–2.833s: Dải dọc giữa sáng lên thành khe.
+
+**Bản đồ nét:** Trụ phải M và trụ đứng L tạo vùng chung; giữ hai vai nét nhận diện. Hai nhánh V của M đổi dày–mỏng khác nhau; đáy L thành hairline có serif. Vùng giữa mở thành hai vách đứng song song sau khi serif đã đọc rõ.
+
+**Mô hình dựng đề xuất:** Đặt glyph đầy đủ vào registration, khóa trụ/góc chân. → Morph width và serif theo semantic sections; giữ V sắc. → Dùng miền khe cục bộ để mở khoảng âm giữa hai vách; không làm rung trụ.
+
+**Giới hạn quan sát:** Ở frame mẫu, dải dọc sáng lên trên phần lớn chiều cao. Không đủ căn cứ kết luận khe được vẽ từ đỉnh xuống đáy.
+
+**Điểm dễ lỗi:** Khe mọc quá sớm khi còn trượt.; Trụ bị cong hoặc hai vách không song song.
+
+### DQ — DURGE · F44 · nhánh1
+
+[Video riêng](../assets/reference-library-v4/clips/02_DQ_DURGE.mp4) · [Video đầy đủ](../assets/reference-library-v4/originals/01_SIX_INTERLOCK_CASES_FULL.mp4) · [Contact đoạn khó](../assets/reference-library-v4/evidence/DQ_morph_observed.jpg)
+
+**Quan sát theo frame nguồn:**
+
+- F190–F203 / 6.333–6.767s: D xuống-phải, glyph q/P ngược lên-trái.
+- F203–F223 / 6.767–7.433s: Giữ khung Sans hai tầng.
+- F223–F236 / 7.433–7.867s: Đổi tương phản và mở giao điểm.
+
+**Bản đồ nét:** Bụng glyph trái lên trên; bụng D xuống dưới. Hai trụ gần song song; hai khoang âm có vai riêng. Khe tại giao cung/trụ chia rõ lớp trước–sau.
+
+**Mô hình dựng đề xuất:** Đăng ký hai khoang riêng trước morph. → Đổi outer và inner tương ứng, giữ cổ nối. → Chỉ mở khe trong miền giao đã xác định owner.
+
+**Giới hạn quan sát:** Tên chính xác của glyph thứ hai không được suy từ nhãn DQ; hình gần q/P đảo. Boolean/path gốc không thể biết từ raster.
+
+**Điểm dễ lỗi:** Hai khoang sập thành mảng đen.; Cắt khe xuyên mất nét chính.
+
+### SJ — ZIMA BLUE · F45 · nhánh1
+
+[Video riêng](../assets/reference-library-v4/clips/03_SJ_ZIMA_BLUE.mp4) · [Video đầy đủ](../assets/reference-library-v4/originals/01_SIX_INTERLOCK_CASES_FULL.mp4) · [Contact đoạn khó](../assets/reference-library-v4/evidence/SJ_morph_observed.jpg)
+
+**Quan sát theo frame nguồn:**
+
+- F424–F435 / 14.133–14.500s: Ghép Sans lệch trục dọc.
+- F435–F447 / 14.500–14.900s: Giữ bố cục Sans.
+- F447–F458 / 14.900–15.267s: Vuốt S và kéo vòng J.
+
+**Bản đồ nét:** Eo S là trục chéo chính, không đổi thành khe đứt. Móc J thành vòng ngoài dưới; có đầu trên riêng. Dải trắng giữa hai cung đáy giữ độ thoáng.
+
+**Mô hình dựng đề xuất:** Khóa eo S và đáy hai vòng. → Morph tim móc J và width theo độ dài cung. → Giao điểm cần owner ổn định khi hai vòng tách.
+
+**Giới hạn quan sát:** Không suy cùng tâm toán học tuyệt đối từ hai cung nhìn gần đồng tâm.
+
+**Điểm dễ lỗi:** Gãy eo S.; Cung đáy dính chập khi thu lockup.
+
+### QX — QIAO XIANG · F46 · nhánh1
+
+[Video riêng](../assets/reference-library-v4/clips/04_QX_QIAO_XIANG.mp4) · [Video đầy đủ](../assets/reference-library-v4/originals/01_SIX_INTERLOCK_CASES_FULL.mp4) · [Contact đoạn khó](../assets/reference-library-v4/evidence/QX_morph_observed.jpg)
+
+**Quan sát theo frame nguồn:**
+
+- F576–F585 / 19.200–19.500s: Đặt X trong vòng Q.
+- F585–F606 / 19.500–20.200s: Giữ cấu trúc giao Sans.
+- F606–F621 / 20.200–20.700s: Mở serif, phân hóa chéo và uốn đuôi.
+
+**Bản đồ nét:** Outer/inner Q có correspondence riêng. Hai nhánh X có width khác nhau, cùng nút giao. Đuôi Q kéo thành sóng phía dưới-phải.
+
+**Mô hình dựng đề xuất:** Khóa vòng và nút giao trước đổi width. → Giữ một nhánh chéo làm lực chính, nhánh kia rút hairline. → Uốn đuôi từ đúng đầu Q; kiểm tất cả miền âm của target.
+
+**Giới hạn quan sát:** Số miền âm có thể thay đổi theo topology đích; không ép mọi frame giữ một số lỗ chung.
+
+**Điểm dễ lỗi:** Bệt đen tại nút X.; Đuôi sóng mọc rời.
+
+### CJ — XJJIE BEAUTY · F47 · nhánh1
+
+[Video riêng](../assets/reference-library-v4/clips/05_CJ_XJJIE_BEAUTY.mp4) · [Video đầy đủ](../assets/reference-library-v4/originals/01_SIX_INTERLOCK_CASES_FULL.mp4) · [Contact đoạn khó](../assets/reference-library-v4/evidence/CJ_morph_observed.jpg)
+
+**Quan sát theo frame nguồn:**
+
+- F744–F755 / 24.800–25.167s: Ghép C/J lệch chéo.
+- F755–F767 / 25.167–25.567s: Giữ Sans đã ghép.
+- F767–F779 / 25.567–25.967s: Vuốt cung và tạo terminal trên.
+- F776–F792 / 25.867–26.400s: Terminal dưới hoàn thiện muộn hơn.
+
+**Bản đồ nét:** Lưng trái C giữ dày; hai đầu C có cổ mảnh và bầu giọt. J ôm đáy và dựng thanh trên dưới terminal C.
+
+**Mô hình dựng đề xuất:** Đặt hai móc trước khi vuốt nét. → Tạo terminal bằng tim/cổ/width liên tục. → Cho hai terminal có offset tiến độ nếu bám mẫu, giữ tangent G1.
+
+**Giới hạn quan sát:** Hai terminal không hoàn tất đồng thời: terminal dưới còn đổi sau khi giọt trên đã rõ.
+
+**Điểm dễ lỗi:** Giọt bị chắp như hình tròn rời.; Cổ nối gãy hoặc tự giao.
+
+### CR — CARINO · F48 · nhánh1
+
+[Video riêng](../assets/reference-library-v4/clips/06_CR_CARINO.mp4) · [Video đầy đủ](../assets/reference-library-v4/originals/01_SIX_INTERLOCK_CASES_FULL.mp4) · [Contact đoạn khó](../assets/reference-library-v4/evidence/CR_morph_observed.jpg)
+
+**Quan sát theo frame nguồn:**
+
+- F904–F914 / 30.133–30.467s: Ghép C vào trụ R.
+- F914–F930 / 30.467–31.000s: Giữ khung Sans.
+- F930–F942 / 31.000–31.400s: Nghiêng, đổi serif và mở giao.
+
+**Bản đồ nét:** C có hai đầu mở, giữ quan hệ với trụ R. Trụ R, bowl và chân xiên có vai riêng. Khe quanh giao cung/trụ phải còn đọc được ở cỡ nhỏ.
+
+**Mô hình dựng đề xuất:** Một parent skew cho độ nghiêng chung. → Morph bowl/leg và serif từ các nút nguồn. → Boolean giao cục bộ theo target, không xóa trụ.
+
+**Giới hạn quan sát:** Video raster không chứng minh phần mềm gốc đã dùng skew hay sửa path trực tiếp.
+
+**Điểm dễ lỗi:** C và R nghiêng khác góc.; Khe biến mất lúc thu.
+
+### TR — TRUE-N · F49 · nhánh2
+
+[Video riêng](../assets/reference-library-v4/clips/09_TR_TRUE-N.mp4) · [Video đầy đủ](../assets/reference-library-v4/originals/04_OFFSET_REDUCTION_CASES_FULL.mp4) · [Contact đoạn khó](../assets/reference-library-v4/evidence/TR_morph_observed.jpg)
+
+**Quan sát theo frame nguồn:**
+
+- F149–F161 / 4.967–5.367s: Trượt chập và đổi serif cùng lúc.
+- F167–F179 / 5.567–5.967s: Băng ngang cổ sáng dần thành khe.
+
+**Bản đồ nét:** Trụ T và trụ R chập thành vai chung. Thanh T gắn bên trái phần trên thân. Băng cổ tách đỉnh R với thanh T; bowl và chân R giữ liên tục.
+
+**Mô hình dựng đề xuất:** Một progress liên kết translation, width và serif. → Khóa pose thân chung trước khi mở cổ. → Thực hiện khoảng âm bằng miền cổ có biên theo artwork; opacity cục bộ có thể tái tạo mẫu nếu được phép.
+
+**Giới hạn quan sát:** Frame 5.567–5.933s cho thấy băng toàn bề rộng sáng dần. Không xác nhận wipe trái→phải như brief. Wordmark lọt hốc dưới-phải là đặc điểm lockup, không mặc định cho logo khác.
+
+**Điểm dễ lỗi:** Mất đầu trụ R.; Khe bị lệch do hai trụ còn di chuyển.
+
+### SX — SEADR XUED · F50 · nhánh2
+
+[Video riêng](../assets/reference-library-v4/clips/10_SX_SEADR_XUED.mp4) · [Video đầy đủ](../assets/reference-library-v4/originals/04_OFFSET_REDUCTION_CASES_FULL.mp4) · [Contact đoạn khó](../assets/reference-library-v4/evidence/SX_morph_observed.jpg)
+
+**Quan sát theo frame nguồn:**
+
+- F330–F340 / 11.000–11.333s: Vừa chập vừa vuốt serif.
+- F333–F343 / 11.100–11.433s: Nhánh dưới-trái X ngắn dần, chồng thời gian ghép.
+
+**Bản đồ nét:** Cung dưới S cung cấp vai dưới-trái cho cụm đọc X. Nhánh chéo chính X và đầu trên phải vẫn có nguồn rõ. Khe mảnh cạnh lưng S chia vai hai chữ.
+
+**Mô hình dựng đề xuất:** Gán owner vùng cung dùng chung trước. → Co prefix/chiều dài nhánh thừa về nút giao với q cục bộ. → Cho co nhánh và merge chồng thời gian; không thêm một hold giả.
+
+**Giới hạn quan sát:** Rút nhánh đã bắt đầu khi merge/đổi nét đang diễn ra; không phải hai pha tách rời hoàn toàn.
+
+**Điểm dễ lỗi:** Nhánh biến mất bằng fade cả X.; Lưng S phình để che thiếu mapping.
+
+### AR — AEON RCO · F51 · nhánh3
+
+[Video riêng](../assets/reference-library-v4/clips/11_AR_AEON_RCO.mp4) · [Video đầy đủ](../assets/reference-library-v4/originals/04_OFFSET_REDUCTION_CASES_FULL.mp4) · [Contact đoạn khó](../assets/reference-library-v4/evidence/AR_morph_observed.jpg)
+
+**Quan sát theo frame nguồn:**
+
+- F578–F588 / 19.267–19.600s: Phần trái A tách và đi ra phía trái.
+- F580–F588 / 19.333–19.600s: Chân phải A ghép cùng trụ R nghiêng.
+- F588–F593 / 19.600–19.767s: Đọc lõi R nghiêng sạch.
+- F594–F608 / 19.800–20.267s: Hairline mọc từ eo ra trái-xuống.
+
+**Bản đồ nét:** Chân phải A có quan hệ với trụ nghiêng chung. Phần trái A/thanh ngang cũ được nhường khỏi sân. Cung mảnh mới nối từ eo về chân trái; bowl/leg R không bị thay bằng A.
+
+**Mô hình dựng đề xuất:** Tách layer/section cho phần A rời và thân chung. → Cho phần rời exit theo đường được chọn; không tự giả định phải scale nhỏ. → Hold lõi R đã ổn định rồi reveal cung theo arc-length từ eo xuống chân.
+
+**Giới hạn quan sát:** Trong mẫu phần trái A đi vượt mép trái. Không có bằng chứng nó chỉ thu ngắn/tan biến tại chỗ như mô tả brief.
+
+**Điểm dễ lỗi:** Hairline xuất hiện trước khi lõi đứng vững.; Đầu cung mọc rời khỏi eo.
+
+### SG — SLIR GOEIK · F52 · nhánh2
+
+[Video riêng](../assets/reference-library-v4/clips/12_SG_SLIR_GOEIK.mp4) · [Video đầy đủ](../assets/reference-library-v4/originals/04_OFFSET_REDUCTION_CASES_FULL.mp4) · [Contact đoạn khó](../assets/reference-library-v4/evidence/SG_morph_observed.jpg)
+
+**Quan sát theo frame nguồn:**
+
+- F764–F775 / 25.467–25.833s: Dịch lệch và đổi width/cung đồng thời.
+- F774–F783 / 25.800–26.100s: Hoàn thiện đầu trong và dải trắng.
+
+**Bản đồ nét:** G là tầng trên, S xuống dưới với hai thân chéo song hành. Vòm trên G và vòm dưới S rút mảnh. Đầu trong tạo dải trắng dạng S giữa hai dải đậm.
+
+**Mô hình dựng đề xuất:** Morph hai tim sóng và width liên kết. → Giữ riêng hai đầu taper và corridor trắng. → Cleanup cục bộ đi cùng đoạn cuối morph; không buộc một pha xóa độc lập nếu mẫu không đọc ra.
+
+**Giới hạn quan sát:** Tách riêng cleanup khỏi morph chỉ là mô hình triển khai; raster chưa chứng minh đây là hai thao tác độc lập.
+
+**Điểm dễ lỗi:** Hai dải đậm dính thành một cục.; Khoảng trắng chạm 0 ở eo.
+
+### ML2 — MCARVEY LEYAH · F53 · nhánh2
+
+[Video riêng](../assets/reference-library-v4/clips/13_ML2_MCARVEY_LEYAH.mp4) · [Video đầy đủ](../assets/reference-library-v4/originals/04_OFFSET_REDUCTION_CASES_FULL.mp4) · [Contact đoạn khó](../assets/reference-library-v4/evidence/ML2_morph_observed.jpg)
+
+**Quan sát theo frame nguồn:**
+
+- F955–F964 / 31.833–32.133s: Ghép trụ và đổi serif.
+- F958–F965 / 31.933–32.167s: Trụ trái M rút trong cùng cửa sổ ghép.
+- F974–F987 / 32.467–32.900s: Hairline từ chân trái mở sang trái.
+
+**Bản đồ nét:** Trụ phải M chia vai cùng trụ L. Trụ trái M còn một chân serif ngắn làm neo. Nét chéo M giữ nhận diện; đường khung sinh từ chân trái còn lại.
+
+**Mô hình dựng đề xuất:** Giữ cùng timeline cho chập trụ và phần M rút. → Co chiều dài trụ trái về chân, bảo toàn mẩu serif mục tiêu. → Sau khi lõi ổn định mới vẽ hairline; chỉ đặt wordmark dưới khung khi artwork đích có bố cục đó.
+
+**Giới hạn quan sát:** Rút trụ trái chồng thời gian với merge; không được ép thành chỉ xảy ra sau khi mọi trụ đã dừng.
+
+**Điểm dễ lỗi:** Xóa cả chân neo M.; Đường khung nhảy sẵn toàn chiều dài.
+
+### WD — WAKE&DRUNK · F54 · nhánh4
+
+[Video riêng](../assets/reference-library-v4/clips/14_WD_WAKE&DRUNK.mp4) · [Video đầy đủ](../assets/reference-library-v4/originals/04_OFFSET_REDUCTION_CASES_FULL.mp4) · [Contact đoạn khó](../assets/reference-library-v4/evidence/WD_morph_observed.jpg)
+
+**Quan sát theo frame nguồn:**
+
+- F1127–F1136 / 37.567–37.867s: Khe chéo bắt đầu ở W và cổ D.
+- F1136–F1148 / 37.867–38.267s: Trượt ghép đồng thời duỗi cung thành tam giác.
+
+**Bản đồ nét:** Các nhánh W tách theo mặt vát mục tiêu. Trụ và bowl D chia tại khe có định hướng. Bowl D và counter trở thành cạnh/tam giác cùng góc với W.
+
+**Mô hình dựng đề xuất:** Định nghĩa topology phân mảnh có chủ đích và vai từng mảnh. → Đồng bộ translation với đổi cung ra cạnh; giữ corner landmarks. → Khóa hai mặt khe theo cùng slope và kiểm counter tam giác.
+
+**Giới hạn quan sát:** Khe đã thấy khoảng37.600s, sớm hơn mốc37.83s của brief. Không thêm mảnh chỉ để che giao.
+
+**Điểm dễ lỗi:** Mảnh rời không có ancestry.; Bụng D thành blob trước khi ra tam giác.
+
+### AROFDIEM — AROFDIEM · F55 · nhánh5
+
+[Video riêng](../assets/reference-library-v4/clips/07_AROFDIEM.mp4) · [Video đầy đủ](../assets/reference-library-v4/originals/02_AROFDIEM_FULL.mp4) · [Contact đoạn khó](../assets/reference-library-v4/evidence/AROFDIEM_morph_observed.jpg)
+
+**Quan sát theo frame nguồn:**
+
+- F36–F49 / 0.600–0.817s: A nhường sân.
+- F48–F70 / 0.800–1.167s: R rút chân thành P.
+- F70–F84 / 1.167–1.400s: Giữ P lõi.
+- F84–F109 / 1.400–1.817s: P đổi serif thư pháp.
+- F114–F145 / 1.900–2.417s: Thanh mảnh và vòng hở bên trái.
+- F150–F181 / 2.500–3.017s: Vòm A đi xuyên lõi, kiêm chân R.
+
+**Bản đồ nét:** Trụ/bowl R trở thành P lõi; chân R có pha rút riêng. Chi tiết o— neo giữa thân P. Vòm A tiếp tục thành chân R; một strand có hai vai đọc.
+
+**Mô hình dựng đề xuất:** Làm sạch glyph lõi trước khi thêm trang trí. → Vẽ ornament từ nút gắn theo arc-length. → Reveal strand liên tục qua nút giao với ownership rõ.
+
+**Giới hạn quan sát:** Đây là mẫu dự án đã có trên máy, không chứng minh tác giả các video khác dùng cùng engine/path.
+
+**Điểm dễ lỗi:** Lõi P còn stump chân R.; Nét vòm/leg đan bệt tại nút chung.
+
+### Mẫu bổ sung P180 — F22
+
+[Clip crop logo](../assets/reference-library-v4/clips/08_P_CLONE_180_LOGO_ONLY.mp4) · [Bản đầy đủ](../assets/reference-library-v4/originals/03_P_CLONE_SCREENRECORD_FULL.mp4). Clone sinh trùng khít rồi quay Z thuận chiều180° quanh một tâm cố định; không suy sang flipY hoặc đường bay vòng. F39=1.433333s,F49=1.766667s ở source VFR.

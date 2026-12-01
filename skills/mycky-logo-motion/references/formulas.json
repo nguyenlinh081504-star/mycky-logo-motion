@@ -1,7 +1,7 @@
 {
-  "version": 2,
+  "version": 4,
   "language": "vi",
-  "count": 42,
+  "count": 55,
   "claim_boundary": "Sampled visible states/order are observed; construction steps are engineering reconstruction, not original author code. See channel-study for dense review and uncertainties.",
   "formulas": [
     {
@@ -1704,6 +1704,1003 @@
         "image": "assets/lessons/interweave-middle.png",
         "code": "scripts/lesson-core.js",
         "limits": "Teaching geometry; replace measured source/target paths for this artwork. Read visual-playbook for applicability."
+      }
+    },
+    {
+      "id": "F43",
+      "name": "Chồng trụ rồi mở khe dọc sau đổi serif",
+      "features": [
+        "shared-stroke",
+        "source-to-target-anatomy",
+        "mechanism-1"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_visual_review",
+        "case_id": "ML1",
+        "video": "assets/reference-library-v4/originals/01_SIX_INTERLOCK_CASES_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v4/evidence/source1_pts.json",
+        "observed_phases": [
+          {
+            "label": "Đặt hai glyph Sans vào trụ chung",
+            "source_frames": [
+              39,
+              51
+            ],
+            "source_pts_s": [
+              1.3,
+              1.7
+            ]
+          },
+          {
+            "label": "Giữ cấu trúc Sans đã ghép",
+            "source_frames": [
+              51,
+              60
+            ],
+            "source_pts_s": [
+              1.7,
+              2.0
+            ]
+          },
+          {
+            "label": "Đổi serif và phân hóa nét chéo",
+            "source_frames": [
+              60,
+              74
+            ],
+            "source_pts_s": [
+              2.0,
+              2.466667
+            ]
+          },
+          {
+            "label": "Dải dọc giữa sáng lên thành khe",
+            "source_frames": [
+              78,
+              85
+            ],
+            "source_pts_s": [
+              2.6,
+              2.833333
+            ]
+          }
+        ],
+        "claim_boundary": "Visible states and order observed; implementation is engineering reconstruction, not recovered source."
+      },
+      "requirements": [
+        "Artwork target has the required shared stroke/counter/terminal anatomy.",
+        "Register source/target and verify static fit before choosing this formula."
+      ],
+      "implementation": [
+        "Đặt glyph đầy đủ vào registration, khóa trụ/góc chân.",
+        "Morph width và serif theo semantic sections; giữ V sắc.",
+        "Dùng miền khe cục bộ để mở khoảng âm giữa hai vách; không làm rung trụ."
+      ],
+      "avoid": "Khe mọc quá sớm khi còn trượt.; Trụ bị cong hoặc hai vách không song song.",
+      "acceptance": [
+        "Endpoint matches the registered artwork.",
+        "No unintended missing counters, disconnected ends or black junctions.",
+        "Review native intermediate frames plus1x/.25x playback; numeric checks alone do not approve aesthetics."
+      ],
+      "requires_repeated_module": false,
+      "lesson_family": "counter",
+      "lesson_guide": "references/ideation-playbook.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v4/clips/01_ML_MULANJIAJU.mp4",
+        "image": "assets/reference-library-v4/evidence/ML1_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "Ở frame mẫu, dải dọc sáng lên trên phần lớn chiều cao. Không đủ căn cứ kết luận khe được vẽ từ đỉnh xuống đáy."
+      }
+    },
+    {
+      "id": "F44",
+      "name": "Lồng lệch tầng và phân lớp hai bụng",
+      "features": [
+        "shared-stroke",
+        "source-to-target-anatomy",
+        "mechanism-1"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_visual_review",
+        "case_id": "DQ",
+        "video": "assets/reference-library-v4/originals/01_SIX_INTERLOCK_CASES_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v4/evidence/source1_pts.json",
+        "observed_phases": [
+          {
+            "label": "D xuống-phải, glyph q/P ngược lên-trái",
+            "source_frames": [
+              190,
+              203
+            ],
+            "source_pts_s": [
+              6.333333,
+              6.766667
+            ]
+          },
+          {
+            "label": "Giữ khung Sans hai tầng",
+            "source_frames": [
+              203,
+              223
+            ],
+            "source_pts_s": [
+              6.766667,
+              7.433333
+            ]
+          },
+          {
+            "label": "Đổi tương phản và mở giao điểm",
+            "source_frames": [
+              223,
+              236
+            ],
+            "source_pts_s": [
+              7.433333,
+              7.866667
+            ]
+          }
+        ],
+        "claim_boundary": "Visible states and order observed; implementation is engineering reconstruction, not recovered source."
+      },
+      "requirements": [
+        "Artwork target has the required shared stroke/counter/terminal anatomy.",
+        "Register source/target and verify static fit before choosing this formula."
+      ],
+      "implementation": [
+        "Đăng ký hai khoang riêng trước morph.",
+        "Đổi outer và inner tương ứng, giữ cổ nối.",
+        "Chỉ mở khe trong miền giao đã xác định owner."
+      ],
+      "avoid": "Hai khoang sập thành mảng đen.; Cắt khe xuyên mất nét chính.",
+      "acceptance": [
+        "Endpoint matches the registered artwork.",
+        "No unintended missing counters, disconnected ends or black junctions.",
+        "Review native intermediate frames plus1x/.25x playback; numeric checks alone do not approve aesthetics."
+      ],
+      "requires_repeated_module": false,
+      "lesson_family": "counter",
+      "lesson_guide": "references/ideation-playbook.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v4/clips/02_DQ_DURGE.mp4",
+        "image": "assets/reference-library-v4/evidence/DQ_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "Tên chính xác của glyph thứ hai không được suy từ nhãn DQ; hình gần q/P đảo. Boolean/path gốc không thể biết từ raster."
+      }
+    },
+    {
+      "id": "F45",
+      "name": "Móc J thành vòng ôm S",
+      "features": [
+        "shared-stroke",
+        "source-to-target-anatomy",
+        "mechanism-1"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_visual_review",
+        "case_id": "SJ",
+        "video": "assets/reference-library-v4/originals/01_SIX_INTERLOCK_CASES_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v4/evidence/source1_pts.json",
+        "observed_phases": [
+          {
+            "label": "Ghép Sans lệch trục dọc",
+            "source_frames": [
+              424,
+              435
+            ],
+            "source_pts_s": [
+              14.133333,
+              14.5
+            ]
+          },
+          {
+            "label": "Giữ bố cục Sans",
+            "source_frames": [
+              435,
+              447
+            ],
+            "source_pts_s": [
+              14.5,
+              14.9
+            ]
+          },
+          {
+            "label": "Vuốt S và kéo vòng J",
+            "source_frames": [
+              447,
+              458
+            ],
+            "source_pts_s": [
+              14.9,
+              15.266667
+            ]
+          }
+        ],
+        "claim_boundary": "Visible states and order observed; implementation is engineering reconstruction, not recovered source."
+      },
+      "requirements": [
+        "Artwork target has the required shared stroke/counter/terminal anatomy.",
+        "Register source/target and verify static fit before choosing this formula."
+      ],
+      "implementation": [
+        "Khóa eo S và đáy hai vòng.",
+        "Morph tim móc J và width theo độ dài cung.",
+        "Giao điểm cần owner ổn định khi hai vòng tách."
+      ],
+      "avoid": "Gãy eo S.; Cung đáy dính chập khi thu lockup.",
+      "acceptance": [
+        "Endpoint matches the registered artwork.",
+        "No unintended missing counters, disconnected ends or black junctions.",
+        "Review native intermediate frames plus1x/.25x playback; numeric checks alone do not approve aesthetics."
+      ],
+      "requires_repeated_module": false,
+      "lesson_family": "counter",
+      "lesson_guide": "references/ideation-playbook.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v4/clips/03_SJ_ZIMA_BLUE.mp4",
+        "image": "assets/reference-library-v4/evidence/SJ_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "Không suy cùng tâm toán học tuyệt đối từ hai cung nhìn gần đồng tâm."
+      }
+    },
+    {
+      "id": "F46",
+      "name": "Vòng Q ôm X, serif đỉnh và đuôi sóng",
+      "features": [
+        "shared-stroke",
+        "source-to-target-anatomy",
+        "mechanism-1"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_visual_review",
+        "case_id": "QX",
+        "video": "assets/reference-library-v4/originals/01_SIX_INTERLOCK_CASES_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v4/evidence/source1_pts.json",
+        "observed_phases": [
+          {
+            "label": "Đặt X trong vòng Q",
+            "source_frames": [
+              576,
+              585
+            ],
+            "source_pts_s": [
+              19.2,
+              19.5
+            ]
+          },
+          {
+            "label": "Giữ cấu trúc giao Sans",
+            "source_frames": [
+              585,
+              606
+            ],
+            "source_pts_s": [
+              19.5,
+              20.2
+            ]
+          },
+          {
+            "label": "Mở serif, phân hóa chéo và uốn đuôi",
+            "source_frames": [
+              606,
+              621
+            ],
+            "source_pts_s": [
+              20.2,
+              20.7
+            ]
+          }
+        ],
+        "claim_boundary": "Visible states and order observed; implementation is engineering reconstruction, not recovered source."
+      },
+      "requirements": [
+        "Artwork target has the required shared stroke/counter/terminal anatomy.",
+        "Register source/target and verify static fit before choosing this formula."
+      ],
+      "implementation": [
+        "Khóa vòng và nút giao trước đổi width.",
+        "Giữ một nhánh chéo làm lực chính, nhánh kia rút hairline.",
+        "Uốn đuôi từ đúng đầu Q; kiểm tất cả miền âm của target."
+      ],
+      "avoid": "Bệt đen tại nút X.; Đuôi sóng mọc rời.",
+      "acceptance": [
+        "Endpoint matches the registered artwork.",
+        "No unintended missing counters, disconnected ends or black junctions.",
+        "Review native intermediate frames plus1x/.25x playback; numeric checks alone do not approve aesthetics."
+      ],
+      "requires_repeated_module": false,
+      "lesson_family": "counter",
+      "lesson_guide": "references/ideation-playbook.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v4/clips/04_QX_QIAO_XIANG.mp4",
+        "image": "assets/reference-library-v4/evidence/QX_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "Số miền âm có thể thay đổi theo topology đích; không ép mọi frame giữ một số lỗ chung."
+      }
+    },
+    {
+      "id": "F47",
+      "name": "Ghép vòng chéo và tạo terminal giọt nước",
+      "features": [
+        "shared-stroke",
+        "source-to-target-anatomy",
+        "mechanism-1"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_visual_review",
+        "case_id": "CJ",
+        "video": "assets/reference-library-v4/originals/01_SIX_INTERLOCK_CASES_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v4/evidence/source1_pts.json",
+        "observed_phases": [
+          {
+            "label": "Ghép C/J lệch chéo",
+            "source_frames": [
+              744,
+              755
+            ],
+            "source_pts_s": [
+              24.8,
+              25.166667
+            ]
+          },
+          {
+            "label": "Giữ Sans đã ghép",
+            "source_frames": [
+              755,
+              767
+            ],
+            "source_pts_s": [
+              25.166667,
+              25.566667
+            ]
+          },
+          {
+            "label": "Vuốt cung và tạo terminal trên",
+            "source_frames": [
+              767,
+              779
+            ],
+            "source_pts_s": [
+              25.566667,
+              25.966667
+            ]
+          },
+          {
+            "label": "Terminal dưới hoàn thiện muộn hơn",
+            "source_frames": [
+              776,
+              792
+            ],
+            "source_pts_s": [
+              25.866667,
+              26.4
+            ]
+          }
+        ],
+        "claim_boundary": "Visible states and order observed; implementation is engineering reconstruction, not recovered source."
+      },
+      "requirements": [
+        "Artwork target has the required shared stroke/counter/terminal anatomy.",
+        "Register source/target and verify static fit before choosing this formula."
+      ],
+      "implementation": [
+        "Đặt hai móc trước khi vuốt nét.",
+        "Tạo terminal bằng tim/cổ/width liên tục.",
+        "Cho hai terminal có offset tiến độ nếu bám mẫu, giữ tangent G1."
+      ],
+      "avoid": "Giọt bị chắp như hình tròn rời.; Cổ nối gãy hoặc tự giao.",
+      "acceptance": [
+        "Endpoint matches the registered artwork.",
+        "No unintended missing counters, disconnected ends or black junctions.",
+        "Review native intermediate frames plus1x/.25x playback; numeric checks alone do not approve aesthetics."
+      ],
+      "requires_repeated_module": false,
+      "lesson_family": "counter",
+      "lesson_guide": "references/ideation-playbook.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v4/clips/05_CJ_XJJIE_BEAUTY.mp4",
+        "image": "assets/reference-library-v4/evidence/CJ_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "Hai terminal không hoàn tất đồng thời: terminal dưới còn đổi sau khi giọt trên đã rõ."
+      }
+    },
+    {
+      "id": "F48",
+      "name": "C ôm trụ R và chuyển italic có khe",
+      "features": [
+        "shared-stroke",
+        "source-to-target-anatomy",
+        "mechanism-1"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_visual_review",
+        "case_id": "CR",
+        "video": "assets/reference-library-v4/originals/01_SIX_INTERLOCK_CASES_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v4/evidence/source1_pts.json",
+        "observed_phases": [
+          {
+            "label": "Ghép C vào trụ R",
+            "source_frames": [
+              904,
+              914
+            ],
+            "source_pts_s": [
+              30.133333,
+              30.466667
+            ]
+          },
+          {
+            "label": "Giữ khung Sans",
+            "source_frames": [
+              914,
+              930
+            ],
+            "source_pts_s": [
+              30.466667,
+              31.0
+            ]
+          },
+          {
+            "label": "Nghiêng, đổi serif và mở giao",
+            "source_frames": [
+              930,
+              942
+            ],
+            "source_pts_s": [
+              31.0,
+              31.4
+            ]
+          }
+        ],
+        "claim_boundary": "Visible states and order observed; implementation is engineering reconstruction, not recovered source."
+      },
+      "requirements": [
+        "Artwork target has the required shared stroke/counter/terminal anatomy.",
+        "Register source/target and verify static fit before choosing this formula."
+      ],
+      "implementation": [
+        "Một parent skew cho độ nghiêng chung.",
+        "Morph bowl/leg và serif từ các nút nguồn.",
+        "Boolean giao cục bộ theo target, không xóa trụ."
+      ],
+      "avoid": "C và R nghiêng khác góc.; Khe biến mất lúc thu.",
+      "acceptance": [
+        "Endpoint matches the registered artwork.",
+        "No unintended missing counters, disconnected ends or black junctions.",
+        "Review native intermediate frames plus1x/.25x playback; numeric checks alone do not approve aesthetics."
+      ],
+      "requires_repeated_module": false,
+      "lesson_family": "counter",
+      "lesson_guide": "references/ideation-playbook.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v4/clips/06_CR_CARINO.mp4",
+        "image": "assets/reference-library-v4/evidence/CR_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "Video raster không chứng minh phần mềm gốc đã dùng skew hay sửa path trực tiếp."
+      }
+    },
+    {
+      "id": "F49",
+      "name": "Chập trụ cùng đổi serif rồi mở băng cổ",
+      "features": [
+        "shared-stroke",
+        "source-to-target-anatomy",
+        "mechanism-2"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_visual_review",
+        "case_id": "TR",
+        "video": "assets/reference-library-v4/originals/04_OFFSET_REDUCTION_CASES_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v4/evidence/source2_pts.json",
+        "observed_phases": [
+          {
+            "label": "Trượt chập và đổi serif cùng lúc",
+            "source_frames": [
+              149,
+              161
+            ],
+            "source_pts_s": [
+              4.966667,
+              5.366667
+            ]
+          },
+          {
+            "label": "Băng ngang cổ sáng dần thành khe",
+            "source_frames": [
+              167,
+              179
+            ],
+            "source_pts_s": [
+              5.566667,
+              5.966667
+            ]
+          }
+        ],
+        "claim_boundary": "Visible states and order observed; implementation is engineering reconstruction, not recovered source."
+      },
+      "requirements": [
+        "Artwork target has the required shared stroke/counter/terminal anatomy.",
+        "Register source/target and verify static fit before choosing this formula."
+      ],
+      "implementation": [
+        "Một progress liên kết translation, width và serif.",
+        "Khóa pose thân chung trước khi mở cổ.",
+        "Thực hiện khoảng âm bằng miền cổ có biên theo artwork; opacity cục bộ có thể tái tạo mẫu nếu được phép."
+      ],
+      "avoid": "Mất đầu trụ R.; Khe bị lệch do hai trụ còn di chuyển.",
+      "acceptance": [
+        "Endpoint matches the registered artwork.",
+        "No unintended missing counters, disconnected ends or black junctions.",
+        "Review native intermediate frames plus1x/.25x playback; numeric checks alone do not approve aesthetics."
+      ],
+      "requires_repeated_module": false,
+      "lesson_family": "counter",
+      "lesson_guide": "references/ideation-playbook.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v4/clips/09_TR_TRUE-N.mp4",
+        "image": "assets/reference-library-v4/evidence/TR_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "Frame 5.567–5.933s cho thấy băng toàn bề rộng sáng dần. Không xác nhận wipe trái→phải như brief. Wordmark lọt hốc dưới-phải là đặc điểm lockup, không mặc định cho logo khác."
+      }
+    },
+    {
+      "id": "F50",
+      "name": "Cung S kiêm nhánh X, rút nhánh thừa trong khi ghép",
+      "features": [
+        "shared-stroke",
+        "source-to-target-anatomy",
+        "mechanism-2"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_visual_review",
+        "case_id": "SX",
+        "video": "assets/reference-library-v4/originals/04_OFFSET_REDUCTION_CASES_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v4/evidence/source2_pts.json",
+        "observed_phases": [
+          {
+            "label": "Vừa chập vừa vuốt serif",
+            "source_frames": [
+              330,
+              340
+            ],
+            "source_pts_s": [
+              11.0,
+              11.333333
+            ]
+          },
+          {
+            "label": "Nhánh dưới-trái X ngắn dần, chồng thời gian ghép",
+            "source_frames": [
+              333,
+              343
+            ],
+            "source_pts_s": [
+              11.1,
+              11.433333
+            ]
+          }
+        ],
+        "claim_boundary": "Visible states and order observed; implementation is engineering reconstruction, not recovered source."
+      },
+      "requirements": [
+        "Artwork target has the required shared stroke/counter/terminal anatomy.",
+        "Register source/target and verify static fit before choosing this formula."
+      ],
+      "implementation": [
+        "Gán owner vùng cung dùng chung trước.",
+        "Co prefix/chiều dài nhánh thừa về nút giao với q cục bộ.",
+        "Cho co nhánh và merge chồng thời gian; không thêm một hold giả."
+      ],
+      "avoid": "Nhánh biến mất bằng fade cả X.; Lưng S phình để che thiếu mapping.",
+      "acceptance": [
+        "Endpoint matches the registered artwork.",
+        "No unintended missing counters, disconnected ends or black junctions.",
+        "Review native intermediate frames plus1x/.25x playback; numeric checks alone do not approve aesthetics."
+      ],
+      "requires_repeated_module": false,
+      "lesson_family": "counter",
+      "lesson_guide": "references/ideation-playbook.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v4/clips/10_SX_SEADR_XUED.mp4",
+        "image": "assets/reference-library-v4/evidence/SX_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "Rút nhánh đã bắt đầu khi merge/đổi nét đang diễn ra; không phải hai pha tách rời hoàn toàn."
+      }
+    },
+    {
+      "id": "F51",
+      "name": "Tách A, ghép thân nghiêng rồi mọc hairline thay thế",
+      "features": [
+        "shared-stroke",
+        "source-to-target-anatomy",
+        "mechanism-3"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_visual_review",
+        "case_id": "AR",
+        "video": "assets/reference-library-v4/originals/04_OFFSET_REDUCTION_CASES_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v4/evidence/source2_pts.json",
+        "observed_phases": [
+          {
+            "label": "Phần trái A tách và đi ra phía trái",
+            "source_frames": [
+              578,
+              588
+            ],
+            "source_pts_s": [
+              19.266667,
+              19.6
+            ]
+          },
+          {
+            "label": "Chân phải A ghép cùng trụ R nghiêng",
+            "source_frames": [
+              580,
+              588
+            ],
+            "source_pts_s": [
+              19.333333,
+              19.6
+            ]
+          },
+          {
+            "label": "Đọc lõi R nghiêng sạch",
+            "source_frames": [
+              588,
+              593
+            ],
+            "source_pts_s": [
+              19.6,
+              19.766667
+            ]
+          },
+          {
+            "label": "Hairline mọc từ eo ra trái-xuống",
+            "source_frames": [
+              594,
+              608
+            ],
+            "source_pts_s": [
+              19.8,
+              20.266667
+            ]
+          }
+        ],
+        "claim_boundary": "Visible states and order observed; implementation is engineering reconstruction, not recovered source."
+      },
+      "requirements": [
+        "Artwork target has the required shared stroke/counter/terminal anatomy.",
+        "Register source/target and verify static fit before choosing this formula."
+      ],
+      "implementation": [
+        "Tách layer/section cho phần A rời và thân chung.",
+        "Cho phần rời exit theo đường được chọn; không tự giả định phải scale nhỏ.",
+        "Hold lõi R đã ổn định rồi reveal cung theo arc-length từ eo xuống chân."
+      ],
+      "avoid": "Hairline xuất hiện trước khi lõi đứng vững.; Đầu cung mọc rời khỏi eo.",
+      "acceptance": [
+        "Endpoint matches the registered artwork.",
+        "No unintended missing counters, disconnected ends or black junctions.",
+        "Review native intermediate frames plus1x/.25x playback; numeric checks alone do not approve aesthetics."
+      ],
+      "requires_repeated_module": false,
+      "lesson_family": "draw-on",
+      "lesson_guide": "references/ideation-playbook.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v4/clips/11_AR_AEON_RCO.mp4",
+        "image": "assets/reference-library-v4/evidence/AR_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "Trong mẫu phần trái A đi vượt mép trái. Không có bằng chứng nó chỉ thu ngắn/tan biến tại chỗ như mô tả brief."
+      }
+    },
+    {
+      "id": "F52",
+      "name": "Lệch tầng cùng tạo hai dải sóng và khe trong",
+      "features": [
+        "shared-stroke",
+        "source-to-target-anatomy",
+        "mechanism-2"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_visual_review",
+        "case_id": "SG",
+        "video": "assets/reference-library-v4/originals/04_OFFSET_REDUCTION_CASES_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v4/evidence/source2_pts.json",
+        "observed_phases": [
+          {
+            "label": "Dịch lệch và đổi width/cung đồng thời",
+            "source_frames": [
+              764,
+              775
+            ],
+            "source_pts_s": [
+              25.466667,
+              25.833333
+            ]
+          },
+          {
+            "label": "Hoàn thiện đầu trong và dải trắng",
+            "source_frames": [
+              774,
+              783
+            ],
+            "source_pts_s": [
+              25.8,
+              26.1
+            ]
+          }
+        ],
+        "claim_boundary": "Visible states and order observed; implementation is engineering reconstruction, not recovered source."
+      },
+      "requirements": [
+        "Artwork target has the required shared stroke/counter/terminal anatomy.",
+        "Register source/target and verify static fit before choosing this formula."
+      ],
+      "implementation": [
+        "Morph hai tim sóng và width liên kết.",
+        "Giữ riêng hai đầu taper và corridor trắng.",
+        "Cleanup cục bộ đi cùng đoạn cuối morph; không buộc một pha xóa độc lập nếu mẫu không đọc ra."
+      ],
+      "avoid": "Hai dải đậm dính thành một cục.; Khoảng trắng chạm 0 ở eo.",
+      "acceptance": [
+        "Endpoint matches the registered artwork.",
+        "No unintended missing counters, disconnected ends or black junctions.",
+        "Review native intermediate frames plus1x/.25x playback; numeric checks alone do not approve aesthetics."
+      ],
+      "requires_repeated_module": false,
+      "lesson_family": "counter",
+      "lesson_guide": "references/ideation-playbook.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v4/clips/12_SG_SLIR_GOEIK.mp4",
+        "image": "assets/reference-library-v4/evidence/SG_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "Tách riêng cleanup khỏi morph chỉ là mô hình triển khai; raster chưa chứng minh đây là hai thao tác độc lập."
+      }
+    },
+    {
+      "id": "F53",
+      "name": "Chập trụ và lược M trái, sau đó kéo khung hairline",
+      "features": [
+        "shared-stroke",
+        "source-to-target-anatomy",
+        "mechanism-2"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_visual_review",
+        "case_id": "ML2",
+        "video": "assets/reference-library-v4/originals/04_OFFSET_REDUCTION_CASES_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v4/evidence/source2_pts.json",
+        "observed_phases": [
+          {
+            "label": "Ghép trụ và đổi serif",
+            "source_frames": [
+              955,
+              964
+            ],
+            "source_pts_s": [
+              31.833333,
+              32.133333
+            ]
+          },
+          {
+            "label": "Trụ trái M rút trong cùng cửa sổ ghép",
+            "source_frames": [
+              958,
+              965
+            ],
+            "source_pts_s": [
+              31.933333,
+              32.166667
+            ]
+          },
+          {
+            "label": "Hairline từ chân trái mở sang trái",
+            "source_frames": [
+              974,
+              987
+            ],
+            "source_pts_s": [
+              32.466667,
+              32.9
+            ]
+          }
+        ],
+        "claim_boundary": "Visible states and order observed; implementation is engineering reconstruction, not recovered source."
+      },
+      "requirements": [
+        "Artwork target has the required shared stroke/counter/terminal anatomy.",
+        "Register source/target and verify static fit before choosing this formula."
+      ],
+      "implementation": [
+        "Giữ cùng timeline cho chập trụ và phần M rút.",
+        "Co chiều dài trụ trái về chân, bảo toàn mẩu serif mục tiêu.",
+        "Sau khi lõi ổn định mới vẽ hairline; chỉ đặt wordmark dưới khung khi artwork đích có bố cục đó."
+      ],
+      "avoid": "Xóa cả chân neo M.; Đường khung nhảy sẵn toàn chiều dài.",
+      "acceptance": [
+        "Endpoint matches the registered artwork.",
+        "No unintended missing counters, disconnected ends or black junctions.",
+        "Review native intermediate frames plus1x/.25x playback; numeric checks alone do not approve aesthetics."
+      ],
+      "requires_repeated_module": false,
+      "lesson_family": "counter",
+      "lesson_guide": "references/ideation-playbook.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v4/clips/13_ML2_MCARVEY_LEYAH.mp4",
+        "image": "assets/reference-library-v4/evidence/ML2_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "Rút trụ trái chồng thời gian với merge; không được ép thành chỉ xảy ra sau khi mọi trụ đã dừng."
+      }
+    },
+    {
+      "id": "F54",
+      "name": "Mở khe chéo trước, rồi duỗi D thành góc sắc",
+      "features": [
+        "shared-stroke",
+        "source-to-target-anatomy",
+        "mechanism-4"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_visual_review",
+        "case_id": "WD",
+        "video": "assets/reference-library-v4/originals/04_OFFSET_REDUCTION_CASES_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v4/evidence/source2_pts.json",
+        "observed_phases": [
+          {
+            "label": "Khe chéo bắt đầu ở W và cổ D",
+            "source_frames": [
+              1127,
+              1136
+            ],
+            "source_pts_s": [
+              37.566667,
+              37.866667
+            ]
+          },
+          {
+            "label": "Trượt ghép đồng thời duỗi cung thành tam giác",
+            "source_frames": [
+              1136,
+              1148
+            ],
+            "source_pts_s": [
+              37.866667,
+              38.266667
+            ]
+          }
+        ],
+        "claim_boundary": "Visible states and order observed; implementation is engineering reconstruction, not recovered source."
+      },
+      "requirements": [
+        "Artwork target has the required shared stroke/counter/terminal anatomy.",
+        "Register source/target and verify static fit before choosing this formula."
+      ],
+      "implementation": [
+        "Định nghĩa topology phân mảnh có chủ đích và vai từng mảnh.",
+        "Đồng bộ translation với đổi cung ra cạnh; giữ corner landmarks.",
+        "Khóa hai mặt khe theo cùng slope và kiểm counter tam giác."
+      ],
+      "avoid": "Mảnh rời không có ancestry.; Bụng D thành blob trước khi ra tam giác.",
+      "acceptance": [
+        "Endpoint matches the registered artwork.",
+        "No unintended missing counters, disconnected ends or black junctions.",
+        "Review native intermediate frames plus1x/.25x playback; numeric checks alone do not approve aesthetics."
+      ],
+      "requires_repeated_module": false,
+      "lesson_family": "counter",
+      "lesson_guide": "references/ideation-playbook.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v4/clips/14_WD_WAKE&DRUNK.mp4",
+        "image": "assets/reference-library-v4/evidence/WD_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "Khe đã thấy khoảng37.600s, sớm hơn mốc37.83s của brief. Không thêm mảnh chỉ để che giao."
+      }
+    },
+    {
+      "id": "F55",
+      "name": "Rút về lõi P, thêm vòng rồi đan một nét kiêm hai chữ",
+      "features": [
+        "shared-stroke",
+        "source-to-target-anatomy",
+        "mechanism-5"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_visual_review",
+        "case_id": "AROFDIEM",
+        "video": "assets/reference-library-v4/originals/02_AROFDIEM_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v4/evidence/source3_pts.json",
+        "observed_phases": [
+          {
+            "label": "A nhường sân",
+            "source_frames": [
+              36,
+              49
+            ],
+            "source_pts_s": [
+              0.6,
+              0.816667
+            ]
+          },
+          {
+            "label": "R rút chân thành P",
+            "source_frames": [
+              48,
+              70
+            ],
+            "source_pts_s": [
+              0.8,
+              1.166667
+            ]
+          },
+          {
+            "label": "Giữ P lõi",
+            "source_frames": [
+              70,
+              84
+            ],
+            "source_pts_s": [
+              1.166667,
+              1.4
+            ]
+          },
+          {
+            "label": "P đổi serif thư pháp",
+            "source_frames": [
+              84,
+              109
+            ],
+            "source_pts_s": [
+              1.4,
+              1.816667
+            ]
+          },
+          {
+            "label": "Thanh mảnh và vòng hở bên trái",
+            "source_frames": [
+              114,
+              145
+            ],
+            "source_pts_s": [
+              1.9,
+              2.416667
+            ]
+          },
+          {
+            "label": "Vòm A đi xuyên lõi, kiêm chân R",
+            "source_frames": [
+              150,
+              181
+            ],
+            "source_pts_s": [
+              2.5,
+              3.016667
+            ]
+          }
+        ],
+        "claim_boundary": "Visible states and order observed; implementation is engineering reconstruction, not recovered source."
+      },
+      "requirements": [
+        "Artwork target has the required shared stroke/counter/terminal anatomy.",
+        "Register source/target and verify static fit before choosing this formula."
+      ],
+      "implementation": [
+        "Làm sạch glyph lõi trước khi thêm trang trí.",
+        "Vẽ ornament từ nút gắn theo arc-length.",
+        "Reveal strand liên tục qua nút giao với ownership rõ."
+      ],
+      "avoid": "Lõi P còn stump chân R.; Nét vòm/leg đan bệt tại nút chung.",
+      "acceptance": [
+        "Endpoint matches the registered artwork.",
+        "No unintended missing counters, disconnected ends or black junctions.",
+        "Review native intermediate frames plus1x/.25x playback; numeric checks alone do not approve aesthetics."
+      ],
+      "requires_repeated_module": false,
+      "lesson_family": "draw-on",
+      "lesson_guide": "references/ideation-playbook.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v4/clips/07_AROFDIEM.mp4",
+        "image": "assets/reference-library-v4/evidence/AROFDIEM_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "Đây là mẫu dự án đã có trên máy, không chứng minh tác giả các video khác dùng cùng engine/path."
       }
     }
   ]

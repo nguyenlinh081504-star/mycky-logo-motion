@@ -146,4 +146,6 @@ class ExportTests(unittest.TestCase):
             self.assertGreater(float(frames[0][:,:,2].mean()),180)
             self.assertGreater(float(frames[8][:,:,0].mean()),180)
 
+from test_study_catalog import StudyCatalogTests
+
 if __name__=='__main__':unittest.main(verbosity=2)
