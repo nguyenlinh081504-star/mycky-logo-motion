@@ -31,7 +31,7 @@
 | L1 · LISTUDIO | [MP4](../assets/reference-library-v6/clips/23_L1_LISTUDIO.mp4) | 11.767–16.267s |
 | C · COSHECI | [MP4](../assets/reference-library-v6/clips/24_C_COSHECI.mp4) | 16.267–20.767s |
 | J · JINGMEIQI | [MP4](../assets/reference-library-v6/clips/25_J_JINGMEIQI.mp4) | 21.267–26.100s |
-| L2 · LUCKY LIFE | [MP4](../assets/reference-library-v6/clips/26_L2_LUCKY LIFE.mp4) | 26.100–31.600s |
+| L2 · LUCKY LIFE | [MP4](../assets/reference-library-v6/clips/26_L2_LUCKY%20LIFE.mp4) | 26.100–31.600s |
 
 ## Nguồn đầy đủ
 

@@ -597,7 +597,7 @@ Các ca bên dưới dùng video do Linh chỉ định công khai. Cửa sổ đ
 
 ### L2 — LUCKY LIFE · F67 · nhánh9
 
-[Clip](../assets/reference-library-v6/clips/26_L2_LUCKY LIFE.mp4) · [Nguồn](../assets/reference-library-v6/originals/06_SYMMETRY_CASES_FULL.mp4) · [Contact](../assets/reference-library-v6/evidence/L2_morph_observed.jpg) · [Fit raster](../assets/reference-library-v6/evidence/symmetry_fit_evidence.json)
+[Clip](../assets/reference-library-v6/clips/26_L2_LUCKY%20LIFE.mp4) · [Nguồn](../assets/reference-library-v6/originals/06_SYMMETRY_CASES_FULL.mp4) · [Contact](../assets/reference-library-v6/evidence/L2_morph_observed.jpg) · [Fit raster](../assets/reference-library-v6/evidence/symmetry_fit_evidence.json)
 
 **Quan sát theo frame/PTS nguồn:**
 
@@ -616,3 +616,164 @@ Các ca bên dưới dùng video do Linh chỉ định công khai. Cửa sổ đ
 **Giới hạn chứng cứ:** Fit endpoint union~0.995, không chứng minh tất cả frame trung gian sạch hoặc easing tác giả. Cùng chữL và half-turn với L1 nhưng module, pivot tương đối và translation khác.
 
 **Soi0,25×:** Dùng geometry/pivot L1 cho L2; Đầu cung cắt trụ thành mảng đen không có owner; Thêm overshoot/yoyo hoặc trượt bù ở cuối.
+
+## Bộ mẫu đo v7 — 6 ca radial, tổng31ca
+
+[Thư viện32clip/7nguồn](reference-library-v7.md) · [Quỹ đạo/cohort](radial-math.md) · [PTS thật](measured-study-v7.json). Giữ nguyên F01–F67. Định nghĩa anchor, D và ngưỡng đo nằm ở radial-math; không lấy tọa độ mẫu làm preset.
+
+### S — SOER OAFY · F68 · nhánh10 / k=4
+
+[Clip](../assets/reference-library-v7/clips/27_S_SOER_OAFY.mp4) · [Nguồn](../assets/reference-library-v7/originals/07_RADIAL_CASES_FULL.mp4) · [Contact](../assets/reference-library-v7/evidence/S_morph_observed.jpg) · [Số đo](../assets/reference-library-v7/evidence/radial_measurements.json)
+
+**Quan sát theo frame/PTS nguồn:**
+
+- F46–F57 / 1.533–1.900s: S đổi thành module thanh đậm có mũi tam giác.
+- F57–F72 / 1.900–2.400s: Giữ module trước đặt quỹ đạo.
+- F72–F80 / 2.400–2.667s: Module nghiêng và chuyển lên quỹ đạo phía trên.
+- F80–F91 / 2.667–3.033s: Bản2 quay CW từ bản1.
+- F91–F101 / 3.033–3.367s: Bản3 quay CW từ bản2 đã dừng.
+- F101–F111 / 3.367–3.700s: Bản4 quay CW từ bản3 đã dừng.
+- F116–F129 / 3.867–4.300s: Thu cả icon vào lockup.
+
+**Bản đồ vai nét:** S → module thư pháp có terminal nhọn; mũi tam giác hướng vào hub sau pre-place. Module đã nghiêng/đặt → bốn bản cách90°, các khe âm ở tâm phải giữ.
+
+**Cách dựng đề xuất:**
+
+1. Fit module và pose quỹ đạo; S pre-orientation raster phù hợp khoảng-45° trong hệ CW-positive, kèm dịch. Không gọi nó là quay90° chỉ vì nhìn ngang.
+2. Khóa snapshot đã đặt; mỗi bản mới sinh trùng bản vừa dừng rồi quay thêm90°, các bản cũ giữ pose.
+3. Union/crossing owner theo đích; thu cả cụm và dịch lên chỗ wordmark sau khi đủ4bản.
+
+**Giới hạn chứng cứ:** Pivot/R/D là fit raster có ngưỡng và pose chọn rõ, không layer anchor gốc. R/D_box≈0.254 nhưng R/D_circle≈0.233. Pre-place sát birth đầu có blur/settling; window quan sát không là keyframe source.
+
+**Soi0,25×:** Ba clone cùng sinh từ source ban đầu thay vì nối parent; Mũi tam giác bệt ở hub; Lấy tâm bbox module làm tâm quay.
+
+### X — XLERTOET · F69 · nhánh10 / k=3
+
+[Clip](../assets/reference-library-v7/clips/28_X_XLERTOET.mp4) · [Nguồn](../assets/reference-library-v7/originals/07_RADIAL_CASES_FULL.mp4) · [Contact](../assets/reference-library-v7/evidence/X_morph_observed.jpg) · [Số đo](../assets/reference-library-v7/evidence/radial_measurements.json)
+
+**Quan sát theo frame/PTS nguồn:**
+
+- F202–F224 / 6.733–7.467s: X sáng đi trong lúc ba nhánh cong mới lần lượt hiện.
+- F224–F238 / 7.467–7.933s: Giữ module ba nhánh hoàn chỉnh.
+- F238–F249 / 7.933–8.300s: Đẩy module lên vị trí quỹ đạo.
+- F251–F265 / 8.367–8.833s: Bản2 quay CW120° từ bản1.
+- F266–F280 / 8.867–9.333s: Bản3 quay CW120° từ bản2.
+- F281–F294 / 9.367–9.800s: Thu icon sau khi đủ3module.
+
+**Bản đồ vai nét:** X đặc → nguồn chữ được retire coverage. Ba nhánh móc mới → một module có nhịp reveal riêng, không ép point-morph từ hai nét chéo X. Ba bản module → triquetra có khe/counter đích.
+
+**Cách dựng đề xuất:**
+
+1. Tách source retirement và reveal module mới thành hai owner có overlap; tái dựng prefix nhánh từ các trạng thái đã xem, không nhận source vector gốc.
+2. Fit center theo cả3module. Cố định(359.5,483) cho mọi ca làm X sai; fit rộng từ contour/centroid cho ứng viên~(355.8,475.4).
+3. Snapshot module đã đặt rồi nối hai nhịp120°. Kiểm nhánh giao và khe âm trên từng frame trước thu nhỏ.
+
+**Giới hạn chứng cứ:** Thử tâm chung gần(359.5,483) chỉ IoU~0.633; fit rộng cho~0.961. Không coi centroid/bbox hoặc fit số là pivot tác giả. D_box ở pose chọn≈462px, khác445px brief; R/D_box≈0.149 theo định nghĩa đã ghi. Module tiếp tục xuất hiện tới khoảng7.43s, không khóa mốc7.27s.
+
+**Soi0,25×:** Ép X thành một contour morph không có correspondence; Dùng tâm canvas vì hai ca trước đối xứng đẹp; Vẽ một mask rộng bật cả ba nhánh một lúc.
+
+### P2 — POTNMLAE · F70 · nhánh10 / k=4
+
+[Clip](../assets/reference-library-v7/clips/29_P2_POTNMLAE.mp4) · [Nguồn](../assets/reference-library-v7/originals/07_RADIAL_CASES_FULL.mp4) · [Contact](../assets/reference-library-v7/evidence/P2_morph_observed.jpg) · [Số đo](../assets/reference-library-v7/evidence/radial_measurements.json)
+
+**Quan sát theo frame/PTS nguồn:**
+
+- F451–F463 / 15.033–15.433s: P đặc thành module serif thanh đậm.
+- F463–F472 / 15.433–15.733s: Giữ module trước đặt.
+- F472–F480 / 15.733–16.000s: Dịch xuống-phải vào quỹ đạo.
+- F480–F490 / 16.000–16.333s: Bản2 quay90° về dưới-trái.
+- F490–F500 / 16.333–16.667s: Bản3 từ bản2 quay lên-trái.
+- F500–F510 / 16.667–17.000s: Bản4 từ bản3 quay lên-phải.
+- F516–F530 / 17.200–17.667s: Thu cả cụm vào lockup.
+
+**Bản đồ vai nét:** P serif → toàn module P2 cho chuỗi bốn hướng. Bốn trụ/cung → khung4cánh với khe theo artwork; khác POUPOUJES dùng core và đuôi cha riêng.
+
+**Cách dựng đề xuất:**
+
+1. Fit P2 riêng, không lấy geometry/pivot POUPOUJES. Đặt module dưới-phải trước clone.
+2. Các child sinh từ parent vừa dừng, Δθ90°CW; giữ counter và terminal serif trong phép quay cứng.
+3. Kiểm khe giữa các trụ và độ đọc sau thu icon; group shrink gồm mọi bản.
+
+**Giới hạn chứng cứ:** R/D_box≈0.311 theo bbox anchor và pose chọn; tỷ lệ không là preset cho mọi P. Fit mask~0.963 còn sai số raster/biên, không nhận khớp100%.
+
+**Soi0,25×:** Dùng công thức P core/tail cho P2; Sinh mọi bản tại sourcegốc cùng một lúc; Counter đóng khi union bốn trụ.
+
+### A — AIETC LATY · F71 · nhánh10 / k=8
+
+[Clip](../assets/reference-library-v7/clips/30_A_AIETC_LATY.mp4) · [Nguồn](../assets/reference-library-v7/originals/07_RADIAL_CASES_FULL.mp4) · [Contact](../assets/reference-library-v7/evidence/A_morph_observed.jpg) · [Số đo](../assets/reference-library-v7/evidence/radial_measurements.json)
+
+**Quan sát theo frame/PTS nguồn:**
+
+- F604–F618 / 20.133–20.600s: A đổi thành cánh nhỏ; phần chân nhường cho cung mới.
+- F618–F644 / 20.600–21.467s: Giữ cánh trước đặt.
+- F644–F655 / 21.467–21.833s: Đặt cánh xuống đáy quỹ đạo.
+- F655–F670 / 21.833–22.333s: 1→2: một bản quay180°CW.
+- F670–F685 / 22.333–22.833s: 2→4: hai bản mới cùng quay90°CW.
+- F685–F700 / 22.833–23.333s: 4→8: bốn bản mới cùng quay45°CW.
+- F707–F722 / 23.567–24.067s: Thu vòng8cánh vào lockup.
+
+**Bản đồ vai nét:** A cách điệu nhỏ → module trong một sector45° ở đích. Cohort1,2,4 → mỗi thế hệ được copy cả nhóm, không chia thành7nhịp riêng.
+
+**Cách dựng đề xuất:**
+
+1. Khóa module và tâm/radius sau pre-place. Giữ tập hiện hữu, tạo một bản của từng parent trong cohort tại birth trùng pose.
+2. Với n=1,2,4: xoay cohort mới thêm180°/n; cohort cũ đứng yên. Kết quả2n vị trí đều vòng, không overwrite góc parent.
+3. Kiểm count/cohort và chuyển động đồng thời; ink area hỗ trợ nhưng không tự chứng minh thuật toán.
+
+**Giới hạn chứng cứ:** Các pose đo có1/2/4/8component và xấp xỉ4321/8729/17372/34632pixel tại ngưỡng180; khác số brief và không bằng2× tuyệt đối. Các cửa sổ nhìn thấy có blur sớm, khoảng0.5s mỗi thế hệ, không khôi phục duration tác giả0.40s. Anchor bbox chọn ởF654 choR/D_box≈0.359, không ép vào khoảng0.17–0.35.
+
+**Soi0,25×:** Dựng8bản đồng thời hoặc7birth tuần tự; Nhân chỉ một parent ở thế hệ sau; Lấy tăng diện tích làm bằng chứng duy nhất.
+
+### B2 — BOET YODI · F72 · nhánh10 / k=4
+
+[Clip](../assets/reference-library-v7/clips/31_B2_BOET_YODI.mp4) · [Nguồn](../assets/reference-library-v7/originals/07_RADIAL_CASES_FULL.mp4) · [Contact](../assets/reference-library-v7/evidence/B2_morph_observed.jpg) · [Số đo](../assets/reference-library-v7/evidence/radial_measurements.json)
+
+**Quan sát theo frame/PTS nguồn:**
+
+- F808–F826 / 26.933–27.533s: B đặc sáng đi trong lúc module cánh hoa được reveal.
+- F826–F841 / 27.533–28.033s: Giữ module hoa hoàn chỉnh.
+- F841–F850 / 28.033–28.333s: Đặt cánh sang trái quỹ đạo.
+- F850–F860 / 28.333–28.667s: Bản2 quay lên trên.
+- F860–F870 / 28.667–29.000s: Bản3 quay sang phải.
+- F870–F880 / 29.000–29.333s: Bản4 quay xuống dưới.
+- F880–F884 / 29.333–29.467s: Giữ vòng đủ4cánh trước accent.
+- F884–F897 / 29.467–29.900s: Sao tâm xuất hiện từ rất nhỏ tới đầy đủ.
+- F933–F948 / 31.100–31.600s: Thu vòng và sao cùng cụm.
+
+**Bản đồ vai nét:** B thường → source được retire, khác cặp B mirror giữ bowl nhỏ/lớn. Module hoa có hai vòng →4bản quanh tâm. Sao tâm → accent mới chỉ sau vòng đã đủ cánh.
+
+**Cách dựng đề xuất:**
+
+1. Tách source retirement và reveal module hoa; đăng ký các cổ nối trước sinh bản quay.
+2. Pre-place bên trái, nối90°CW qua trên/phải/dưới; mỗi bản lấy snapshot parent vừa dừng.
+3. Sau khi đủ4cánh và hold, reveal/scale sao tại tâm đã fit. Accent chỉ có nếu artwork đích cần; shrink sao cùng icon.
+
+**Giới hạn chứng cứ:** F884–897 bao onset sao; chấm nhỏ thấy khoảng29.5s, sớm hơn mốc29.6s brief. Area trước/sau sao≈47635/53246pixel ở các pose đo, không số tuyệt đối độc lập ngưỡng. R/D_box≈0.348; snapshot gần pre-place có blur nên chọnF850.
+
+**Soi0,25×:** Nhầm B2 thành mirror2cánh BOHEMIA; Cho sao hiện sớm khi vòng chưa đủ; Tự thêm sao cho mọi logo radial.
+
+### W — WAHY UYOD · F73 · nhánh10 / k=4
+
+[Clip](../assets/reference-library-v7/clips/32_W_WAHY_UYOD.mp4) · [Nguồn](../assets/reference-library-v7/originals/07_RADIAL_CASES_FULL.mp4) · [Contact](../assets/reference-library-v7/evidence/W_morph_observed.jpg) · [Số đo](../assets/reference-library-v7/evidence/radial_measurements.json)
+
+**Quan sát theo frame/PTS nguồn:**
+
+- F1023–F1043 / 34.100–34.767s: W sáng đi, các cung module nơ mới xuất hiện.
+- F1043–F1066 / 34.767–35.533s: Giữ module nơ hoàn chỉnh.
+- F1066–F1075 / 35.533–35.833s: Đẩy module lên đỉnh quỹ đạo.
+- F1075–F1085 / 35.833–36.167s: Bản2 quay sang phải.
+- F1085–F1095 / 36.167–36.500s: Bản3 quay xuống dưới.
+- F1095–F1105 / 36.500–36.833s: Bản4 quay sang trái.
+- F1112–F1127 / 37.067–37.567s: Thu icon vào lockup.
+
+**Bản đồ vai nét:** W gốc → source retirement, không giả định bốn nét chéo map trực tiếp mọi cung. Module nơ gồm cung/miền âm giữa →4bản giữ leaf-shaped counters.
+
+**Cách dựng đề xuất:**
+
+1. Reveal các nhánh theo trạng thái đã quan sát; prefix của mỗi nhánh có miền riêng để không bật nét chưa tới.
+2. Pre-place phía trên rồi nối90°CW; module cũ đóng băng, clone mới lấy pose đã dừng của parent.
+3. Bảo vệ các khoang lá và giao giữa cung; thu cả cụm, không reset tâm từng child.
+
+**Giới hạn chứng cứ:** R/D_box≈0.262 nhưng R/D_circle≈0.216: bbox span không là đường kính vòng tròn bao ngoài. Pre-place/birth sát nhau có vài pixel settling; không suy quỹ đạo/anchor tác giả chính xác từ một bbox.
+
+**Soi0,25×:** Ép morph point W vào module mới dù clip cho source fade; Clone làm mất khoang lá; Trộn D_box và D_circle rồi áp sai radius.

@@ -21,3 +21,6 @@ outputs/
 
 # Approved symmetry reference set from Linh.
 !skills/mycky-logo-motion/assets/reference-library-v6/**/*.mp4
+
+# Approved multi-generation radial reference set from Linh.
+!skills/mycky-logo-motion/assets/reference-library-v7/**/*.mp4

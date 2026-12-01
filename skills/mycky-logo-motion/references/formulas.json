@@ -1,7 +1,7 @@
 {
-  "version": 6,
+  "version": 7,
   "language": "vi",
-  "count": 67,
+  "count": 73,
   "claim_boundary": "Sampled visible states/order are observed; construction steps are engineering reconstruction, not original author code. See channel-study for dense review and uncertainties.",
   "formulas": [
     {
@@ -3717,6 +3717,761 @@
         "image": "assets/reference-library-v6/evidence/L2_morph_observed.jpg",
         "casebook": "references/production-casebook.md",
         "limits": "Fit endpoint union~0.995, không chứng minh tất cả frame trung gian sạch hoặc easing tác giả. Cùng chữL và half-turn với L1 nhưng module, pivot tương đối và translation khác."
+      }
+    },
+    {
+      "id": "F68",
+      "name": "S: nghiêng đặt quỹ đạo rồi nối ba nhịp90°",
+      "features": [
+        "radial",
+        "registered-clone",
+        "mechanism-10",
+        "chained_sequential"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_and_raster_fit",
+        "case_id": "S",
+        "video": "assets/reference-library-v7/originals/07_RADIAL_CASES_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v7/evidence/source7_pts.json",
+        "observed_phases": [
+          {
+            "label": "S đổi thành module thanh đậm có mũi tam giác",
+            "source_frames": [
+              46,
+              57
+            ],
+            "source_pts_s": [
+              1.533333,
+              1.9
+            ]
+          },
+          {
+            "label": "Giữ module trước đặt quỹ đạo",
+            "source_frames": [
+              57,
+              72
+            ],
+            "source_pts_s": [
+              1.9,
+              2.4
+            ]
+          },
+          {
+            "label": "Module nghiêng và chuyển lên quỹ đạo phía trên",
+            "source_frames": [
+              72,
+              80
+            ],
+            "source_pts_s": [
+              2.4,
+              2.666667
+            ]
+          },
+          {
+            "label": "Bản2 quay CW từ bản1",
+            "source_frames": [
+              80,
+              91
+            ],
+            "source_pts_s": [
+              2.666667,
+              3.033333
+            ]
+          },
+          {
+            "label": "Bản3 quay CW từ bản2 đã dừng",
+            "source_frames": [
+              91,
+              101
+            ],
+            "source_pts_s": [
+              3.033333,
+              3.366667
+            ]
+          },
+          {
+            "label": "Bản4 quay CW từ bản3 đã dừng",
+            "source_frames": [
+              101,
+              111
+            ],
+            "source_pts_s": [
+              3.366667,
+              3.7
+            ]
+          },
+          {
+            "label": "Thu cả icon vào lockup",
+            "source_frames": [
+              116,
+              129
+            ],
+            "source_pts_s": [
+              3.866667,
+              4.3
+            ]
+          }
+        ],
+        "pivot_fit_evidence": "assets/reference-library-v7/evidence/radial_measurements.json",
+        "claim_boundary": "Observed order/raster fit; axis/pivot/layer model is reconstruction, not recovered author source."
+      },
+      "requirements": [
+        "Fit prepared module to target with multiple paired landmarks plus full outer/inner contour residuals.",
+        "Freeze the selected module geometry before spawning for this measured reference; existing brief may prescribe another order.",
+        "Birth pose coincides with the prepared parent geometry; clone scope must be explicit."
+      ],
+      "implementation": [
+        "Fit module và pose quỹ đạo; S pre-orientation raster phù hợp khoảng-45° trong hệ CW-positive, kèm dịch. Không gọi nó là quay90° chỉ vì nhìn ngang.",
+        "Khóa snapshot đã đặt; mỗi bản mới sinh trùng bản vừa dừng rồi quay thêm90°, các bản cũ giữ pose.",
+        "Union/crossing owner theo đích; thu cả cụm và dịch lên chỗ wordmark sau khi đủ4bản."
+      ],
+      "avoid": "Ba clone cùng sinh từ source ban đầu thay vì nối parent; Mũi tam giác bệt ở hub; Lấy tâm bbox module làm tâm quay",
+      "acceptance": [
+        "Endpoint overlay fits target within measured tolerance; no endpoint snap.",
+        "Positive screen-space rotation is clockwise; reflection preserves top/bottom roles.",
+        "Shared-stem owner or measured separated gap matches artwork.",
+        "Review native phase boundaries and1x/.25x playback; residual/codec checks alone do not approve aesthetics."
+      ],
+      "requires_repeated_module": true,
+      "repeat_scope": "prepared_module",
+      "lesson_family": "clone",
+      "lesson_guide": "references/radial-math.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v7/clips/27_S_SOER_OAFY.mp4",
+        "image": "assets/reference-library-v7/evidence/S_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "Pivot/R/D là fit raster có ngưỡng và pose chọn rõ, không layer anchor gốc. R/D_box≈0.254 nhưng R/D_circle≈0.233. Pre-place sát birth đầu có blur/settling; window quan sát không là keyframe source."
+      }
+    },
+    {
+      "id": "F69",
+      "name": "X: nhường chữ cho module móc mới rồi nối120°",
+      "features": [
+        "radial",
+        "registered-clone",
+        "mechanism-10",
+        "chained_sequential"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_and_raster_fit",
+        "case_id": "X",
+        "video": "assets/reference-library-v7/originals/07_RADIAL_CASES_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v7/evidence/source7_pts.json",
+        "observed_phases": [
+          {
+            "label": "X sáng đi trong lúc ba nhánh cong mới lần lượt hiện",
+            "source_frames": [
+              202,
+              224
+            ],
+            "source_pts_s": [
+              6.733333,
+              7.466667
+            ]
+          },
+          {
+            "label": "Giữ module ba nhánh hoàn chỉnh",
+            "source_frames": [
+              224,
+              238
+            ],
+            "source_pts_s": [
+              7.466667,
+              7.933333
+            ]
+          },
+          {
+            "label": "Đẩy module lên vị trí quỹ đạo",
+            "source_frames": [
+              238,
+              249
+            ],
+            "source_pts_s": [
+              7.933333,
+              8.3
+            ]
+          },
+          {
+            "label": "Bản2 quay CW120° từ bản1",
+            "source_frames": [
+              251,
+              265
+            ],
+            "source_pts_s": [
+              8.366667,
+              8.833333
+            ]
+          },
+          {
+            "label": "Bản3 quay CW120° từ bản2",
+            "source_frames": [
+              266,
+              280
+            ],
+            "source_pts_s": [
+              8.866667,
+              9.333333
+            ]
+          },
+          {
+            "label": "Thu icon sau khi đủ3module",
+            "source_frames": [
+              281,
+              294
+            ],
+            "source_pts_s": [
+              9.366667,
+              9.8
+            ]
+          }
+        ],
+        "pivot_fit_evidence": "assets/reference-library-v7/evidence/radial_measurements.json",
+        "claim_boundary": "Observed order/raster fit; axis/pivot/layer model is reconstruction, not recovered author source."
+      },
+      "requirements": [
+        "Fit prepared module to target with multiple paired landmarks plus full outer/inner contour residuals.",
+        "Freeze the selected module geometry before spawning for this measured reference; existing brief may prescribe another order.",
+        "Birth pose coincides with the prepared parent geometry; clone scope must be explicit."
+      ],
+      "implementation": [
+        "Tách source retirement và reveal module mới thành hai owner có overlap; tái dựng prefix nhánh từ các trạng thái đã xem, không nhận source vector gốc.",
+        "Fit center theo cả3module. Cố định(359.5,483) cho mọi ca làm X sai; fit rộng từ contour/centroid cho ứng viên~(355.8,475.4).",
+        "Snapshot module đã đặt rồi nối hai nhịp120°. Kiểm nhánh giao và khe âm trên từng frame trước thu nhỏ."
+      ],
+      "avoid": "Ép X thành một contour morph không có correspondence; Dùng tâm canvas vì hai ca trước đối xứng đẹp; Vẽ một mask rộng bật cả ba nhánh một lúc",
+      "acceptance": [
+        "Endpoint overlay fits target within measured tolerance; no endpoint snap.",
+        "Positive screen-space rotation is clockwise; reflection preserves top/bottom roles.",
+        "Shared-stem owner or measured separated gap matches artwork.",
+        "Review native phase boundaries and1x/.25x playback; residual/codec checks alone do not approve aesthetics."
+      ],
+      "requires_repeated_module": true,
+      "repeat_scope": "prepared_module",
+      "lesson_family": "clone",
+      "lesson_guide": "references/radial-math.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v7/clips/28_X_XLERTOET.mp4",
+        "image": "assets/reference-library-v7/evidence/X_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "Thử tâm chung gần(359.5,483) chỉ IoU~0.633; fit rộng cho~0.961. Không coi centroid/bbox hoặc fit số là pivot tác giả. D_box ở pose chọn≈462px, khác445px brief; R/D_box≈0.149 theo định nghĩa đã ghi. Module tiếp tục xuất hiện tới khoảng7.43s, không khóa mốc7.27s."
+      }
+    },
+    {
+      "id": "F70",
+      "name": "P2: đặt dưới-phải rồi nối bốn hướng bằng90°",
+      "features": [
+        "radial",
+        "registered-clone",
+        "mechanism-10",
+        "chained_sequential"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_and_raster_fit",
+        "case_id": "P2",
+        "video": "assets/reference-library-v7/originals/07_RADIAL_CASES_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v7/evidence/source7_pts.json",
+        "observed_phases": [
+          {
+            "label": "P đặc thành module serif thanh đậm",
+            "source_frames": [
+              451,
+              463
+            ],
+            "source_pts_s": [
+              15.033333,
+              15.433333
+            ]
+          },
+          {
+            "label": "Giữ module trước đặt",
+            "source_frames": [
+              463,
+              472
+            ],
+            "source_pts_s": [
+              15.433333,
+              15.733333
+            ]
+          },
+          {
+            "label": "Dịch xuống-phải vào quỹ đạo",
+            "source_frames": [
+              472,
+              480
+            ],
+            "source_pts_s": [
+              15.733333,
+              16.0
+            ]
+          },
+          {
+            "label": "Bản2 quay90° về dưới-trái",
+            "source_frames": [
+              480,
+              490
+            ],
+            "source_pts_s": [
+              16.0,
+              16.333333
+            ]
+          },
+          {
+            "label": "Bản3 từ bản2 quay lên-trái",
+            "source_frames": [
+              490,
+              500
+            ],
+            "source_pts_s": [
+              16.333333,
+              16.666667
+            ]
+          },
+          {
+            "label": "Bản4 từ bản3 quay lên-phải",
+            "source_frames": [
+              500,
+              510
+            ],
+            "source_pts_s": [
+              16.666667,
+              17.0
+            ]
+          },
+          {
+            "label": "Thu cả cụm vào lockup",
+            "source_frames": [
+              516,
+              530
+            ],
+            "source_pts_s": [
+              17.2,
+              17.666667
+            ]
+          }
+        ],
+        "pivot_fit_evidence": "assets/reference-library-v7/evidence/radial_measurements.json",
+        "claim_boundary": "Observed order/raster fit; axis/pivot/layer model is reconstruction, not recovered author source."
+      },
+      "requirements": [
+        "Fit prepared module to target with multiple paired landmarks plus full outer/inner contour residuals.",
+        "Freeze the selected module geometry before spawning for this measured reference; existing brief may prescribe another order.",
+        "Birth pose coincides with the prepared parent geometry; clone scope must be explicit."
+      ],
+      "implementation": [
+        "Fit P2 riêng, không lấy geometry/pivot POUPOUJES. Đặt module dưới-phải trước clone.",
+        "Các child sinh từ parent vừa dừng, Δθ90°CW; giữ counter và terminal serif trong phép quay cứng.",
+        "Kiểm khe giữa các trụ và độ đọc sau thu icon; group shrink gồm mọi bản."
+      ],
+      "avoid": "Dùng công thức P core/tail cho P2; Sinh mọi bản tại sourcegốc cùng một lúc; Counter đóng khi union bốn trụ",
+      "acceptance": [
+        "Endpoint overlay fits target within measured tolerance; no endpoint snap.",
+        "Positive screen-space rotation is clockwise; reflection preserves top/bottom roles.",
+        "Shared-stem owner or measured separated gap matches artwork.",
+        "Review native phase boundaries and1x/.25x playback; residual/codec checks alone do not approve aesthetics."
+      ],
+      "requires_repeated_module": true,
+      "repeat_scope": "prepared_module",
+      "lesson_family": "clone",
+      "lesson_guide": "references/radial-math.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v7/clips/29_P2_POTNMLAE.mp4",
+        "image": "assets/reference-library-v7/evidence/P2_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "R/D_box≈0.311 theo bbox anchor và pose chọn; tỷ lệ không là preset cho mọi P. Fit mask~0.963 còn sai số raster/biên, không nhận khớp100%."
+      }
+    },
+    {
+      "id": "F71",
+      "name": "A: nhân cả cohort1→2→4→8 với180°,90°,45°",
+      "features": [
+        "radial",
+        "registered-clone",
+        "mechanism-10",
+        "binary_doubling"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_and_raster_fit",
+        "case_id": "A",
+        "video": "assets/reference-library-v7/originals/07_RADIAL_CASES_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v7/evidence/source7_pts.json",
+        "observed_phases": [
+          {
+            "label": "A đổi thành cánh nhỏ; phần chân nhường cho cung mới",
+            "source_frames": [
+              604,
+              618
+            ],
+            "source_pts_s": [
+              20.133333,
+              20.6
+            ]
+          },
+          {
+            "label": "Giữ cánh trước đặt",
+            "source_frames": [
+              618,
+              644
+            ],
+            "source_pts_s": [
+              20.6,
+              21.466667
+            ]
+          },
+          {
+            "label": "Đặt cánh xuống đáy quỹ đạo",
+            "source_frames": [
+              644,
+              655
+            ],
+            "source_pts_s": [
+              21.466667,
+              21.833333
+            ]
+          },
+          {
+            "label": "1→2: một bản quay180°CW",
+            "source_frames": [
+              655,
+              670
+            ],
+            "source_pts_s": [
+              21.833333,
+              22.333333
+            ]
+          },
+          {
+            "label": "2→4: hai bản mới cùng quay90°CW",
+            "source_frames": [
+              670,
+              685
+            ],
+            "source_pts_s": [
+              22.333333,
+              22.833333
+            ]
+          },
+          {
+            "label": "4→8: bốn bản mới cùng quay45°CW",
+            "source_frames": [
+              685,
+              700
+            ],
+            "source_pts_s": [
+              22.833333,
+              23.333333
+            ]
+          },
+          {
+            "label": "Thu vòng8cánh vào lockup",
+            "source_frames": [
+              707,
+              722
+            ],
+            "source_pts_s": [
+              23.566667,
+              24.066667
+            ]
+          }
+        ],
+        "pivot_fit_evidence": "assets/reference-library-v7/evidence/radial_measurements.json",
+        "claim_boundary": "Observed order/raster fit; axis/pivot/layer model is reconstruction, not recovered author source."
+      },
+      "requirements": [
+        "Fit prepared module to target with multiple paired landmarks plus full outer/inner contour residuals.",
+        "Freeze the selected module geometry before spawning for this measured reference; existing brief may prescribe another order.",
+        "Birth pose coincides with the prepared parent geometry; clone scope must be explicit."
+      ],
+      "implementation": [
+        "Khóa module và tâm/radius sau pre-place. Giữ tập hiện hữu, tạo một bản của từng parent trong cohort tại birth trùng pose.",
+        "Với n=1,2,4: xoay cohort mới thêm180°/n; cohort cũ đứng yên. Kết quả2n vị trí đều vòng, không overwrite góc parent.",
+        "Kiểm count/cohort và chuyển động đồng thời; ink area hỗ trợ nhưng không tự chứng minh thuật toán."
+      ],
+      "avoid": "Dựng8bản đồng thời hoặc7birth tuần tự; Nhân chỉ một parent ở thế hệ sau; Lấy tăng diện tích làm bằng chứng duy nhất",
+      "acceptance": [
+        "Endpoint overlay fits target within measured tolerance; no endpoint snap.",
+        "Positive screen-space rotation is clockwise; reflection preserves top/bottom roles.",
+        "Shared-stem owner or measured separated gap matches artwork.",
+        "Review native phase boundaries and1x/.25x playback; residual/codec checks alone do not approve aesthetics."
+      ],
+      "requires_repeated_module": true,
+      "repeat_scope": "prepared_module",
+      "lesson_family": "clone",
+      "lesson_guide": "references/radial-math.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v7/clips/30_A_AIETC_LATY.mp4",
+        "image": "assets/reference-library-v7/evidence/A_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "Các pose đo có1/2/4/8component và xấp xỉ4321/8729/17372/34632pixel tại ngưỡng180; khác số brief và không bằng2× tuyệt đối. Các cửa sổ nhìn thấy có blur sớm, khoảng0.5s mỗi thế hệ, không khôi phục duration tác giả0.40s. Anchor bbox chọn ởF654 choR/D_box≈0.359, không ép vào khoảng0.17–0.35."
+      }
+    },
+    {
+      "id": "F72",
+      "name": "B2: vẽ module hoa, nối90° rồi thêm sao tâm",
+      "features": [
+        "radial",
+        "registered-clone",
+        "mechanism-10",
+        "chained_sequential"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_and_raster_fit",
+        "case_id": "B2",
+        "video": "assets/reference-library-v7/originals/07_RADIAL_CASES_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v7/evidence/source7_pts.json",
+        "observed_phases": [
+          {
+            "label": "B đặc sáng đi trong lúc module cánh hoa được reveal",
+            "source_frames": [
+              808,
+              826
+            ],
+            "source_pts_s": [
+              26.933333,
+              27.533333
+            ]
+          },
+          {
+            "label": "Giữ module hoa hoàn chỉnh",
+            "source_frames": [
+              826,
+              841
+            ],
+            "source_pts_s": [
+              27.533333,
+              28.033333
+            ]
+          },
+          {
+            "label": "Đặt cánh sang trái quỹ đạo",
+            "source_frames": [
+              841,
+              850
+            ],
+            "source_pts_s": [
+              28.033333,
+              28.333333
+            ]
+          },
+          {
+            "label": "Bản2 quay lên trên",
+            "source_frames": [
+              850,
+              860
+            ],
+            "source_pts_s": [
+              28.333333,
+              28.666667
+            ]
+          },
+          {
+            "label": "Bản3 quay sang phải",
+            "source_frames": [
+              860,
+              870
+            ],
+            "source_pts_s": [
+              28.666667,
+              29.0
+            ]
+          },
+          {
+            "label": "Bản4 quay xuống dưới",
+            "source_frames": [
+              870,
+              880
+            ],
+            "source_pts_s": [
+              29.0,
+              29.333333
+            ]
+          },
+          {
+            "label": "Giữ vòng đủ4cánh trước accent",
+            "source_frames": [
+              880,
+              884
+            ],
+            "source_pts_s": [
+              29.333333,
+              29.466667
+            ]
+          },
+          {
+            "label": "Sao tâm xuất hiện từ rất nhỏ tới đầy đủ",
+            "source_frames": [
+              884,
+              897
+            ],
+            "source_pts_s": [
+              29.466667,
+              29.9
+            ]
+          },
+          {
+            "label": "Thu vòng và sao cùng cụm",
+            "source_frames": [
+              933,
+              948
+            ],
+            "source_pts_s": [
+              31.1,
+              31.6
+            ]
+          }
+        ],
+        "pivot_fit_evidence": "assets/reference-library-v7/evidence/radial_measurements.json",
+        "claim_boundary": "Observed order/raster fit; axis/pivot/layer model is reconstruction, not recovered author source."
+      },
+      "requirements": [
+        "Fit prepared module to target with multiple paired landmarks plus full outer/inner contour residuals.",
+        "Freeze the selected module geometry before spawning for this measured reference; existing brief may prescribe another order.",
+        "Birth pose coincides with the prepared parent geometry; clone scope must be explicit."
+      ],
+      "implementation": [
+        "Tách source retirement và reveal module hoa; đăng ký các cổ nối trước sinh bản quay.",
+        "Pre-place bên trái, nối90°CW qua trên/phải/dưới; mỗi bản lấy snapshot parent vừa dừng.",
+        "Sau khi đủ4cánh và hold, reveal/scale sao tại tâm đã fit. Accent chỉ có nếu artwork đích cần; shrink sao cùng icon."
+      ],
+      "avoid": "Nhầm B2 thành mirror2cánh BOHEMIA; Cho sao hiện sớm khi vòng chưa đủ; Tự thêm sao cho mọi logo radial",
+      "acceptance": [
+        "Endpoint overlay fits target within measured tolerance; no endpoint snap.",
+        "Positive screen-space rotation is clockwise; reflection preserves top/bottom roles.",
+        "Shared-stem owner or measured separated gap matches artwork.",
+        "Review native phase boundaries and1x/.25x playback; residual/codec checks alone do not approve aesthetics."
+      ],
+      "requires_repeated_module": true,
+      "repeat_scope": "prepared_module",
+      "lesson_family": "clone",
+      "lesson_guide": "references/radial-math.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v7/clips/31_B2_BOET_YODI.mp4",
+        "image": "assets/reference-library-v7/evidence/B2_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "F884–897 bao onset sao; chấm nhỏ thấy khoảng29.5s, sớm hơn mốc29.6s brief. Area trước/sau sao≈47635/53246pixel ở các pose đo, không số tuyệt đối độc lập ngưỡng. R/D_box≈0.348; snapshot gần pre-place có blur nên chọnF850."
+      }
+    },
+    {
+      "id": "F73",
+      "name": "W: reveal module nơ rồi đặt trên và nối90°",
+      "features": [
+        "radial",
+        "registered-clone",
+        "mechanism-10",
+        "chained_sequential"
+      ],
+      "evidence": {
+        "type": "supplied_video_native_pts_and_raster_fit",
+        "case_id": "W",
+        "video": "assets/reference-library-v7/originals/07_RADIAL_CASES_FULL.mp4",
+        "pts_evidence": "assets/reference-library-v7/evidence/source7_pts.json",
+        "observed_phases": [
+          {
+            "label": "W sáng đi, các cung module nơ mới xuất hiện",
+            "source_frames": [
+              1023,
+              1043
+            ],
+            "source_pts_s": [
+              34.1,
+              34.766667
+            ]
+          },
+          {
+            "label": "Giữ module nơ hoàn chỉnh",
+            "source_frames": [
+              1043,
+              1066
+            ],
+            "source_pts_s": [
+              34.766667,
+              35.533333
+            ]
+          },
+          {
+            "label": "Đẩy module lên đỉnh quỹ đạo",
+            "source_frames": [
+              1066,
+              1075
+            ],
+            "source_pts_s": [
+              35.533333,
+              35.833333
+            ]
+          },
+          {
+            "label": "Bản2 quay sang phải",
+            "source_frames": [
+              1075,
+              1085
+            ],
+            "source_pts_s": [
+              35.833333,
+              36.166667
+            ]
+          },
+          {
+            "label": "Bản3 quay xuống dưới",
+            "source_frames": [
+              1085,
+              1095
+            ],
+            "source_pts_s": [
+              36.166667,
+              36.5
+            ]
+          },
+          {
+            "label": "Bản4 quay sang trái",
+            "source_frames": [
+              1095,
+              1105
+            ],
+            "source_pts_s": [
+              36.5,
+              36.833333
+            ]
+          },
+          {
+            "label": "Thu icon vào lockup",
+            "source_frames": [
+              1112,
+              1127
+            ],
+            "source_pts_s": [
+              37.066667,
+              37.566667
+            ]
+          }
+        ],
+        "pivot_fit_evidence": "assets/reference-library-v7/evidence/radial_measurements.json",
+        "claim_boundary": "Observed order/raster fit; axis/pivot/layer model is reconstruction, not recovered author source."
+      },
+      "requirements": [
+        "Fit prepared module to target with multiple paired landmarks plus full outer/inner contour residuals.",
+        "Freeze the selected module geometry before spawning for this measured reference; existing brief may prescribe another order.",
+        "Birth pose coincides with the prepared parent geometry; clone scope must be explicit."
+      ],
+      "implementation": [
+        "Reveal các nhánh theo trạng thái đã quan sát; prefix của mỗi nhánh có miền riêng để không bật nét chưa tới.",
+        "Pre-place phía trên rồi nối90°CW; module cũ đóng băng, clone mới lấy pose đã dừng của parent.",
+        "Bảo vệ các khoang lá và giao giữa cung; thu cả cụm, không reset tâm từng child."
+      ],
+      "avoid": "Ép morph point W vào module mới dù clip cho source fade; Clone làm mất khoang lá; Trộn D_box và D_circle rồi áp sai radius",
+      "acceptance": [
+        "Endpoint overlay fits target within measured tolerance; no endpoint snap.",
+        "Positive screen-space rotation is clockwise; reflection preserves top/bottom roles.",
+        "Shared-stem owner or measured separated gap matches artwork.",
+        "Review native phase boundaries and1x/.25x playback; residual/codec checks alone do not approve aesthetics."
+      ],
+      "requires_repeated_module": true,
+      "repeat_scope": "prepared_module",
+      "lesson_family": "clone",
+      "lesson_guide": "references/radial-math.md",
+      "learning_resources": {
+        "video": "assets/reference-library-v7/clips/32_W_WAHY_UYOD.mp4",
+        "image": "assets/reference-library-v7/evidence/W_morph_observed.jpg",
+        "casebook": "references/production-casebook.md",
+        "limits": "R/D_box≈0.262 nhưng R/D_circle≈0.216: bbox span không là đường kính vòng tròn bao ngoài. Pre-place/birth sát nhau có vài pixel settling; không suy quỹ đạo/anchor tác giả chính xác từ một bbox."
       }
     }
   ]

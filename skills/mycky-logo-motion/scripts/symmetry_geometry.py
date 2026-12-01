@@ -61,3 +61,38 @@ def parent_and_clone(prepared_point,pivot,q,centering_delta=(0,0),angle=math.pi)
  """Prepared geometry includes any pre-rotation; both branches share translation."""
  p=_point(prepared_point);d=_point(centering_delta);q=_q(q);child=rotate(p,pivot,q,angle)
  return ((p[0]+d[0]*q,p[1]+d[1]*q),(child[0]+d[0]*q,child[1]+d[1]*q))
+
+def _degree(k):
+ if isinstance(k,bool) or not isinstance(k,int) or k<2:raise ValueError('integer radial degree>=2 required')
+ return k
+
+def radial_point(prepared_point,pivot,k,index):
+ k=_degree(k)
+ if not isinstance(index,int) or not 0<=index<k:raise ValueError('index outside radial degree')
+ return rotate(prepared_point,pivot,1,2*math.pi*index/k)
+
+def sequential_phase(prepared_point,pivot,k,step,q):
+ """One new child starts at the previous stopped parent; earlier modules freeze."""
+ k=_degree(k);q=_q(q)
+ if not isinstance(step,int) or not 1<=step<k:raise ValueError('step must be within1..k-1')
+ static=[radial_point(prepared_point,pivot,k,i) for i in range(step)]
+ return {'static':static,'moving':rotate(static[-1],pivot,q,2*math.pi/k),'parent_index':step-1}
+
+def binary_phase(prepared_point,pivot,stage,q):
+ """Copy the entire existing1,2,4,...cohort, then rotate its copy180/n degrees."""
+ q=_q(q)
+ if isinstance(stage,bool) or not isinstance(stage,int) or not 0<=stage<=12:raise ValueError('integer binary stage0..12 required')
+ n=2**stage
+ static=[rotate(prepared_point,pivot,1,2*math.pi*i/n) for i in range(n)]
+ return {'static':static,'moving':[rotate(p,pivot,q,math.pi/n) for p in static],
+         'parent_indices':list(range(n)),'delta_radians':math.pi/n}
+
+def orbit_metrics(anchor,pivot,D_box,D_circle=None):
+ """The caller declares anchor and extent definitions; no automatic glyph inference."""
+ a=_point(anchor);c=_point(pivot)
+ if not math.isfinite(D_box) or D_box<=0:raise ValueError('positive finite bbox extent required')
+ radius=math.dist(a,c);result={'radius':radius,'R_over_D_box':radius/D_box}
+ if D_circle is not None:
+  if not math.isfinite(D_circle) or D_circle<=0:raise ValueError('positive finite circle extent required')
+  result['R_over_D_circle']=radius/D_circle
+ return result

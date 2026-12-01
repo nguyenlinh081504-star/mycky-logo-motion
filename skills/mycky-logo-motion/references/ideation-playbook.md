@@ -1,11 +1,11 @@
 # Chọn cơ chế từ anatomy của logo đích
 
-Khi Linh đưa chữ thường và logo đích để xin ý tưởng, đọc [25 ca đo từ video](measured-study-v6.json)
-và mở đúng [clip mẫu](reference-library-v6.md) trước khi chọn. Brief đã khóa thì
+Khi Linh đưa chữ thường và logo đích để xin ý tưởng, đọc [31 ca đo từ video](measured-study-v7.json)
+và mở đúng [clip mẫu](reference-library-v7.md) trước khi chọn. Brief đã khóa thì
 thực hiện phương án đó; không tự mở lại vòng duyệt. Các ca là quan sát trên artwork
 cụ thể, không phải preset mang tọa độ của logo cũ sang logo mới.
 
-## Chín nhánh cơ chế
+## Mười nhánh cơ chế
 
 | Nhánh | Điều kiện hình học ở đích | Tổ chức đoạn biến | Mẫu cần mở |
 |---|---|---|---|
@@ -18,60 +18,63 @@ cụ thể, không phải preset mang tọa độ của logo cũ sang logo mới
 | 7. Khung chữ và biểu tượng ngành | Đích có mái, lá, đa giác hoặc vạch tốc độ | Đổi khung/góc → chi tiết có neo hoặc lặp một module cục bộ | F57: H1; F59: Q; F60: G |
 | 8. Chữ thành miền âm giữa hoa văn | Chữ đọc qua corridor trống trong miền dương | Uốn chữ → bọc hoa văn → nhường coverage chữ để lộ miền âm | F61: H2 |
 | 9. Module và đối xứng | Đích có module thực sự fit bằng half-turn hoặc reflection | Chuẩn bị module → giữ pose → pre-rotate nếu cần → clone đúng scope → quay/lật + căn tâm | F62–F67: P, B, L1, C, J, L2 |
+| 10. Radial và thế hệ bản sao | Đích có k=3/4/8 module đã fit | Chuẩn bị/vẽ module → pre-place → chained hoặc doubling → accent nếu có → lockup | F68–F73: S, X, P2, A, B2, W |
 
 Không buộc mọi logo có placement hold. Nhánh 1 có hold rõ trong mẫu, nhánh 2
 có thao tác chồng thời gian. Nhánh 6–8 có hold ở một số bước để đọc cấu trúc,
 không cấp phép thêm nhịp dừng rồi nhích vị trí không có mục đích. Timing dựa
 trên artwork và yêu cầu hiện tại; mốc nguồn là chứng cứ, không là thời lượng bắt buộc.
 
-## Mười lăm câu hỏi để chọn cơ chế
+## Bốn luồng quyết định
 
-Thử cấu trúc lặp bằng overlay trước, rồi phân một glyph hay tổ hợp chữ. Không
-ép logo vào nhánh đối xứng nếu chỉ một phần nhỏ lặp như mũi tên G.
+Đếm bậc lặp và kiểm scope trước, rồi mới chọn cách đổi chữ. Một phần lặp nhỏ
+như local_arrow G không biến cả glyph thành radial. Mỗi nhánh vẫn phải fit artwork.
 
-**Luồng module đối xứng:**
+**Luồng1 — module đối xứng k=2:**
 
-1. Phản chiếu trái–phải có giữ đúng vai trên/dưới và fit contour không? B dùng
-   chung body trụ; J có hai trụ và khe. Dấu trừ/cộng gap phụ thuộc phía clone.
-2. Half-turn180° có fit đúng module không? Một cặp midpoint chỉ gợi ý pivot;
-   cần nhiều cặp và outer/inner overlay. P phải tách core và đuôi cha; không phải
-   mọi glyph đều clone nguyên vẹn. Endpoint không phân biệt chiều CW/CCW.
-3. Module cần pose nghiêng trước clone như C không? Fit pre-angle theo đích;
-   mẫu C gần35° trong raster, không gán25° cho mọi C. Clone từ snapshot đã nghiêng.
-4. Geometry nào đóng băng, nét nào cha giữ riêng, cụm có dịch tâm không?
-   Tái hiện thứ tự mẫu khi đã chọn; brief khác có thể chọn thứ tự khác. Không
-   biến morph→hold→clone thành luật toàn cục hoặc thêm hold người dùng đã bỏ.
+1. Reflection trái–phải có giữ vai trên/dưới và fit contour không? B chung trụ;
+   J có hai trụ/khe. Chọn dấu gap theo phía clone.
+2. Half-turn có fit toàn module không? Một midpoint chỉ gợi ý pivot; kiểm nhiều
+   cặp và outer/inner contour. POUPOUJES cần core và đuôi cha riêng.
+3. Pose nguồn cần nghiêng trước như C không? Fit pre-angle riêng, clone từ snapshot
+   đã nghiêng. Không gán25° hoặc tâm bbox cho mọi artwork.
+4. Parent giữ geometry cục bộ nào, cụm có dịch tâm không? Endpoint180° không
+   xác định chiều CW/CCW; xem trung gian. Brief đã khóa vẫn giữ thứ tự của nó.
 
-**Luồng một chữ chính, không lặp toàn module:**
+**Luồng2 — radial k>=3:**
 
-5. Đích là outline M hay vòng nan e? Tách ruột khỏi outline hoặc mở khe theo
-   profile nan. Không mặc định cùng một carve hoặc số nan cố định.
-6. Khung thành mái H1 hay đa giác G? Nút nào phải nối? G chỉ được fit và nhân
-   chevron cục bộ đầy đủ, không lấy chứng cứ local_arrow cho clone cả G.
-7. Cần đổi góc trước lá/biểu tượng như Q không? Kiểm tâm và fit tĩnh; giữ riêng
-   retirement đuôi dày và reveal cuống/lá, không khẳng định pure point-morph.
-8. Chữ đích là corridor âm H2? Khóa miền âm trước hoa văn; raster trắng không
-   chứng minh alpha, bản trong suốt phải kiểm trên nhiều nền.
+5. Đếm k=3/4/8 theo module đích và overlay; đừng đoán chỉ từ số đầu nhọn/cánh.
+6. Clip cho một child từ parent vừa dừng hay copy cả cohort? Chọn chained Δ=360°/k
+   cho S/X/P2/B2/W; A có1→2→4→8 với1,2,4child đồng thời.
+7. Source chuyển contour hay retire để vẽ module mới? X/B2/W không được ép thành
+   pure point-morph; ghi riêng retirement và reveal nhánh.
+8. Pre-place cần dịch/đổi orientation nào? R đo từ anchor nào, D là bbox span hay
+   vòng tròn bao ngoài? Fit c từng logo; X không dùng tâm chung của các ca4cánh.
+9. Birth và các parent có ownership/góc snapshot rõ chưa? Child nối đuôi phải
+   bắt đầu ở parent đã dừng; doubling copy toàn nhóm, không chỉ child cuối.
+10. Artwork có accent tâm và group shrink không? B2 sao sau đủ4cánh; mẫu khác
+    không tự thêm sao. Đo scale bằng icon-only pose trước khi wordmark hiện.
 
-**Luồng hai–ba chữ ghép:**
+**Luồng3 — một chữ không lặp toàn module:**
 
-9. Đặt Sans xong rồi đổi nét (nhánh1), hay merge chồng đổi contour (nhánh2)?
-   Thử khung tĩnh; không buộc mọi phương án có placement hold.
-10. Trụ chung cần khe dọc ML1 hay băng cổ TR? Strip sáng dần không tự chứng minh
-    wipe trái→phải hoặc đỉnh→đáy; gán window và miền khe riêng.
-11. Crossing nào cần owner trước/sau và stencil? Map DQ, CR, QX, SJ từng nút,
-    không quét một mask qua cả logo.
-12. Nét dư co về nút, rời sân hay đổi vai? AR có mảnh trái rời sân rồi hairline
-    neo eo; ML2 rút trụ và kéo khung khi artwork thật cần.
-13. Cung cần thành cạnh WD hay giữ cong thành giọt CJ/đuôi QX? Terminal có độ
-    trễ riêng; không ép tất cả chi tiết xong cùng frame.
-14. Có glyph lõi giảm tranh chấp giao điểm như AROFDIEM không? Không xóa chân R
-    của AR chỉ vì RA khác có lõi P.
-15. Wordmark nằm dưới icon, trong hốc hay dưới thanh khung theo artwork? Không
-    tự thêm slogan hoặc áp bố cục TR/ML2 sang thương hiệu khác.
+11. Đích là outline M hay vòng nan e? Tách ruột/outline hoặc các miền khe theo
+    profile nan; không áp một carve và số nan cố định cho mọi chữ.
+12. Khung thành mái H1 hay đa giác G? Giữ nút gắn, fit chevron cục bộ G đúng scope.
+13. Cần đổi góc trước lá Q? Kiểm tâm; ghi riêng đuôi dày retire và cuống/lá reveal.
+14. Chữ là corridor âm H2? Khóa miền âm trước hoa văn; trắng trong raster chưa là alpha.
 
-Đọc [toán học đối xứng](symmetry-math.md) trước khi code pivot/flip. Mẫu P180 cũ
-là bài quay nguồn riêng; không đồng nhất nó với POUPOUJES có core/đuôi cha khác.
+**Luồng4 — hai–ba chữ ghép:**
+
+15. Đặt Sans xong rồi đổi nét hay merge cùng đổi contour? Không buộc placement hold.
+16. Trụ chung cần khe dọc ML1 hay băng cổ TR? Strip sáng không chứng minh hướng wipe.
+17. Crossing cần owner nào và miền stencil nào? Map từng giao, không quét mask cả logo.
+18. Nét dư co, rời sân hay đổi vai? AR và ML2 thay vai khác nhau; hairline phải có neo.
+19. Cung cần thành cạnh WD hay giữ cong thành giọt CJ/đuôi QX? Terminal có độ trễ riêng.
+20. Có glyph lõi giảm giao tranh như AROFDIEM không? Không lấy lõi P cho AR chỉ vì cùng chữ.
+21. Wordmark ở dưới, trong hốc hay dưới khung theo artwork? Không tự thêm slogan.
+
+Đọc [symmetry math](symmetry-math.md) cho k=2 và [radial math](radial-math.md)
+cho cohort/quỹ đạo. Timing, radius và accent của mẫu là chứng cứ theo ca, không là preset.
 
 ## Cùng chữ, khác quyết định
 
@@ -89,6 +92,8 @@ Không dùng mái nhà cho H2 hoặc thêm hoa văn cho H1 chỉ vì cùng chữ
 hỗ trợ diễn giải; bằng chứng quyết định vẫn là hình học artwork.
 
 **L1 / L2:** L1 là italic có giọt và có dịch cả cặp vào khung; L2 là trụ vát/cung lưỡi liềm. Cùng L và half-turn nhưng module, pivot tương đối và dịch cụm khác. Chọn theo contour và vai nét, không lấy tọa độ mẫu cũ.
+
+**P / B qua hai hệ:** POUPOUJES dùng core P và đuôi cha; P2 dùng module serif đặt dưới-phải rồi nối4hướng. BOHEMIA phản chiếu2bowl dùng chung trụ; B2 retire B, vẽ module hoa, nối4hướng rồi thêm sao. Chọn scope, bậc lặp và ancestry theo đích, không theo tên chữ.
 
 ## Từ quan sát thành mô hình triển khai
 
@@ -120,12 +125,14 @@ Geometry đạt trước khi rút ngắn timing. Kiểm codec/hash không thay n
 
 ## Đọc chứng cứ đúng phạm vi
 
-`measured-study-v6.json` ghi 25 ca, source frame và PTS thật. Khoảng bao gồm
+`measured-study-v7.json` ghi 31 ca, source frame và PTS thật. Khoảng bao gồm
 trạng thái trước/sau thay đổi, không phải keyframe tác giả khôi phục; sai số onset
 khoảng một–hai frame, lớn hơn khi blur/che nét. System 4 là hệ chữ đơn, dùng
 **source_key=5** vì source 4 đã dành cho P180; không dùng số system làm số nguồn.
 
 Hệ đối xứng là `system=5`, dùng **source_key=6**. Nguồn6 có927frame trong32.266667s và41 khoảng PTS dài1/15s; không dùng k/30 hoặc suy nguyên nhân từ con số này.
+
+Hệ radial là `system=6`, dùng **source_key=7**. Nguồn7 CFR30 đã đo1335PTS; source6/P180 vẫn làVFR, không lẫn chỉ số hệ và nguồn.
 
 P180 là VFR: F39=1.433333s, F49=1.766667s. Không lấy k/30 làm thời gian của nó.
 `timeline_evidence.py` giữ PTS gốc; `logo_lab reference` trong bộ này chỉ chạy
@@ -133,14 +140,14 @@ metric/contact trên clip CFR căn frame. Các kết luận hình học vẫn c�
 
 Sửa các giả định trong brief theo chứng cứ: không khẳng định hướng wipe ML1/TR,
 không gọi AR là mảnh trái co tại chỗ, không ép cleanup SG là pha tách hoàn toàn,
-không áp số nan e, không gọi pendant M là mọc xuống hoặc Q là pure point-morph. Với hệ đối xứng, không gọi P là nguyên glyph fit100%, không dùng tâm bbox icon cho mọi pivot, không giữ dấu+gap/2 khi clone nằm trái, không lấy25° làm góc C đã đo.
+không áp số nan e, không gọi pendant M là mọc xuống hoặc Q là pure point-morph. Với hệ đối xứng, không gọi P là nguyên glyph fit100%, không dùng tâm bbox icon cho mọi pivot, không giữ dấu+gap/2 khi clone nằm trái, không lấy25° làm góc C đã đo. Với radial, không ép tâm chung, khoảngR/D hoặc duration cố định; không dùng area2× làm bằng chứng duy nhất của doubling.
 
 ## Chuẩn đề xuất và triển khai
 
 Khi xin ý tưởng, đưa 3–5 phương án khác cơ chế nếu geometry cho phép. Không bịa
 phương án sai artwork cho đủ số. Mỗi phương án gồm năm ý:
 
-1. Tên, nhánh 1–9 và chuỗi Fxx.
+1. Tên, nhánh 1–10 và chuỗi Fxx.
 2. Nhịp từng pha với thời lượng dự kiến; tách rõ thời gian mẫu và thời gian đề xuất.
 3. Bản đồ nét giữ/chập/rút/mọc/khe/coverage và clip + frame/PTS đã xem.
 4. Điểm hợp hình học và tinh thần thương hiệu.
@@ -149,7 +156,7 @@ phương án sai artwork cho đủ số. Mỗi phương án gồm năm ý:
 Prompt ý tưởng:
 
 > Dùng mycky-logo-motion. So anatomy chữ nguồn và logo đích, mở mẫu tương ứng
-> trong reference-library-v6. Đề xuất 3 cơ chế khả thi, ghi vai nét, timing dự kiến,
+> trong reference-library-v7. Đề xuất 3 cơ chế khả thi, ghi vai nét, timing dự kiến,
 > bằng chứng đã xem và rủi ro. Chưa render toàn phim.
 
 Prompt thực hiện:

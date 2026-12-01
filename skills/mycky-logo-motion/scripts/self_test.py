@@ -148,5 +148,6 @@ class ExportTests(unittest.TestCase):
 
 from test_study_catalog import StudyCatalogTests
 from test_symmetry_geometry import SymmetryGeometryTests
+from test_radial_geometry import RadialGeometryTests
 
 if __name__=='__main__':unittest.main(verbosity=2)

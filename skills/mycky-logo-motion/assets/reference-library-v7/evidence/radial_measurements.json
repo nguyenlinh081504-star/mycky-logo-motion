@@ -1,0 +1,751 @@
+[
+  {
+    "case": "S",
+    "k": 4,
+    "source_frame_before_place": 70,
+    "source_frame_placed": 80,
+    "source_frame_full": 114,
+    "source_frame_small": 129,
+    "pivot_fit_px": [
+      359.5,
+      483.5
+    ],
+    "radial_union_iou_threshold180": 0.9715767374257568,
+    "before_place": {
+      "bbox": [
+        246,
+        367,
+        474,
+        599
+      ],
+      "ink_bbox_center": [
+        359.5,
+        482.5
+      ],
+      "ink_centroid": [
+        341.48580233326,
+        492.83579132731677
+      ],
+      "ink_area": 13629,
+      "components_gt20px": 1
+    },
+    "placed": {
+      "bbox": [
+        213,
+        255,
+        472,
+        484
+      ],
+      "ink_bbox_center": [
+        342.0,
+        369.0
+      ],
+      "ink_centroid": [
+        342.644974692697,
+        350.8896601590745
+      ],
+      "ink_area": 13830,
+      "components_gt20px": 1
+    },
+    "full": {
+      "bbox": [
+        132,
+        256,
+        588,
+        711
+      ],
+      "ink_bbox_center": [
+        359.5,
+        483.0
+      ],
+      "ink_centroid": [
+        359.53880558712467,
+        483.2717307621806
+      ],
+      "ink_area": 54554,
+      "components_gt20px": 1
+    },
+    "small": {
+      "bbox": [
+        246,
+        336,
+        474,
+        562
+      ],
+      "ink_bbox_center": [
+        359.5,
+        448.5
+      ],
+      "ink_centroid": [
+        359.3877363166466,
+        448.375132762161
+      ],
+      "ink_area": 14123,
+      "components_gt20px": 1
+    },
+    "R_from_placed_bbox_center_px": 115.82961624731388,
+    "D_box_px": 456,
+    "D_circumscribed_ink_px": 496.6145386514575,
+    "R_over_D_box": 0.2540123163318287,
+    "R_over_D_circle": 0.23323847215960666,
+    "small_over_full_max_bbox_span": 0.5,
+    "claim_boundary": "Threshold180 raster masks in y200..799; bbox anchor is not centroid or recovered layer anchor. Small pose may include other artwork; inspect each before using scale ratio.",
+    "measurement_scope": "Threshold180, y200..799, selected near-boundary pose; blur/settling causes several-pixel bbox uncertainty. Bbox center is a declared measurement anchor, not a recovered layer anchor.",
+    "pre_rotation_fit_degrees_screen_cw_positive": -45.0,
+    "pre_rotation_fit_iou": 0.9687746186349638
+  },
+  {
+    "case": "X",
+    "k": 3,
+    "source_frame_before_place": 237,
+    "source_frame_placed": 249,
+    "source_frame_full": 280,
+    "source_frame_small": 294,
+    "pivot_fit_px": [
+      355.82325871485403,
+      475.37836288854425
+    ],
+    "radial_union_iou_threshold180": 0.9606928383542608,
+    "before_place": {
+      "bbox": [
+        186,
+        343,
+        533,
+        622
+      ],
+      "ink_bbox_center": [
+        359.0,
+        482.0
+      ],
+      "ink_centroid": [
+        370.6550957505937,
+        439.1517356374109
+      ],
+      "ink_area": 19791,
+      "components_gt20px": 1
+    },
+    "placed": {
+      "bbox": [
+        176,
+        268,
+        524,
+        547
+      ],
+      "ink_bbox_center": [
+        349.5,
+        407.0
+      ],
+      "ink_centroid": [
+        360.827621172176,
+        364.5568343135267
+      ],
+      "ink_area": 19724,
+      "components_gt20px": 1
+    },
+    "full": {
+      "bbox": [
+        129,
+        268,
+        591,
+        699
+      ],
+      "ink_bbox_center": [
+        359.5,
+        483.0
+      ],
+      "ink_centroid": [
+        355.82325871485403,
+        475.37836288854425
+      ],
+      "ink_area": 59324,
+      "components_gt20px": 3,
+      "components": [
+        {
+          "bbox": [
+            176,
+            268,
+            347,
+            279
+          ],
+          "area": 19768,
+          "centroid": [
+            360.7495953055443,
+            364.1702246054229
+          ]
+        },
+        {
+          "bbox": [
+            278,
+            380,
+            313,
+            309
+          ],
+          "area": 19757,
+          "centroid": [
+            449.67702586425065,
+            536.124715290783
+          ]
+        },
+        {
+          "bbox": [
+            129,
+            389,
+            274,
+            310
+          ],
+          "area": 19799,
+          "centroid": [
+            257.24996211929897,
+            525.7948886307389
+          ]
+        }
+      ]
+    },
+    "small": {
+      "bbox": [
+        244,
+        334,
+        476,
+        550
+      ],
+      "ink_bbox_center": [
+        359.5,
+        441.5
+      ],
+      "ink_centroid": [
+        357.7461593776558,
+        437.6819637837485
+      ],
+      "ink_area": 15297,
+      "components_gt20px": 3
+    },
+    "R_from_placed_bbox_center_px": 68.67011076219713,
+    "D_box_px": 462,
+    "D_circumscribed_ink_px": 470.557092535752,
+    "R_over_D_box": 0.14863660338137907,
+    "R_over_D_circle": 0.14593364301905556,
+    "small_over_full_max_bbox_span": 0.5021645021645021,
+    "claim_boundary": "Threshold180 raster masks in y200..799; bbox anchor is not centroid or recovered layer anchor. Small pose may include other artwork; inspect each before using scale ratio.",
+    "restricted_common_pivot_fit_iou": 0.6325023084025854,
+    "pivot_correction": "Common359.5,483 hypothesis fails for this3fold raster endpoint; wider search used. Original author pivot not recovered.",
+    "measurement_scope": "Threshold180, y200..799, selected near-boundary pose; blur/settling causes several-pixel bbox uncertainty. Bbox center is a declared measurement anchor, not a recovered layer anchor."
+  },
+  {
+    "case": "P2",
+    "k": 4,
+    "source_frame_before_place": 471,
+    "source_frame_placed": 480,
+    "source_frame_full": 513,
+    "source_frame_small": 531,
+    "pivot_fit_px": [
+      359.5,
+      483
+    ],
+    "radial_union_iou_threshold180": 0.9632530600323925,
+    "before_place": {
+      "bbox": [
+        276,
+        370,
+        447,
+        600
+      ],
+      "ink_bbox_center": [
+        361.0,
+        484.5
+      ],
+      "ink_centroid": [
+        345.4218532404928,
+        465.26480985538296
+      ],
+      "ink_area": 9335,
+      "components_gt20px": 1
+    },
+    "placed": {
+      "bbox": [
+        361,
+        483,
+        531,
+        713
+      ],
+      "ink_bbox_center": [
+        445.5,
+        597.5
+      ],
+      "ink_centroid": [
+        430.754873451804,
+        577.8413570274637
+      ],
+      "ink_area": 9285,
+      "components_gt20px": 1
+    },
+    "full": {
+      "bbox": [
+        130,
+        254,
+        590,
+        713
+      ],
+      "ink_bbox_center": [
+        359.5,
+        483.0
+      ],
+      "ink_centroid": [
+        359.6140004329473,
+        483.00676480138543
+      ],
+      "ink_area": 36956,
+      "components_gt20px": 2
+    },
+    "small": {
+      "bbox": [
+        245,
+        334,
+        475,
+        564
+      ],
+      "ink_bbox_center": [
+        359.5,
+        448.5
+      ],
+      "ink_centroid": [
+        359.601154855643,
+        448.3363779527559
+      ],
+      "ink_area": 9525,
+      "components_gt20px": 2
+    },
+    "R_from_placed_bbox_center_px": 143.20003491619687,
+    "D_box_px": 460,
+    "D_circumscribed_ink_px": 471.08067249676037,
+    "R_over_D_box": 0.31130442373086276,
+    "R_over_D_circle": 0.3039819786221046,
+    "small_over_full_max_bbox_span": 0.5,
+    "claim_boundary": "Threshold180 raster masks in y200..799; bbox anchor is not centroid or recovered layer anchor. Small pose may include other artwork; inspect each before using scale ratio.",
+    "measurement_scope": "Threshold180, y200..799, selected near-boundary pose; blur/settling causes several-pixel bbox uncertainty. Bbox center is a declared measurement anchor, not a recovered layer anchor."
+  },
+  {
+    "case": "A",
+    "k": 8,
+    "source_frame_before_place": 642,
+    "source_frame_placed": 654,
+    "source_frame_full": 705,
+    "source_frame_small": 722,
+    "pivot_fit_px": [
+      359.5,
+      483
+    ],
+    "radial_union_iou_threshold180": 0.9516301593558196,
+    "before_place": {
+      "bbox": [
+        300,
+        427,
+        419,
+        546
+      ],
+      "ink_bbox_center": [
+        359.0,
+        486.0
+      ],
+      "ink_centroid": [
+        362.74170341146436,
+        502.07008586679046
+      ],
+      "ink_area": 4309,
+      "components_gt20px": 1
+    },
+    "placed": {
+      "bbox": [
+        298,
+        578,
+        417,
+        697
+      ],
+      "ink_bbox_center": [
+        357.0,
+        637.0
+      ],
+      "ink_centroid": [
+        360.2328164776672,
+        653.0578569775515
+      ],
+      "ink_area": 4321,
+      "components_gt20px": 1
+    },
+    "full": {
+      "bbox": [
+        146,
+        269,
+        574,
+        698
+      ],
+      "ink_bbox_center": [
+        359.5,
+        483.0
+      ],
+      "ink_centroid": [
+        359.55532455532455,
+        482.8965696465697
+      ],
+      "ink_area": 34632,
+      "components_gt20px": 8
+    },
+    "small": {
+      "pts": 24.066667,
+      "bbox": [
+        253,
+        333,
+        467,
+        548
+      ],
+      "ink_bbox_center": [
+        359.5,
+        440.0
+      ],
+      "ink_centroid": [
+        359.4084586678729,
+        439.5994571977836
+      ],
+      "ink_area": 8843,
+      "components_gt20px": 8
+    },
+    "R_from_placed_bbox_center_px": 154.02029087104074,
+    "D_box_px": 429,
+    "D_circumscribed_ink_px": 444.7752241301217,
+    "R_over_D_box": 0.359021657042053,
+    "R_over_D_circle": 0.3462879281827559,
+    "small_over_full_max_bbox_span": 0.5011655011655012,
+    "claim_boundary": "Threshold180 raster masks in y200..799; bbox anchor is not centroid or recovered layer anchor. Small pose may include other artwork; inspect each before using scale ratio.",
+    "doubling_poses": [
+      {
+        "frame": 654,
+        "pts": 21.8,
+        "bbox": [
+          298,
+          578,
+          417,
+          697
+        ],
+        "ink_bbox_center": [
+          357.0,
+          637.0
+        ],
+        "ink_centroid": [
+          360.2328164776672,
+          653.0578569775515
+        ],
+        "ink_area": 4321,
+        "components_gt20px": 1
+      },
+      {
+        "frame": 669,
+        "pts": 22.3,
+        "bbox": [
+          298,
+          269,
+          419,
+          698
+        ],
+        "ink_bbox_center": [
+          358.0,
+          483.0
+        ],
+        "ink_centroid": [
+          358.19188910528123,
+          482.1314010768702
+        ],
+        "ink_area": 8729,
+        "components_gt20px": 2
+      },
+      {
+        "frame": 684,
+        "pts": 22.8,
+        "bbox": [
+          145,
+          269,
+          575,
+          698
+        ],
+        "ink_bbox_center": [
+          359.5,
+          483.0
+        ],
+        "ink_centroid": [
+          359.4144024867603,
+          482.88677181671653
+        ],
+        "ink_area": 17372,
+        "components_gt20px": 4
+      },
+      {
+        "frame": 705,
+        "pts": 23.5,
+        "bbox": [
+          146,
+          269,
+          574,
+          698
+        ],
+        "ink_bbox_center": [
+          359.5,
+          483.0
+        ],
+        "ink_centroid": [
+          359.55532455532455,
+          482.8965696465697
+        ],
+        "ink_area": 34632,
+        "components_gt20px": 8
+      }
+    ],
+    "measurement_scope": "Threshold180, y200..799, selected near-boundary pose; blur/settling causes several-pixel bbox uncertainty. Bbox center is a declared measurement anchor, not a recovered layer anchor."
+  },
+  {
+    "case": "B2",
+    "k": 4,
+    "source_frame_before_place": 840,
+    "source_frame_placed": 850,
+    "source_frame_full": 882,
+    "source_frame_small": 948,
+    "pivot_fit_px": [
+      359.5,
+      483.5
+    ],
+    "radial_union_iou_threshold180": 0.9703297605847809,
+    "before_place": {
+      "bbox": [
+        292,
+        372,
+        428,
+        595
+      ],
+      "ink_bbox_center": [
+        359.5,
+        483.0
+      ],
+      "ink_centroid": [
+        367.1324503311258,
+        483.12188783636515
+      ],
+      "ink_area": 11929,
+      "components_gt20px": 1
+    },
+    "placed": {
+      "bbox": [
+        137,
+        372,
+        273,
+        595
+      ],
+      "ink_bbox_center": [
+        204.5,
+        483.0
+      ],
+      "ink_centroid": [
+        212.2633537291219,
+        483.04035058706796
+      ],
+      "ink_area": 12094,
+      "components_gt20px": 1
+    },
+    "full": {
+      "bbox": [
+        137,
+        261,
+        582,
+        706
+      ],
+      "ink_bbox_center": [
+        359.0,
+        483.0
+      ],
+      "ink_centroid": [
+        359.53223470137505,
+        483.0600608796053
+      ],
+      "ink_area": 47635,
+      "components_gt20px": 1
+    },
+    "small": {
+      "pts": 31.6,
+      "bbox": [
+        249,
+        333,
+        471,
+        555
+      ],
+      "ink_bbox_center": [
+        359.5,
+        443.5
+      ],
+      "ink_centroid": [
+        359.5172284924135,
+        443.284251438822
+      ],
+      "ink_area": 13379,
+      "components_gt20px": 2
+    },
+    "R_from_placed_bbox_center_px": 155.00080644951495,
+    "D_box_px": 445,
+    "D_circumscribed_ink_px": 445.0011235940871,
+    "R_over_D_box": 0.34831641898767407,
+    "R_over_D_circle": 0.3483155395151333,
+    "small_over_full_max_bbox_span": 0.49887640449438203,
+    "claim_boundary": "Threshold180 raster masks in y200..799; bbox anchor is not centroid or recovered layer anchor. Small pose may include other artwork; inspect each before using scale ratio.",
+    "center_accent_poses": [
+      {
+        "frame": 882,
+        "pts": 29.4,
+        "bbox": [
+          137,
+          261,
+          582,
+          706
+        ],
+        "ink_bbox_center": [
+          359.0,
+          483.0
+        ],
+        "ink_centroid": [
+          359.53223470137505,
+          483.0600608796053
+        ],
+        "ink_area": 47635,
+        "components_gt20px": 1
+      },
+      {
+        "frame": 888,
+        "pts": 29.6,
+        "bbox": [
+          137,
+          261,
+          582,
+          706
+        ],
+        "ink_bbox_center": [
+          359.0,
+          483.0
+        ],
+        "ink_centroid": [
+          359.5297555457802,
+          483.0544837554201
+        ],
+        "ink_area": 47739,
+        "components_gt20px": 2
+      },
+      {
+        "frame": 897,
+        "pts": 29.9,
+        "bbox": [
+          137,
+          261,
+          582,
+          706
+        ],
+        "ink_bbox_center": [
+          359.0,
+          483.0
+        ],
+        "ink_centroid": [
+          359.5311197085227,
+          483.060398903204
+        ],
+        "ink_area": 53246,
+        "components_gt20px": 2
+      }
+    ],
+    "measurement_scope": "Threshold180, y200..799, selected near-boundary pose; blur/settling causes several-pixel bbox uncertainty. Bbox center is a declared measurement anchor, not a recovered layer anchor."
+  },
+  {
+    "case": "W",
+    "k": 4,
+    "source_frame_before_place": 1062,
+    "source_frame_placed": 1075,
+    "source_frame_full": 1110,
+    "source_frame_small": 1125,
+    "pivot_fit_px": [
+      359.5,
+      483.5
+    ],
+    "radial_union_iou_threshold180": 0.9655159923207882,
+    "before_place": {
+      "bbox": [
+        146,
+        416,
+        574,
+        552
+      ],
+      "ink_bbox_center": [
+        359.5,
+        483.5
+      ],
+      "ink_centroid": [
+        359.48131770948487,
+        485.30805512565405
+      ],
+      "ink_area": 13569,
+      "components_gt20px": 1
+    },
+    "placed": {
+      "bbox": [
+        146,
+        304,
+        574,
+        440
+      ],
+      "ink_bbox_center": [
+        359.5,
+        371.5
+      ],
+      "ink_centroid": [
+        359.65275782821027,
+        374.0355501292732
+      ],
+      "ink_area": 13924,
+      "components_gt20px": 1
+    },
+    "full": {
+      "bbox": [
+        146,
+        270,
+        574,
+        698
+      ],
+      "ink_bbox_center": [
+        359.5,
+        483.5
+      ],
+      "ink_centroid": [
+        359.4666567430783,
+        483.18491366478116
+      ],
+      "ink_area": 53744,
+      "components_gt20px": 1
+    },
+    "small": {
+      "bbox": [
+        253,
+        333,
+        467,
+        547
+      ],
+      "ink_bbox_center": [
+        359.5,
+        439.5
+      ],
+      "ink_centroid": [
+        359.50726648652596,
+        439.85642298984885
+      ],
+      "ink_area": 13693,
+      "components_gt20px": 1
+    },
+    "R_from_placed_bbox_center_px": 112.0,
+    "D_box_px": 428,
+    "D_circumscribed_ink_px": 518.9932562182287,
+    "R_over_D_box": 0.2616822429906542,
+    "R_over_D_circle": 0.21580241873683562,
+    "small_over_full_max_bbox_span": 0.5,
+    "claim_boundary": "Threshold180 raster masks in y200..799; bbox anchor is not centroid or recovered layer anchor. Small pose may include other artwork; inspect each before using scale ratio.",
+    "measurement_scope": "Threshold180, y200..799, selected near-boundary pose; blur/settling causes several-pixel bbox uncertainty. Bbox center is a declared measurement anchor, not a recovered layer anchor."
+  }
+]

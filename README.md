@@ -5,15 +5,15 @@ có quan hệ hình học rõ, triển khai và tự kiểm tra chuyển động
 
 ## Có gì trong skill?
 
-### Bộ nghiên cứu v6 — 25 ca, 9 cơ chế và toán học đối xứng
+### Bộ nghiên cứu v7 — 31 ca, 10 cơ chế và radial theo thế hệ
 
-- **67 công thức**: giữ nguyên F01–F61, bổ sung F62–F67 cho P, B, L1, C, J, L2.
-- **26 clip riêng + 6 nguồn đầy đủ**: 25 ca nghiên cứu và mẫu bổ sung P180.
-- [Cây chọn 9 cơ chế, 15 câu hỏi](skills/mycky-logo-motion/references/ideation-playbook.md), [casebook](skills/mycky-logo-motion/references/production-casebook.md), [frame/PTS](skills/mycky-logo-motion/references/measured-study-v6.json).
-- [Toán học pivot, Z180° và reflection](skills/mycky-logo-motion/references/symmetry-math.md), helper có8test riêng. Một midpoint chưa chứng minh full fit; endpoint180° không xác định chiều quay.
-- [Thư viện MP4](skills/mycky-logo-motion/references/reference-library-v6.md) · [Player HTML ngoại tuyến](skills/mycky-logo-motion/assets/reference-library-v6/index.html). Tải repo rồi mở player; xem1×/0,25×, bookmark tiểu pha và bước bằng PTS thật.
-- Soi lại nguồn đã sửa brief: P nguyên glyph không fit, cần tách core/đuôi cha; C pre-angle gần35°; J clone nằm trái nên dấu gap phải theo phía clone. Nguồn mới làVFR,927frame/32.266667s; không lấyk/30.
-- Video và tài liệu của bộ tham khảo này được Linh chỉ định công khai; media ngoài phạm vi này vẫn giữ riêng.
+- **73 công thức**: giữ nguyên F01–F67, bổ sung F68–F73 cho S, X, P2, A, B2, W.
+- **32 clip riêng + 7 nguồn đầy đủ**: 31 ca nghiên cứu và mẫu bổ sung P180.
+- [Cây chọn4luồng/10cơ chế](skills/mycky-logo-motion/references/ideation-playbook.md), [casebook31ca](skills/mycky-logo-motion/references/production-casebook.md), [frame/PTS](skills/mycky-logo-motion/references/measured-study-v7.json).
+- [Radial math](skills/mycky-logo-motion/references/radial-math.md): chained k3/k4 và binary1→2→4→8; định nghĩa anchor, R/D_box và R/D_circle. [Symmetry math](skills/mycky-logo-motion/references/symmetry-math.md): half-turn/mirror, pivot/axis, core/đuôi P và pre-angle C.
+- [Thư viện MP4](skills/mycky-logo-motion/references/reference-library-v7.md) · [Player HTML ngoại tuyến](skills/mycky-logo-motion/assets/reference-library-v7/index.html). Tải repo rồi mở player; xem1×/0,25×, bookmark và bước frame theo PTS thật.
+- Kiểm lại nguồn: X radial không fit tâm chung của các ca4cánh; A là copy cả cohort, area gần2× không tự chứng minh thuật toán; X/B2/W retire source và reveal module mới. Timing và tỷ lệ trong brief là giả thuyết cần đo, không là preset.
+- Bộ tham khảo gồm cả video/tài liệu đã được Linh chỉ định công khai. Media ngoài phạm vi này vẫn giữ riêng.
 
 ### Timeline & Production Director (bổ sung v3)
 
@@ -49,7 +49,7 @@ Kiểm helper mới: `node scripts/test-precision-motion.cjs` và
 
 ### Nội dung nền tảng
 
-- 67 công thức có thể kết hợp (42 nền tảng + 25 ca đo): thu nét, uốn bowl/đuôi, ghép trụ, đan chữ, vẽ cung,
+- 73 công thức có thể kết hợp (42 nền tảng + 31 ca đo): thu nét, uốn bowl/đuôi, ghép trụ, đan chữ, vẽ cung,
   nhân bản, xoay/lật, lắp module, thu icon và hiện wordmark.
 - Phân tích từ 15 video tổng hợp của [@mycky1508](https://www.tiktok.com/@mycky1508),
   khoảng 75 đoạn logo; có ảnh chứng cứ và timecode. Danh mục 189 link là metadata,

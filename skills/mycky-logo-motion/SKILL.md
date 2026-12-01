@@ -22,9 +22,11 @@ chỉ tăng tốc một phase, đọc [precision refinements](references/precisi
 Có helper và test chạy được; giữ thứ tự riêng trong brief, không mặc định mọi
 logo phải morph trước clone hoặc clone trước morph.
 
-**Xin ý tưởng từ chữ thường + logo đích:** đọc [Ideation playbook](references/ideation-playbook.md) và mở đúng [video mẫu v6](references/reference-library-v6.md). Bộ 25 ca, 9 cơ chế có nhánh riêng cho chữ đơn và tổ hợp chữ; so ML1/ML2, AR/RA, H1/H2, L1/L2 theo artwork đích. Brief đã khóa thì tiếp tục thực hiện, không mở lại vòng chọn.
+**Xin ý tưởng từ chữ thường + logo đích:** đọc [Ideation playbook](references/ideation-playbook.md) và mở đúng [video mẫu v7](references/reference-library-v7.md). Bộ 31 ca, 10 cơ chế có nhánh riêng cho chữ đơn và tổ hợp chữ; so ML1/ML2, AR/RA, H1/H2, L1/L2 và P/B qua hai hệ theo artwork đích. Brief đã khóa thì tiếp tục thực hiện, không mở lại vòng chọn.
 
 **Quay/lật đối xứng:** đọc [symmetry math](references/symmetry-math.md). Phân biệt Z180° với reflection giữ y; fit pivot/axis bằng nhiều landmark và contour. POUPOUJES cần core riêng, C có pre-angle khoảng35° trong mẫu; không áp tâm bbox hoặc dấu+gap/2 cho mọi pose.
+
+**Radial k=3/4/8:** đọc [radial math](references/radial-math.md). Phân biệt chained parent với binary cohort; khai báo anchor và D khi đoR/D. X/B2/W có source retirement + module reveal, không ép pure point-morph; accent chỉ theo artwork.
 
 ## Cổng hình học cho mọi logo mới
 
@@ -234,6 +236,12 @@ ID là cơ chế có thể kết hợp, không phải preset ép mọi logo. Đ�
 | F65 | C: register dáng, nghiêng trước rồi sinh bản quay180 | Xem C và symmetry-math; fit scope/pivot trước khi animate |
 | F66 | J: phản chiếu sang trái với hai trụ và khe thật | Xem J và symmetry-math; fit scope/pivot trước khi animate |
 | F67 | L2: module trụ vát và cung lưỡi liềm quay thành cặp | Xem L2 và symmetry-math; fit scope/pivot trước khi animate |
+| F68 | S: nghiêng đặt quỹ đạo rồi nối ba nhịp90° | Xem S và radial-math; fit module/orbit/schedule |
+| F69 | X: nhường chữ cho module móc mới rồi nối120° | Xem X và radial-math; fit module/orbit/schedule |
+| F70 | P2: đặt dưới-phải rồi nối bốn hướng bằng90° | Xem P2 và radial-math; fit module/orbit/schedule |
+| F71 | A: nhân cả cohort1→2→4→8 với180°,90°,45° | Xem A và radial-math; fit module/orbit/schedule |
+| F72 | B2: vẽ module hoa, nối90° rồi thêm sao tâm | Xem B2 và radial-math; fit module/orbit/schedule |
+| F73 | W: reveal module nơ rồi đặt trên và nối90° | Xem W và radial-math; fit module/orbit/schedule |
 
 Không chọn bằng tên chữ đơn thuần: B có thể F02 hoặc F31; G có thể vòng mở hoặc
 module lật. F30/F33 không được tự thêm vào concept chữ đã khóa. Module cứng chỉ
@@ -365,6 +373,8 @@ handle/tim/width, không đắp thêm nét. So cung trên/dưới ở cùng scal
   exit/accent/text và nét user yêu cầu. Đây là lựa chọn triển khai có giới hạn,
   không cần hỏi lại để làm đúng mẫu đã giao. Không crossfade cả glyph để che
   mapping sai, không suy source alpha từ raster; H2 xuất trong suốt cần miền trừ thật.
+  X/B2/W(F69/F72/F73) có source retirement và module mới reveal theo mẫu đã giao;
+  ghi hai owner riêng, không gọi đó là point-morph đã chứng minh.
 
 ### 7.3 Draw-on theo bút
 

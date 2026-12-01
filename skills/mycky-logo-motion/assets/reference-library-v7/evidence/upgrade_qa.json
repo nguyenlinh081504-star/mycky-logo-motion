@@ -1,0 +1,247 @@
+{
+  "version": 7,
+  "studied_cases": 31,
+  "formula_count": 73,
+  "clips": 32,
+  "full_sources": 7,
+  "mechanism_types": 10,
+  "legacy_F01_F67_preserved_sha256": "10356932360d334557c356fa642ff47f8c057e628013c8a9e53c7aef45277d12",
+  "media_hashes": "39/39 PASS",
+  "full_decode": "7 new files decoded fully in V7;32 unchanged hashes inherit V6/V5 full-decode evidence",
+  "embedded_media_hashes": "39/39 PASS",
+  "new_scene_native_frame_alignment": [
+    {
+      "case": "S",
+      "frames": 160,
+      "mean_abs_gray_error": 0.06970056960049938,
+      "max_frame_mean_abs_gray_error": 0.204416354556804,
+      "native_pts": "verified in build against every source-relative PTS",
+      "result": "PASS"
+    },
+    {
+      "case": "X",
+      "frames": 170,
+      "mean_abs_gray_error": 0.07314184475288243,
+      "max_frame_mean_abs_gray_error": 0.21395599250936329,
+      "native_pts": "verified in build against every source-relative PTS",
+      "result": "PASS"
+    },
+    {
+      "case": "P2",
+      "frames": 155,
+      "mean_abs_gray_error": 0.0568166002174701,
+      "max_frame_mean_abs_gray_error": 0.13943664169787764,
+      "native_pts": "verified in build against every source-relative PTS",
+      "result": "PASS"
+    },
+    {
+      "case": "A",
+      "frames": 190,
+      "mean_abs_gray_error": 0.049431590446152834,
+      "max_frame_mean_abs_gray_error": 0.14439138576779026,
+      "native_pts": "verified in build against every source-relative PTS",
+      "result": "PASS"
+    },
+    {
+      "case": "B2",
+      "frames": 210,
+      "mean_abs_gray_error": 0.07110431157481718,
+      "max_frame_mean_abs_gray_error": 0.22221441947565543,
+      "native_pts": "verified in build against every source-relative PTS",
+      "result": "PASS"
+    },
+    {
+      "case": "W",
+      "frames": 180,
+      "mean_abs_gray_error": 0.07078799937578027,
+      "max_frame_mean_abs_gray_error": 0.1900671036204744,
+      "native_pts": "verified in build against every source-relative PTS",
+      "result": "PASS"
+    }
+  ],
+  "gallery": [
+    {
+      "variant": "standalone",
+      "media_loaded": 39,
+      "playback": {
+        "rate": 0.25,
+        "t": 2.3951,
+        "paused": false,
+        "bookmark_count": 7,
+        "native_step": {
+          "from": 0,
+          "to": 0.066667,
+          "expected": 0.066667,
+          "gap": 0.066667
+        }
+      }
+    },
+    {
+      "variant": "portable",
+      "media_loaded": 39,
+      "playback": {
+        "rate": 0.25,
+        "t": 2.3607,
+        "paused": false,
+        "bookmark_count": 7,
+        "native_step": {
+          "from": 0,
+          "to": 0.066667,
+          "expected": 0.066667,
+          "gap": 0.066667
+        }
+      }
+    }
+  ],
+  "tests": [
+    {
+      "suite": "repo_self",
+      "exit_code": 0,
+      "summary": "ometry.SymmetryGeometryTests.test_parent_centering_and_pre_rotated_birth_share_pose) ... ok\ntest_append_hold_2x (__main__.TimingTests.test_append_hold_2x) ... ok\ntest_bad_timing_rejected (__main__.TimingTests.test_bad_timing_rejected) ... ok\ntest_plain_speed_2x (__main__.TimingTests.test_plain_speed_2x) ... ok\ntest_replace_existing_hold_2x (__main__.TimingTests.test_replace_existing_hold_2x) ... ok\n\n----------------------------------------------------------------------\nRan 49 tests in 5.046s\n\nOK"
+    },
+    {
+      "suite": "timeline",
+      "exit_code": 0,
+      "summary": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.001s\n\nOK"
+    },
+    {
+      "suite": "raster",
+      "exit_code": 0,
+      "summary": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.671s\n\nOK"
+    },
+    {
+      "suite": "motion",
+      "exit_code": 0,
+      "summary": "SS clones begin at previous stopped parent; original stays frozen\nPASS subdivision preserves the complete source curve, not just endpoint count\nPASS multi-cubic prefix uses global length instead of equal per-curve time\nPASS projected front moves between samples and fully reaches artwork\nPASS selective shortening keeps 8s only with an explicit hold policy\nPASS reject degenerate and non-finite geometry/timing\n6 precision-motion tests passed.\nTeaching lesson finite coordinates and seek replay: PASS"
+    },
+    {
+      "suite": "installed_self",
+      "exit_code": 0,
+      "summary": "ometry.SymmetryGeometryTests.test_parent_centering_and_pre_rotated_birth_share_pose) ... ok\ntest_append_hold_2x (__main__.TimingTests.test_append_hold_2x) ... ok\ntest_bad_timing_rejected (__main__.TimingTests.test_bad_timing_rejected) ... ok\ntest_plain_speed_2x (__main__.TimingTests.test_plain_speed_2x) ... ok\ntest_replace_existing_hold_2x (__main__.TimingTests.test_replace_existing_hold_2x) ... ok\n\n----------------------------------------------------------------------\nRan 49 tests in 1.298s\n\nOK"
+    }
+  ],
+  "new_window_playback": [
+    {
+      "case": "S",
+      "rate": 1,
+      "window": [
+        0.9533330000000001,
+        3.88
+      ],
+      "decoded_callbacks": 89,
+      "captures": 2
+    },
+    {
+      "case": "S",
+      "rate": 0.25,
+      "window": [
+        0.9533330000000001,
+        3.88
+      ],
+      "decoded_callbacks": 88,
+      "captures": 7
+    },
+    {
+      "case": "X",
+      "rate": 1,
+      "window": [
+        0.8200000000000004,
+        4.046667000000001
+      ],
+      "decoded_callbacks": 97,
+      "captures": 2
+    },
+    {
+      "case": "X",
+      "rate": 0.25,
+      "window": [
+        0.8200000000000004,
+        4.046667000000001
+      ],
+      "decoded_callbacks": 97,
+      "captures": 6
+    },
+    {
+      "case": "P2",
+      "rate": 1,
+      "window": [
+        0.9533330000000008,
+        3.7466670000000004
+      ],
+      "decoded_callbacks": 85,
+      "captures": 2
+    },
+    {
+      "case": "P2",
+      "rate": 0.25,
+      "window": [
+        0.9533330000000008,
+        3.7466670000000004
+      ],
+      "decoded_callbacks": 84,
+      "captures": 7
+    },
+    {
+      "case": "A",
+      "rate": 1,
+      "window": [
+        0.8866660000000001,
+        4.979999999999999
+      ],
+      "decoded_callbacks": 123,
+      "captures": 2
+    },
+    {
+      "case": "A",
+      "rate": 0.25,
+      "window": [
+        0.8866660000000001,
+        4.979999999999999
+      ],
+      "decoded_callbacks": 123,
+      "captures": 7
+    },
+    {
+      "case": "B2",
+      "rate": 1,
+      "window": [
+        0.8533330000000011,
+        5.6800000000000015
+      ],
+      "decoded_callbacks": 147,
+      "captures": 2
+    },
+    {
+      "case": "B2",
+      "rate": 0.25,
+      "window": [
+        0.8533330000000011,
+        5.6800000000000015
+      ],
+      "decoded_callbacks": 142,
+      "captures": 9
+    },
+    {
+      "case": "W",
+      "rate": 1,
+      "window": [
+        1.0200000000000014,
+        4.6466670000000025
+      ],
+      "decoded_callbacks": 110,
+      "captures": 2
+    },
+    {
+      "case": "W",
+      "rate": 0.25,
+      "window": [
+        1.0200000000000014,
+        4.6466670000000025
+      ],
+      "decoded_callbacks": 109,
+      "captures": 7
+    }
+  ],
+  "visual_review": "Six dense native contacts, S orbit/X reveal/A cohorts/B2 star details, corrected radial overlays and four actual-playback contact sheets reviewed. Anchor/extent definitions and raster-fit hypotheses are separate from authoring claims.",
+  "pressure_review": "Baseline gaps documented; independent final review found no material traps. Fifteen geometry tests passed and F01-F67 semantic preservation verified independently."
+}
