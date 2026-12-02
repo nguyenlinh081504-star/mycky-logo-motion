@@ -1,0 +1,61 @@
+{
+  "result": "PASS",
+  "date_local": "2026-12-03",
+  "target": "D:\\DỮ LIỆU DÀNH CHO AI\\Codex\\skills\\mycky-logo-motion",
+  "supplied_media_byte_identical": 20,
+  "clips_L07_L12": 6,
+  "individual_deep_12_frame_strips": 6,
+  "all_supplied_jpg": 14,
+  "anatomy_table_lines": 37,
+  "anatomy_semantic_rows": 25,
+  "old_sources_observations_ledger_unchanged": true,
+  "old_visual_playbook_preserved": true,
+  "sources": 9,
+  "observations": 40,
+  "ledger_videos": 14,
+  "recipes": 22,
+  "old_recipe_headings_preserved": 21,
+  "native_examples": [
+    "A",
+    "C",
+    "D"
+  ],
+  "filled_body_cubic_counts": {
+    "A": 103,
+    "C": 70,
+    "D": 65
+  },
+  "native_preview": {
+    "frames_decoded": 270,
+    "fps": 60,
+    "duration": 4.5,
+    "size": [
+      720,
+      1140
+    ],
+    "sha256": "506ae041849c5b23a7f7657f7449d1f3c33f8343738914781c61e21df3f58e9a"
+  },
+  "tests": {
+    "test-video-recipes.cjs": {
+      "exit_code": 0,
+      "legacy_v22": "PASS",
+      "DAYU_groups": "18/18",
+      "V22_groups": "15/15"
+    },
+    "self_test.py": {
+      "exit_code": 0,
+      "tests": 75,
+      "failures": 0,
+      "errors": 0,
+      "result": "OK"
+    },
+    "quick_validate.py": "Skill is valid!"
+  },
+  "new_engineering_status": "not_client_validated",
+  "limits": [
+    "Native shapes reconstructed from source raster frames, not author vector originals.",
+    "WF free terminal uses engineered sharp taper instead of weighted source nib.",
+    "Lab q covers extension only; ordinary-glyph morph is outside this phase.",
+    "JSDOM/librsvg verification does not certify real-browser compatibility."
+  ]
+}

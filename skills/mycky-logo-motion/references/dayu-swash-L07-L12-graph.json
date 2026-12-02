@@ -1,0 +1,250 @@
+{
+  "meta": {
+    "schema": "graphify-v1",
+    "source": "1796223628621_208552470073377573_443732730724764649.mp4",
+    "author": "大鱼品牌设计",
+    "target_repo": "mycky-logo-motion",
+    "nodes_count": 16,
+    "edges_count": 21,
+    "communities_count": 3,
+    "source_id": "dayu_kuaishou_swash_L07_L12_2026_12_02",
+    "source_file": "assets/lessons/dayu_swash_L07_L12/source/1796223628621_208552470073377573_443732730724764649.mp4",
+    "not_mycky1508_channel": true,
+    "engineering_status": "not_client_validated",
+    "interpretation": "EXTRACTED is supplied lesson/mapping evidence, not author-confirmed algorithm. INFERRED is engineering relationship."
+  },
+  "nodes": [
+    {
+      "id": "src_dayu_swash",
+      "label": "Dayu Luxury Swash Video (笔画拉伸)",
+      "type": "video_source",
+      "community": 0,
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "V22",
+      "label": "V22 [NEW]: Arc-Length Swash & Flourish Extension",
+      "type": "recipe_new",
+      "community": 1,
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "L07_WF",
+      "label": "L07 (O35): WF -> Horizontal Flag Swash",
+      "type": "lesson",
+      "community": 1,
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "L08_EU",
+      "label": "L08 (O36): EU -> Cross-Glyph Wave Swash",
+      "type": "lesson",
+      "community": 1,
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "L09_BJ",
+      "label": "L09 (O37): BJ -> Orbital Hairline Envelope",
+      "type": "lesson",
+      "community": 2,
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "L10_JW",
+      "label": "L10 (O38): JW -> Calligraphic Crest Curl",
+      "type": "lesson",
+      "community": 2,
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "L11_BQ",
+      "label": "L11 (O39): BQ -> Mirror Spine + Dual Tail",
+      "type": "lesson",
+      "community": 2,
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "L12_MS",
+      "label": "L12 (O40): MS -> Under-Sweep Base Tail",
+      "type": "lesson",
+      "community": 1,
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "F01",
+      "label": "F01: Stem Thin + Serif",
+      "type": "formula_existing",
+      "community": 1
+    },
+    {
+      "id": "F03",
+      "label": "F03: J/U Hook -> Swash Tip",
+      "type": "formula_existing",
+      "community": 2
+    },
+    {
+      "id": "F16",
+      "label": "F16: Shared Axis Fusion",
+      "type": "formula_existing",
+      "community": 2
+    },
+    {
+      "id": "F17",
+      "label": "F17: Dual-Letter Interlock",
+      "type": "formula_existing",
+      "community": 1
+    },
+    {
+      "id": "F23",
+      "label": "F23: Orthogonal Flip-Y Mirror",
+      "type": "formula_existing",
+      "community": 2
+    },
+    {
+      "id": "F27",
+      "label": "F27: Terminal -> Enclosing Arc",
+      "type": "formula_existing",
+      "community": 2
+    },
+    {
+      "id": "F34",
+      "label": "F34: Post-Lock Accent Bloom",
+      "type": "formula_existing",
+      "community": 1
+    },
+    {
+      "id": "F35",
+      "label": "F35: Unified Shrink to Lockup",
+      "type": "formula_existing",
+      "community": 0
+    }
+  ],
+  "edges": [
+    {
+      "source": "src_dayu_swash",
+      "target": "L07_WF",
+      "relation": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "src_dayu_swash",
+      "target": "L08_EU",
+      "relation": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "src_dayu_swash",
+      "target": "L09_BJ",
+      "relation": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "src_dayu_swash",
+      "target": "L10_JW",
+      "relation": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "src_dayu_swash",
+      "target": "L11_BQ",
+      "relation": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "src_dayu_swash",
+      "target": "L12_MS",
+      "relation": "CONTAINS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "L07_WF",
+      "target": "V22",
+      "relation": "DEMONSTRATES_V22A",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "L08_EU",
+      "target": "V22",
+      "relation": "DEMONSTRATES_V22B",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "L09_BJ",
+      "target": "V22",
+      "relation": "DEMONSTRATES_V22C",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "L10_JW",
+      "target": "V22",
+      "relation": "DEMONSTRATES_V22D",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "L11_BQ",
+      "target": "V22",
+      "relation": "DEMONSTRATES_V22E",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "L12_MS",
+      "target": "V22",
+      "relation": "DEMONSTRATES_V22F",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "V22",
+      "target": "F01",
+      "relation": "REQUIRES_SERIF_BASE",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "V22",
+      "target": "F27",
+      "relation": "GENERALIZES",
+      "confidence": "INFERRED"
+    },
+    {
+      "source": "L07_WF",
+      "target": "F17",
+      "relation": "USES",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "L08_EU",
+      "target": "F34",
+      "relation": "USES_STAR_ACCENT",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "L09_BJ",
+      "target": "F27",
+      "relation": "USES_ORBITAL_ARC",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "L10_JW",
+      "target": "F03",
+      "relation": "USES_HOOK_FUSE",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "L11_BQ",
+      "target": "F23",
+      "relation": "MIRRORS_B_SPINE",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "L11_BQ",
+      "target": "F16",
+      "relation": "SHARES_AXIS",
+      "confidence": "EXTRACTED"
+    },
+    {
+      "source": "L12_MS",
+      "target": "F17",
+      "relation": "WEAVES_DIAGONAL",
+      "confidence": "EXTRACTED"
+    }
+  ]
+}

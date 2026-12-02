@@ -1,0 +1,196 @@
+{
+  "lesson_group": "dayu_6_secrets",
+  "source_id": "dayu_kuaishou_6_secrets_2026_12_02",
+  "author": "大鱼品牌设计",
+  "platform": "Kuaishou",
+  "not_mycky1508_channel": true,
+  "engineering_status": "not_client_validated",
+  "source_file": "assets/lessons/dayu_6_secrets/source/1796222444875_208552470073377573_443732730724764649.mp4",
+  "source_sha256": "d7d675ba9fea59a695c0d81c5812e8f169c72f9ca40a037878635b11eac07e9b",
+  "source_metadata": {
+    "width": 720,
+    "height": 1556,
+    "fps": 29.7293546148508,
+    "fps_fraction": "42840/1441",
+    "duration": 48.033333,
+    "declared_frames": 1428,
+    "codec": "h264",
+    "profile": "High",
+    "pixel_format": "yuv420p",
+    "audio": true
+  },
+  "lessons": [
+    {
+      "lesson_id": "L01",
+      "obs_id": "O29",
+      "clip_file": "assets/lessons/dayu_6_secrets/clips/L01_NegativeSpace_Q_HAN_QUEEN.mp4",
+      "evidence_strip": "assets/lessons/dayu_6_secrets/evidence/S01_Q_HAN_QUEEN_NegativeSpace.jpg",
+      "watch_window_sec": [
+        0.8,
+        3.2
+      ],
+      "formula_ids": [
+        "F30",
+        "F34",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [],
+      "use_when": "Chữ tròn (Q/O/C) chứa silhouette chân dung/vật thể trong khoang âm + accent đỉnh",
+      "dense_evidence_strip": "assets/lessons/dayu_6_secrets/evidence/L01_verified_6fps.jpg",
+      "sha256": "f2a49949cd446a8152c5b68ee0b659e6a99e3cbfae029ac57863c827b7b788e3",
+      "frames": 192,
+      "fps": 30.0,
+      "duration_s": 6.4,
+      "width": 720,
+      "height": 960,
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "lesson_id": "L02",
+      "obs_id": "O30",
+      "clip_file": "assets/lessons/dayu_6_secrets/clips/L02_SharedStroke_SK_JEWELRY.mp4",
+      "evidence_strip": "assets/lessons/dayu_6_secrets/evidence/S02_SK_JEWELRY_SharedStroke.jpg",
+      "watch_window_sec": [
+        2.2,
+        4.0
+      ],
+      "formula_ids": [
+        "F16",
+        "F17",
+        "F18",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V02",
+        "V18"
+      ],
+      "use_when": "Hai chữ dùng chung trục/lưng cong, cần rút trụ thừa trước khi áp sát",
+      "dense_evidence_strip": "assets/lessons/dayu_6_secrets/evidence/L02_verified_6fps.jpg",
+      "sha256": "197134ea67b1e6486ff3dfaf0497a7a6782455b419b727ff9f3e83d718382cf9",
+      "frames": 168,
+      "fps": 30.0,
+      "duration_s": 5.6,
+      "width": 720,
+      "height": 960,
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "lesson_id": "L03",
+      "obs_id": "O31",
+      "clip_file": "assets/lessons/dayu_6_secrets/clips/L03_InterlockWeave_nS_NEW_SOAKC.mp4",
+      "evidence_strip": "assets/lessons/dayu_6_secrets/evidence/S03_nS_NEW_SOAKC_Interlock.jpg",
+      "watch_window_sec": [
+        1.2,
+        3.0
+      ],
+      "formula_ids": [
+        "F01",
+        "F17",
+        "F32",
+        "F34",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V18"
+      ],
+      "use_when": "Hai chữ đan chéo serif tương phản cao cần mở khe halo trên-dưới tại điểm giao",
+      "dense_evidence_strip": "assets/lessons/dayu_6_secrets/evidence/L03_verified_6fps.jpg",
+      "sha256": "95c2f608c63ed1f4b4bc9d900dee1a7708a0881f75a4175ca26d121fd0d53ae0",
+      "frames": 159,
+      "fps": 30.0,
+      "duration_s": 5.3,
+      "width": 720,
+      "height": 960,
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "lesson_id": "L04",
+      "obs_id": "O32",
+      "clip_file": "assets/lessons/dayu_6_secrets/clips/L04_Rotate4x90_W_WHITE_MOON.mp4",
+      "evidence_strip": "assets/lessons/dayu_6_secrets/evidence/S04_W_WHITE_MOON_Rotate4x90.jpg",
+      "watch_window_sec": [
+        1.2,
+        4.0
+      ],
+      "formula_ids": [
+        "F25",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V14",
+        "V06"
+      ],
+      "use_when": "Một chữ biến thành module ribbon rồi nhân bản xoay 4x90 độ khóa quanh sao âm bản",
+      "dense_evidence_strip": "assets/lessons/dayu_6_secrets/evidence/L04_verified_6fps.jpg",
+      "sha256": "e7652cfbd377450b9d6c44875ebe3652a87095a377a6cf6a56989746cc092b40",
+      "frames": 180,
+      "fps": 30.0,
+      "duration_s": 6.0,
+      "width": 720,
+      "height": 960,
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "lesson_id": "L05",
+      "obs_id": "O33",
+      "clip_file": "assets/lessons/dayu_6_secrets/clips/L05_SubtractiveArcStar_G_GLOBAL_COSMIC.mp4",
+      "evidence_strip": "assets/lessons/dayu_6_secrets/evidence/S05_G_GLOBAL_COSMIC_Subtractive.jpg",
+      "watch_window_sec": [
+        0.5,
+        3.6
+      ],
+      "formula_ids": [
+        "F07",
+        "F34",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V20"
+      ],
+      "use_when": "Chữ tròn nghiêng rồi giản lược thành cung mảnh giữ R_outer và motif sao tại khuỷu; cực tính sao phải theo artwork (clip gốc là sao đen)",
+      "dense_evidence_strip": "assets/lessons/dayu_6_secrets/evidence/L05_verified_6fps.jpg",
+      "sha256": "4dd1a81fa7fb6c6fa8c1532594c10e8ebc1a2539e1fd00316ab596c19be8ef26",
+      "frames": 171,
+      "fps": 30.0,
+      "duration_s": 5.7,
+      "width": 720,
+      "height": 960,
+      "engineering_status": "not_client_validated",
+      "observed_polarity": "positive_black"
+    },
+    {
+      "lesson_id": "L06",
+      "obs_id": "O34",
+      "clip_file": "assets/lessons/dayu_6_secrets/clips/L06_ProportionMirrorBud_G_GRACE_LOVELY.mp4",
+      "evidence_strip": "assets/lessons/dayu_6_secrets/evidence/S06_G_GRACE_LOVELY_MirrorBud.jpg",
+      "watch_window_sec": [
+        1.0,
+        4.2
+      ],
+      "formula_ids": [
+        "F01",
+        "F07",
+        "F23",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V21"
+      ],
+      "use_when": "Một chữ nén tỷ lệ thành nửa hình tượng nét đơn rồi phản chiếu gương dọc Flip-Y tạo nụ hoa/lá",
+      "dense_evidence_strip": "assets/lessons/dayu_6_secrets/evidence/L06_verified_6fps.jpg",
+      "sha256": "295e0c4ee39a64c60ec11d4a56e7334afeb7b534a9d3f3a8e9cdb64303085a2c",
+      "frames": 192,
+      "fps": 30.0,
+      "duration_s": 6.4,
+      "width": 720,
+      "height": 960,
+      "engineering_status": "not_client_validated"
+    }
+  ]
+}

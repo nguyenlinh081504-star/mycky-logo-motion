@@ -30,6 +30,30 @@ logo phải morph trước clone hoặc clone trước morph.
 
 **Radial k=3/4/8:** đọc [radial math](references/radial-math.md). Phân biệt chained parent với binary cohort; khai báo anchor và D khi đoR/D. X/B2/W có source retirement + module reveal, không ép pure point-morph; accent chỉ theo artwork.
 
+**DAYU L01–L06 (Kuaishou):** user gọi bài L05/L06 hoặc artwork có khoang âm,
+chung nét, đan chéo, W4×90°, G giản lược cung/sao hay G thành nụ gương thì mở
+[sáu bài có MP4 local](references/visual-playbook.md#dayu-recipes-links) và tra
+[ledger](references/reference-video-ledger.json) trước khi dựng. L05→V20 giữ
+R_outer/cắt cung; L06→V21 giữ nửa trái rồi Flip-Y, không nhầm Z180°. Xem
+[helper contracts + q gates](references/video-recipes-v22.md#dayu-recipes) và
+[SVG lab](references/video-recipe-lab.html). Tác giả 大鱼品牌设计 tách khỏi
+@mycky1508; mọi bài mới vẫn not_client_validated. Clip, source và ảnh nằm
+trong assets/lessons/dayu_6_secrets. Linh đã chỉ định công khai đúng bộ L01–L12;
+xem references/dayu-github-publication.json. Không tự mở rộng quyền công khai sang media khác.
+
+**DAYU swash L07–L12 / V22 A–F:** khi có đầu nét serif kéo sóng, vòng ôm,
+crest curl, đôi đuôi chéo hoặc under-sweep, mở [clip + deep12frame và bảng
+giải phẫu từng nét](references/visual-playbook.md#dayu-swash-L07-L12),
+[hợp đồng arc-length/G1/taper](references/video-recipes-v22.md#swash-v22)
+và [Lab V22](references/video-recipe-lab.html#v22Card). Nét kéo phải có
+terminal/owner thật, thân đã khóa. L09/L11 có quick-transition nguồn: dựng
+vector liên tục60fps khi áp dụng; BQ lật một B, không nhân thêm B như V21.
+Mọi bài vẫn not_client_validated; không thêm F ID từ tên chữ.
+
+Lab swash phải giữ silhouette serif/nét thanh–đậm của glyph tham chiếu; không
+thay bằng bộ xương stroke đều. Render và soi tiếp giáp thân–đuôi thật: test G1
+và arc-length pass vẫn có thể đi kèm khe hở hoặc contour gợn.
+
 ## Cổng hình học cho mọi logo mới
 
 1. **Chuẩn bị chữ:** artwork → glyph rời đầy đủ → bản đồ màu từng vai nét →

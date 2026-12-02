@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-03",
+  "repository": "nguyenlinh081504-star/mycky-logo-motion",
+  "scope": "DAYU L01-L12 lesson packs and corrected native V20-V22 lab",
+  "authorization": "Linh explicitly requested public reference videos/documents earlier and requested syncing all newly completed lessons to the GitHub skill repository.",
+  "media_commit_policy": "Only the two DAYU lesson directories are deliberately included despite default local media ignore rules. No general media exception or unrelated client asset publication.",
+  "lessons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "media": [
+    {
+      "path": "assets/lessons/dayu_6_secrets/clips/L01_NegativeSpace_Q_HAN_QUEEN.mp4",
+      "bytes": 117253,
+      "sha256": "f2a49949cd446a8152c5b68ee0b659e6a99e3cbfae029ac57863c827b7b788e3"
+    },
+    {
+      "path": "assets/lessons/dayu_6_secrets/clips/L02_SharedStroke_SK_JEWELRY.mp4",
+      "bytes": 140699,
+      "sha256": "197134ea67b1e6486ff3dfaf0497a7a6782455b419b727ff9f3e83d718382cf9"
+    },
+    {
+      "path": "assets/lessons/dayu_6_secrets/clips/L03_InterlockWeave_nS_NEW_SOAKC.mp4",
+      "bytes": 116687,
+      "sha256": "95c2f608c63ed1f4b4bc9d900dee1a7708a0881f75a4175ca26d121fd0d53ae0"
+    },
+    {
+      "path": "assets/lessons/dayu_6_secrets/clips/L04_Rotate4x90_W_WHITE_MOON.mp4",
+      "bytes": 187246,
+      "sha256": "e7652cfbd377450b9d6c44875ebe3652a87095a377a6cf6a56989746cc092b40"
+    },
+    {
+      "path": "assets/lessons/dayu_6_secrets/clips/L05_SubtractiveArcStar_G_GLOBAL_COSMIC.mp4",
+      "bytes": 125292,
+      "sha256": "4dd1a81fa7fb6c6fa8c1532594c10e8ebc1a2539e1fd00316ab596c19be8ef26"
+    },
+    {
+      "path": "assets/lessons/dayu_6_secrets/clips/L06_ProportionMirrorBud_G_GRACE_LOVELY.mp4",
+      "bytes": 112483,
+      "sha256": "295e0c4ee39a64c60ec11d4a56e7334afeb7b534a9d3f3a8e9cdb64303085a2c"
+    },
+    {
+      "path": "assets/lessons/dayu_6_secrets/evidence/00_ALL_6_SECRETS_6FPS_OVERVIEW.jpg",
+      "bytes": 410501,
+      "sha256": "29560563f0bc029d6f3d80d1b2e5781da1fd82e02f737679c6b3b10439208604"
+    },
+    {
+      "path": "assets/lessons/dayu_6_secrets/evidence/L01_verified_6fps.jpg",
+      "bytes": 272586,
+      "sha256": "a23fd457869d9575b6aee53249c2dbd18d916106087d1ccc4a8cc7156acbefd7"
+    },
+    {
+      "path": "assets/lessons/dayu_6_secrets/evidence/L02_verified_6fps.jpg",
+      "bytes": 252352,
+      "sha256": "bf2fb2fc6b70df41b6cac298e6ff32e814dbc7eeac3180ca116eebf9cb235936"
+    },
+    {
+      "path": "assets/lessons/dayu_6_secrets/evidence/L03_verified_6fps.jpg",
+      "bytes": 211479,
+      "sha256": "c6272c50963f0e70472000a85ceabca1f29d235b59a74c2cb40de435fb6074ff"
+    },
+    {
+      "path": "assets/lessons/dayu_6_secrets/evidence/L04_verified_6fps.jpg",
+      "bytes": 255020,
+      "sha256": "625b9af10ecc32ed02d8af241a44000c66e9a9c4c31d1c58dd473cdbd76a8b19"
+    },
+    {
+      "path": "assets/lessons/dayu_6_secrets/evidence/L05_verified_6fps.jpg",
+      "bytes": 235077,
+      "sha256": "eeec12e94e1c8fa100f08e6a4af2d3b59eb3e363d277f7392d82c2badeedaf59"
+    },
+    {
+      "path": "assets/lessons/dayu_6_secrets/evidence/L06_verified_6fps.jpg",
+      "bytes": 260618,
+      "sha256": "6394a7ae3be1df02905b52251be4da7650671ba57faec335403936d6de80af12"
+    },
+    {
+      "path": "assets/lessons/dayu_6_secrets/evidence/S01_Q_HAN_QUEEN_NegativeSpace.jpg",
+      "bytes": 60950,
+      "sha256": "69493e5f4e42fd2d5698a94eededab847f11a81c17cdd0b58834b9ce2d48330f"
+    },
+    {
+      "path": "assets/lessons/dayu_6_secrets/evidence/S02_SK_JEWELRY_SharedStroke.jpg",
+      "bytes": 64154,
+      "sha256": "6564255369bc5c91c319d657ea4697aa528ff5593b57f24300558f57553e0227"
+    },
+    {
+      "path": "assets/lessons/dayu_6_secrets/evidence/S03_nS_NEW_SOAKC_Interlock.jpg",
+      "bytes": 59321,
+      "sha256": "55d25b887bb9ae020173966cd4e70a3cbfb2bee3eb1d48d211d6c1982f2c6ba1"
+    },
+    {
+      "path": "assets/lessons/dayu_6_secrets/evidence/S04_W_WHITE_MOON_Rotate4x90.jpg",
+      "bytes": 61399,
+      "sha256": "ea4fc996dbc3cfe0586607d591d2d200c3bcf06b6c7929f1b8cd92a5b837c33c"
+    },
+    {
+      "path": "assets/lessons/dayu_6_secrets/evidence/S05_G_GLOBAL_COSMIC_Subtractive.jpg",
+      "bytes": 60386,
+      "sha256": "2ccaf3e0948238fe561c94ed1f1d39106fb02b00283f625f2b8eed724c78c046"
+    },
+    {
+      "path": "assets/lessons/dayu_6_secrets/evidence/S06_G_GRACE_LOVELY_MirrorBud.jpg",
+      "bytes": 59995,
+      "sha256": "d1559b5cc58a9f9b6b28c570b345fc7f25dd1014161662c1957471f1722c2a8d"
+    },
+    {
+      "path": "assets/lessons/dayu_6_secrets/source/1796222444875_208552470073377573_443732730724764649.mp4",
+      "bytes": 3887260,
+      "sha256": "d7d675ba9fea59a695c0d81c5812e8f169c72f9ca40a037878635b11eac07e9b"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/clips/L07_WF_WICT_FATCT_HorizontalSwash.mp4",
+      "bytes": 100892,
+      "sha256": "dc7b4ae903ce4c4bb4578391f764aac9be93c4742f3e14bc10e0e590fb4f77ce"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/clips/L08_EU_UNIQUE_CrossWaveSwash.mp4",
+      "bytes": 83671,
+      "sha256": "58110f1d1d89351819fe03551bc56d05b9991049934fbf8f1ebb8bebbfdcf732"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/clips/L09_BJ_BOAOR_OrbitalLoopSwash.mp4",
+      "bytes": 86195,
+      "sha256": "70e029f33c47d138d12961229cfe746ce1355281b1026954cc9885b6ddc6cd40"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/clips/L10_JW_JETAIME_CrestCurlSwash.mp4",
+      "bytes": 92061,
+      "sha256": "bbd14a83a903f01e2287698418d57555401fc3e4bf0be262c20c6a03e23a9efd"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/clips/L11_BQ_BOASQLAT_MirrorSpineSwash.mp4",
+      "bytes": 111497,
+      "sha256": "f2ef74b3e394049e0120a5e5fa35fc41c862614e66e5b7c3579d408601a01fb5"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/clips/L12_MS_MEISHUNN_UnderSweepSwash.mp4",
+      "bytes": 107587,
+      "sha256": "1b3e481be7b4d58b11a0e1a697bc750dd80f06481fe7c07e882c7e7f84e7b751"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/evidence/00_ALL_6_SWASH_6FPS_OVERVIEW.jpg",
+      "bytes": 397682,
+      "sha256": "dc304283a2e4c0d3fb88ca9720005b40e4c672a7593ca2936fd91cfdc87541ad"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/evidence/L07_WF_WICT_FATCT_HorizontalSwash.jpg",
+      "bytes": 56505,
+      "sha256": "8cdeb02e51e136938fa697a9d1fbd2f3a91b81740c98de4207d7b3156d20e975"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/evidence/L07_verified_6fps.jpg",
+      "bytes": 182895,
+      "sha256": "2f94010c02703a4a0195397b793975f9c19ea2fac32ed7f3ee1707a3b016ff7f"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/evidence/L08_EU_UNIQUE_CrossWaveSwash.jpg",
+      "bytes": 53055,
+      "sha256": "28c736bf3d54774f9cc5258369050999ea65b2831ee6bf451a993604999b9b5c"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/evidence/L08_verified_6fps.jpg",
+      "bytes": 159653,
+      "sha256": "db56e9b6616a5d730e952e83cba43f2ac47e8ad93690d8aafb002ee3f2ec0b13"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/evidence/L09_BJ_BOAOR_OrbitalLoopSwash.jpg",
+      "bytes": 52850,
+      "sha256": "a1f928695fcfa6fc8edc2e4e576488801259e0732fb36248c4b41a2b438f1cbd"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/evidence/L09_verified_6fps.jpg",
+      "bytes": 174022,
+      "sha256": "cf5275963d3db09ac76cf8201c193a82fe8770fdb7740a1930a9f47fd8995905"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/evidence/L10_JW_JETAIME_CrestCurlSwash.jpg",
+      "bytes": 59540,
+      "sha256": "ec5d9f9ced61169b23a11fb3399e13c10224275765f0463e2d98956e6f3ba6c1"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/evidence/L10_verified_6fps.jpg",
+      "bytes": 191942,
+      "sha256": "5922694449ed87efda3925287701fbab2e0da8e32700db655618cb8ad9f53a10"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/evidence/L11_BQ_BOASQLAT_MirrorSpineSwash.jpg",
+      "bytes": 65786,
+      "sha256": "d07682a1a7f55f45f3d88f94941295006cb5137c815ab213aca00527432f744f"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/evidence/L11_verified_6fps.jpg",
+      "bytes": 191923,
+      "sha256": "1e45a554ea04aee345e1dc1fb6c71b9fe40229815b813f6a7abceddcb7377a7d"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/evidence/L12_MS_MEISHUNN_UnderSweepSwash.jpg",
+      "bytes": 64668,
+      "sha256": "2e7179453bba594b0d8c8e12815f1ac729fefd02bba3b5aeb0880dd727775ef6"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/evidence/L12_verified_6fps.jpg",
+      "bytes": 209713,
+      "sha256": "988c4267954214fc0bf3d429293aa98173e95ad5819d42de5cb34ca7b89b4ed2"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/evidence/LAB_V22_FILLED_PREVIEW.jpg",
+      "bytes": 56025,
+      "sha256": "095f25022f314866a1262ee398456bf0eefb3e8a463918f97e975070cad8f140"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/evidence/LAB_V22_FILLED_PREVIEW_60fps.mp4",
+      "bytes": 74865,
+      "sha256": "506ae041849c5b23a7f7657f7449d1f3c33f8343738914781c61e21df3f58e9a"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/evidence/morph_deep/ALL_6_MORPH_DEEP_12F.jpg",
+      "bytes": 405122,
+      "sha256": "eca02a676cff5389b888b5a07c7e791ecd706f693b09134a898b2eb0bf63fe98"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/evidence/morph_deep/L07_WF_MORPH_12f.jpg",
+      "bytes": 55069,
+      "sha256": "95354cf14b8d59e59a4c6c48cf7d8a14ac4e6520479473938f308faa0da10af5"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/evidence/morph_deep/L08_EU_MORPH_12f.jpg",
+      "bytes": 49305,
+      "sha256": "c72191341f8e269fdb41164666f4ffd8e36272520e5b68451b550764d670b020"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/evidence/morph_deep/L09_BJ_MORPH_12f.jpg",
+      "bytes": 51697,
+      "sha256": "5655d69bc2469d4e60ce07c48e94b299235000952a0c403cf0b95cf109311e89"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/evidence/morph_deep/L10_JW_MORPH_12f.jpg",
+      "bytes": 56947,
+      "sha256": "17c285b2a69aabebf4dd95cf3de381cf8a011acafae87a2dbfc4aa0fc3f5007b"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/evidence/morph_deep/L11_BQ_MORPH_12f.jpg",
+      "bytes": 64989,
+      "sha256": "cc28b1a75d34bbc805647c474689aa04c5712e531211b79d48b060be492fdc91"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/evidence/morph_deep/L12_MS_MORPH_12f.jpg",
+      "bytes": 61596,
+      "sha256": "dbb788ec04796bde42814c9a7aaa56211601839e11f2e14d1ac8146c8f104a88"
+    },
+    {
+      "path": "assets/lessons/dayu_swash_L07_L12/source/1796223628621_208552470073377573_443732730724764649.mp4",
+      "bytes": 2859176,
+      "sha256": "19c4b988ca76dc0cdf6e00fb4c3f2bbd75c80e057c84f6b427f693d584f30470"
+    }
+  ]
+}

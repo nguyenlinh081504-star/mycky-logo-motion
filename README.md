@@ -3,6 +3,22 @@
 Skill Codex để phân tích logo và video mẫu, chọn cách biến chữ thường thành icon
 có quan hệ hình học rõ, triển khai và tự kiểm tra chuyển động.
 
+## DAYU L01–L12 · cập nhật ngày 03/12/2026
+
+Đã nạp hai gói bài học của **大鱼品牌设计 / Kuaishou**, tách khỏi @mycky1508:
+
+- **12 clip riêng + 2 video nguồn đầy đủ**, ảnh overview và dải trích lại 6fps; L07–L12 có đủ 6 dải cận cảnh 12 frame.
+- [Playbook và đủ bảng giải phẫu từng nét](skills/mycky-logo-motion/references/visual-playbook.md#dayu-recipes-links), ledger O29–O40, knowledge graph và **V20–V22** (V22 A–F).
+- Helper `subtractiveArcSplit()`, `mirrorFoldHalfGlyph()` và `extendSwashArcLength()` có test hành vi, trường hợp lỗi và kiểm tiến trình.
+- [Lab SVG chỉnh sửa được](skills/mycky-logo-motion/references/video-recipe-lab.html): V20/V21 và V22 A/C/D; V22 đã thay bản nét đơn sơ bằng contour serif tô kín từ reference, sửa chỗ nối WF/BJ và giữ thân tĩnh.
+- [MP4 xem thử V22 mới 60fps](skills/mycky-logo-motion/assets/lessons/dayu_swash_L07_L12/evidence/LAB_V22_FILLED_PREVIEW_60fps.mp4) · [báo cáo kiểm tra](skills/mycky-logo-motion/references/dayu-swash-L07-L12-verification.md) · [danh sách media + SHA-256 công khai](skills/mycky-logo-motion/references/dayu-github-publication.json).
+
+Kiểm thử: `node scripts/test-video-recipes.cjs` (DAYU 18/18, V22 15/15) và
+`python scripts/self_test.py` (75/75) trong thư mục skill. Các bài mới vẫn
+`not_client_validated`; test kỹ thuật không thay QA thẩm mỹ. Tải repo rồi mở
+HTML để dùng lab ngoại tuyến. Hai bộ media DAYU được đưa lên theo chỉ định của
+Linh; ignore mặc định vẫn bảo vệ media mới ngoài phạm vi này.
+
 ## Có gì trong skill?
 
 ### Quy trình4bước và atlas mở rộng (v8)

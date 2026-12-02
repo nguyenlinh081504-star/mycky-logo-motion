@@ -1,0 +1,5 @@
+# Local reference media; retain on D, do not publish by accident.
+assets/lessons/**/*.mp4
+assets/lessons/dayu_6_secrets/evidence/
+
+assets/lessons/dayu_swash_L07_L12/evidence/

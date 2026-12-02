@@ -1,0 +1,1597 @@
+{
+  "version": "2.2",
+  "date": "2026-11-09",
+  "videos_only": true,
+  "profile_author": "大鱼品牌设计 / DAYU888886",
+  "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAyTUgGuQvS_Bkrt-6POJezJOjrtawgbVlIyOuYFpDbIY",
+  "scope": "2 direct Douyin videos and 5 video excerpts on same named author Bilibili channel. No assertion every cross-post is identical. Image posts excluded; metadata-only links not counted. BL01 supports draw-on, not letter morph.",
+  "sources": [
+    {
+      "id": "DY01",
+      "kind": "video",
+      "url": "https://www.douyin.com/video/7499468321394773287",
+      "author": "大鱼品牌设计",
+      "duration": 46.183991,
+      "reviewed_window": [
+        0,
+        45
+      ],
+      "title": "看我如何帮你设计你的logo！！",
+      "review_method": "Player screenshots, coarse sampling; selected transitions at 10 samples/s. Not source-frame exhaustive QA."
+    },
+    {
+      "id": "DY02",
+      "kind": "video",
+      "url": "https://www.douyin.com/video/7195953689943723304",
+      "author": "大鱼品牌设计",
+      "duration": 41.833333,
+      "reviewed_window": [
+        0,
+        41
+      ],
+      "title": "你知道强哥想感谢谁吗？",
+      "review_method": "Player screenshots, coarse sampling; selected transitions at 10 samples/s. Not source-frame exhaustive QA."
+    },
+    {
+      "id": "BL01",
+      "kind": "video",
+      "url": "https://www.bilibili.com/video/BV1gu4y1S74Y/",
+      "author": "大鱼品牌设计",
+      "duration": 30,
+      "reviewed_window": [
+        0,
+        29
+      ],
+      "title": "怎么才能设计一个有颜值有创意的logo",
+      "review_method": "Player screenshots, coarse sampling; selected transitions at 10 samples/s. Not source-frame exhaustive QA."
+    },
+    {
+      "id": "BL02",
+      "kind": "video",
+      "url": "https://www.bilibili.com/video/BV1LZ42127oo/",
+      "author": "大鱼品牌设计",
+      "duration": 50,
+      "reviewed_window": [
+        0,
+        29
+      ],
+      "title": "真的服了，这样设计的LOGO没得一个不好看",
+      "review_method": "Player screenshots, coarse sampling; selected transitions at 10 samples/s. Not source-frame exhaustive QA."
+    },
+    {
+      "id": "BL03",
+      "kind": "video",
+      "url": "https://www.bilibili.com/video/BV1Ec411C7PG/",
+      "author": "大鱼品牌设计",
+      "duration": 42,
+      "reviewed_window": [
+        0,
+        29
+      ],
+      "title": "高级大牌感的logo是怎么设计出来的？",
+      "review_method": "Player screenshots, coarse sampling; selected transitions at 10 samples/s. Not source-frame exhaustive QA."
+    },
+    {
+      "id": "BL04",
+      "kind": "video",
+      "url": "https://www.bilibili.com/video/BV1hC411x7X9/",
+      "author": "大鱼品牌设计",
+      "duration": 47,
+      "reviewed_window": [
+        0,
+        29
+      ],
+      "title": "高级有质感的LOGO应该如何设计",
+      "review_method": "Player screenshots, coarse sampling; selected transitions at 10 samples/s. Not source-frame exhaustive QA."
+    },
+    {
+      "id": "BL05",
+      "kind": "video",
+      "url": "https://www.bilibili.com/video/BV1cV4y1C7uZ/",
+      "author": "大鱼品牌设计",
+      "duration": 47,
+      "reviewed_window": [
+        0,
+        29
+      ],
+      "title": "高端国际化的LOGO怎么设计",
+      "review_method": "Player screenshots, coarse sampling; selected transitions at 10 samples/s. Not source-frame exhaustive QA."
+    },
+    {
+      "id": "dayu_kuaishou_6_secrets_2026_12_02",
+      "source_id": "dayu_kuaishou_6_secrets_2026_12_02",
+      "kind": "video",
+      "origin": "local_upload",
+      "url": null,
+      "author": "大鱼品牌设计",
+      "platform": "Kuaishou",
+      "not_mycky1508_channel": true,
+      "duration": 48.033333,
+      "width": 720,
+      "height": 1556,
+      "fps": 29.7293546148508,
+      "fps_fraction": "42840/1441",
+      "frames": 1428,
+      "reported_metadata": {
+        "width": 720,
+        "height": 1556,
+        "fps": 29.73,
+        "frames": 1428,
+        "duration_sec": 48.03
+      },
+      "local_source_file": "assets/lessons/dayu_6_secrets/source/1796222444875_208552470073377573_443732730724764649.mp4",
+      "source_sha256": "d7d675ba9fea59a695c0d81c5812e8f169c72f9ca40a037878635b11eac07e9b",
+      "local_clips": [
+        {
+          "file": "assets/lessons/dayu_6_secrets/clips/L01_NegativeSpace_Q_HAN_QUEEN.mp4",
+          "sha256": "f2a49949cd446a8152c5b68ee0b659e6a99e3cbfae029ac57863c827b7b788e3"
+        },
+        {
+          "file": "assets/lessons/dayu_6_secrets/clips/L02_SharedStroke_SK_JEWELRY.mp4",
+          "sha256": "197134ea67b1e6486ff3dfaf0497a7a6782455b419b727ff9f3e83d718382cf9"
+        },
+        {
+          "file": "assets/lessons/dayu_6_secrets/clips/L03_InterlockWeave_nS_NEW_SOAKC.mp4",
+          "sha256": "95c2f608c63ed1f4b4bc9d900dee1a7708a0881f75a4175ca26d121fd0d53ae0"
+        },
+        {
+          "file": "assets/lessons/dayu_6_secrets/clips/L04_Rotate4x90_W_WHITE_MOON.mp4",
+          "sha256": "e7652cfbd377450b9d6c44875ebe3652a87095a377a6cf6a56989746cc092b40"
+        },
+        {
+          "file": "assets/lessons/dayu_6_secrets/clips/L05_SubtractiveArcStar_G_GLOBAL_COSMIC.mp4",
+          "sha256": "4dd1a81fa7fb6c6fa8c1532594c10e8ebc1a2539e1fd00316ab596c19be8ef26"
+        },
+        {
+          "file": "assets/lessons/dayu_6_secrets/clips/L06_ProportionMirrorBud_G_GRACE_LOVELY.mp4",
+          "sha256": "295e0c4ee39a64c60ec11d4a56e7334afeb7b534a9d3f3a8e9cdb64303085a2c"
+        }
+      ],
+      "reviewed_window": [
+        4,
+        47
+      ],
+      "reviewed_windows": [
+        [
+          4.0,
+          9.5
+        ],
+        [
+          12.0,
+          17.0
+        ],
+        [
+          19.5,
+          24.0
+        ],
+        [
+          26.0,
+          31.5
+        ],
+        [
+          34.0,
+          39.0
+        ],
+        [
+          41.5,
+          47.0
+        ]
+      ],
+      "title": "6 logo design secrets — supplied local DAYU/Kuaishou reference",
+      "review_method": "Full original and all six short clips played to an offscreen ffmpeg -re sink; source VFR preserved with passthrough and actual frame PTS. Temporal captures and supplied strips visually inspected, plus re-extracted true 6fps short-clip sheets. Algorithms/pivots/easing remain engineering inference.",
+      "engineering_status": "not_client_validated",
+      "playback_review": {
+        "full_source_frames": 1428,
+        "full_source_clock": "VFR original PTS",
+        "six_clip_frames": [
+          192,
+          168,
+          159,
+          180,
+          171,
+          192
+        ],
+        "offscreen": true,
+        "full_frame_native_vector_qa": false
+      }
+    },
+    {
+      "id": "dayu_kuaishou_swash_L07_L12_2026_12_02",
+      "source_id": "dayu_kuaishou_swash_L07_L12_2026_12_02",
+      "kind": "video",
+      "origin": "local_upload",
+      "url": null,
+      "author": "大鱼品牌设计",
+      "platform": "Kuaishou",
+      "not_mycky1508_channel": true,
+      "duration": 37.8,
+      "width": 720,
+      "height": 1556,
+      "fps": 29.62962962962963,
+      "fps_fraction": "800/27",
+      "frames": 1120,
+      "reported_metadata": {
+        "width": 720,
+        "height": 1556,
+        "fps": 29.63,
+        "frames": 1120,
+        "duration_sec": 37.8
+      },
+      "local_source_file": "assets/lessons/dayu_swash_L07_L12/source/1796223628621_208552470073377573_443732730724764649.mp4",
+      "source_sha256": "19c4b988ca76dc0cdf6e00fb4c3f2bbd75c80e057c84f6b427f693d584f30470",
+      "local_clips": [
+        {
+          "file": "assets/lessons/dayu_swash_L07_L12/clips/L07_WF_WICT_FATCT_HorizontalSwash.mp4",
+          "sha256": "dc7b4ae903ce4c4bb4578391f764aac9be93c4742f3e14bc10e0e590fb4f77ce"
+        },
+        {
+          "file": "assets/lessons/dayu_swash_L07_L12/clips/L08_EU_UNIQUE_CrossWaveSwash.mp4",
+          "sha256": "58110f1d1d89351819fe03551bc56d05b9991049934fbf8f1ebb8bebbfdcf732"
+        },
+        {
+          "file": "assets/lessons/dayu_swash_L07_L12/clips/L09_BJ_BOAOR_OrbitalLoopSwash.mp4",
+          "sha256": "70e029f33c47d138d12961229cfe746ce1355281b1026954cc9885b6ddc6cd40"
+        },
+        {
+          "file": "assets/lessons/dayu_swash_L07_L12/clips/L10_JW_JETAIME_CrestCurlSwash.mp4",
+          "sha256": "bbd14a83a903f01e2287698418d57555401fc3e4bf0be262c20c6a03e23a9efd"
+        },
+        {
+          "file": "assets/lessons/dayu_swash_L07_L12/clips/L11_BQ_BOASQLAT_MirrorSpineSwash.mp4",
+          "sha256": "f2ef74b3e394049e0120a5e5fa35fc41c862614e66e5b7c3579d408601a01fb5"
+        },
+        {
+          "file": "assets/lessons/dayu_swash_L07_L12/clips/L12_MS_MEISHUNN_UnderSweepSwash.mp4",
+          "sha256": "1b3e481be7b4d58b11a0e1a697bc750dd80f06481fe7c07e882c7e7f84e7b751"
+        }
+      ],
+      "reviewed_window": [
+        2.5,
+        36.6
+      ],
+      "reviewed_windows": [
+        [
+          2.5,
+          7.2
+        ],
+        [
+          7.8,
+          12.4
+        ],
+        [
+          15.0,
+          19.8
+        ],
+        [
+          20.6,
+          25.2
+        ],
+        [
+          26.4,
+          30.8
+        ],
+        [
+          31.6,
+          36.6
+        ]
+      ],
+      "title": "如何让你的LOGO变得唯美高级 — 笔画拉伸",
+      "review_method": "Inspected all supplied overview/deep strips and true6fps extractions. Decoded and played all six clips and full source offscreen at real time with source frame/PTS passthrough; inspected temporal capture sheets. Native A/C/D lab is separately reconstructed and raster-reviewed. Source and crop clocks remain distinct.",
+      "engineering_status": "not_client_validated",
+      "playback_review": {
+        "completed": true,
+        "method": "Offscreen FFmpeg realtime source playback with VFR/frame passthrough; no foreground window",
+        "decoded_frames": {
+          "L07": 141,
+          "L08": 138,
+          "L09": 144,
+          "L10": 138,
+          "L11": 132,
+          "L12": 150,
+          "full_source": 1120
+        },
+        "visual_lab_source": "scripts/dayu-swash-native-geometry.json",
+        "visual_lab_original_author_vector": false
+      }
+    }
+  ],
+  "observations": [
+    {
+      "id": "O01",
+      "source": "DY01",
+      "window": [
+        1,
+        2
+      ],
+      "observed": "Y: giảm độ dày, phát triển serif rồi thêm nhánh cây",
+      "formula_ids": [
+        "F01",
+        "F14"
+      ],
+      "variant": "V01",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O02",
+      "source": "DY01",
+      "window": [
+        7,
+        8
+      ],
+      "observed": "K: mở khoảng trắng dọc thân/nhánh, kéo nhánh lên phải; chân dưới vẫn tách",
+      "formula_ids": [
+        "F13",
+        "F30"
+      ],
+      "variant": "V02",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O03",
+      "source": "DY01",
+      "window": [
+        16,
+        16.5
+      ],
+      "observed": "Các phần hoa tiến dần thành rosette có lỗ giữa",
+      "formula_ids": [
+        "F24",
+        "F30"
+      ],
+      "variant": "V03",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O04",
+      "source": "DY01",
+      "window": [
+        16.5,
+        17.3
+      ],
+      "observed": "Hai khung vuông khác góc bao ngoài rosette; thấy quá trình xoay/gia tăng kích thước",
+      "formula_ids": [
+        "F39"
+      ],
+      "variant": "V04",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O05",
+      "source": "DY01",
+      "window": [
+        22.5,
+        23.8
+      ],
+      "observed": "A: hạ đỉnh và uốn hai chân thành module vòm; sau đó mới lắp lặp",
+      "formula_ids": [
+        "F10",
+        "F04"
+      ],
+      "variant": "V05",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O06",
+      "source": "DY01",
+      "window": [
+        24,
+        25.2
+      ],
+      "observed": "Module vòm mở các bản xoay thành icon bốn hướng",
+      "formula_ids": [
+        "F25"
+      ],
+      "variant": "V06",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O07",
+      "source": "DY01",
+      "window": [
+        31.8,
+        32.7
+      ],
+      "observed": "Y/J được đánh dấu nét; từ 32.3 sang 32.4 đổi đột ngột sang hai swash",
+      "formula_ids": [
+        "F33"
+      ],
+      "variant": "REJECT-CUT",
+      "continuity": "cut",
+      "claim": "discontinuous_transition",
+      "uncertainty": "Đã thấy bước nhảy ở mẫu 0.1s; không có căn cứ gọi là morph liên tục.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O08",
+      "source": "DY01",
+      "window": [
+        34.1,
+        35.2
+      ],
+      "observed": "Cặp swash/bird motif nhân bản và xoay thành bố cục đối nhau",
+      "formula_ids": [
+        "F26"
+      ],
+      "variant": "V07",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O09",
+      "source": "DY02",
+      "window": [
+        3.1,
+        5.5
+      ],
+      "observed": "Hai motif giống nhau: đặt cạnh, tách ra xoay rồi tiến về cụm đối nhau",
+      "formula_ids": [
+        "F26"
+      ],
+      "variant": "V08",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O10",
+      "source": "DY02",
+      "window": [
+        11.1,
+        13.1
+      ],
+      "observed": "Q/S đi gần nhau rồi nén bề ngang có chủ đích thành monogram dọc, giữ khoảng trắng",
+      "formula_ids": [
+        "F16",
+        "F02"
+      ],
+      "variant": "V09",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O11",
+      "source": "DY02",
+      "window": [
+        17.5,
+        19.4
+      ],
+      "observed": "Q uốn đầu trên trước, S uốn đầu trên sau; chân vẫn đọc được Q/S",
+      "formula_ids": [
+        "F03",
+        "F06",
+        "F07"
+      ],
+      "variant": "V10",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O12",
+      "source": "DY02",
+      "window": [
+        27,
+        28.5
+      ],
+      "observed": "Q/S hợp thành motif đầu voi; counter Q trở thành khoảng âm của đầu",
+      "formula_ids": [
+        "F33",
+        "F30"
+      ],
+      "variant": "V11",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O13",
+      "source": "BL02",
+      "window": [
+        1.1,
+        3.9
+      ],
+      "observed": "e thành ô vuông có khoang âm rồi nhân bản xoay/lắp thành bốn ô",
+      "formula_ids": [
+        "F15",
+        "F25",
+        "F30"
+      ],
+      "variant": "V12",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O14",
+      "source": "BL02",
+      "window": [
+        7.4,
+        10.1
+      ],
+      "observed": "C mở thành module góc nhọn và được lắp thành icon hình thoi",
+      "formula_ids": [
+        "F07",
+        "F25"
+      ],
+      "variant": "V13",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O15",
+      "source": "BL02",
+      "window": [
+        18.3,
+        21.5
+      ],
+      "observed": "W thành hai vòng cung liên kết; các bản xoay ghép thành hoa bốn hướng",
+      "formula_ids": [
+        "F20",
+        "F25"
+      ],
+      "variant": "V14",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O16",
+      "source": "BL02",
+      "window": [
+        25,
+        28
+      ],
+      "observed": "J mở móc thành module rồi các bản xoay lần lượt lắp thành hoa",
+      "formula_ids": [
+        "F03",
+        "F24"
+      ],
+      "variant": "V15",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O17",
+      "source": "BL03",
+      "window": [
+        1,
+        4
+      ],
+      "observed": "S thành nét serif dày mỏng rồi lắp các bản xoay thành vòng",
+      "formula_ids": [
+        "F06",
+        "F25"
+      ],
+      "variant": "V07",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O18",
+      "source": "BL03",
+      "window": [
+        6,
+        10
+      ],
+      "observed": "E thành module góc; nhân bản tạo lưới đối xứng",
+      "formula_ids": [
+        "F41",
+        "F25"
+      ],
+      "variant": "V13",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O19",
+      "source": "BL03",
+      "window": [
+        14,
+        18
+      ],
+      "observed": "U thành cánh/chồi; các bản xoay thành cụm hoa có tâm rỗng",
+      "formula_ids": [
+        "F03",
+        "F24"
+      ],
+      "variant": "V15",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O20",
+      "source": "BL03",
+      "window": [
+        19,
+        23
+      ],
+      "observed": "e mở thành nét cong có counter rồi ghép thành cánh hoa",
+      "formula_ids": [
+        "F15",
+        "F24"
+      ],
+      "variant": "V15",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O21",
+      "source": "BL03",
+      "window": [
+        25,
+        28
+      ],
+      "observed": "E phát triển góc meander trước khi nhân bản thành ô đối xứng",
+      "formula_ids": [
+        "F41"
+      ],
+      "variant": "V13",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O22",
+      "source": "BL04",
+      "window": [
+        7,
+        10
+      ],
+      "observed": "B/R chồng vị trí rồi thay đổi độ dày/serif thành monogram",
+      "formula_ids": [
+        "F02",
+        "F12",
+        "F16"
+      ],
+      "variant": "V16",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O23",
+      "source": "BL04",
+      "window": [
+        21,
+        24
+      ],
+      "observed": "R/M có nhánh chéo chung, tiến vào rồi giảm độ dày để ra monogram",
+      "formula_ids": [
+        "F12",
+        "F16"
+      ],
+      "variant": "V17",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O24",
+      "source": "BL05",
+      "window": [
+        4.2,
+        7.2
+      ],
+      "observed": "T/C đăng ký vị trí trục, giữ khe C; sau đó mới thay đổi serif và độ dày",
+      "formula_ids": [
+        "F07",
+        "F16"
+      ],
+      "variant": "V18",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O25",
+      "source": "BL05",
+      "window": [
+        10.6,
+        13.3
+      ],
+      "observed": "A/T chồng trục rồi đổi thành monogram; T đi dưới vùng đỉnh A",
+      "formula_ids": [
+        "F10",
+        "F16"
+      ],
+      "variant": "V18",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O26",
+      "source": "BL05",
+      "window": [
+        19.3,
+        21.4
+      ],
+      "observed": "J/S tiến vào cùng trục rồi thanh/đuôi được tạo serif",
+      "formula_ids": [
+        "F03",
+        "F06",
+        "F16"
+      ],
+      "variant": "V18",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O27",
+      "source": "BL05",
+      "window": [
+        25.2,
+        27.3
+      ],
+      "observed": "S/G lồng vào nhau nhưng khe G còn mở; đổi độ dày sau placement",
+      "formula_ids": [
+        "F06",
+        "F16"
+      ],
+      "variant": "V18",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O28",
+      "source": "BL01",
+      "window": [
+        20,
+        24
+      ],
+      "observed": "Một đường cong được phát triển thành hình người dạng nét liên tục",
+      "formula_ids": [
+        "F28"
+      ],
+      "variant": "V19",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "uncertainty": "Không có vector/source gốc; topology, tangent, pivot chính xác và easing là phần cần dựng/đo lại. Mẫu 0.1–1s không chứng minh liên tục mọi frame.",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "O29",
+      "timecode": "00:04.00-00:09.50",
+      "title_cn": "一、正负形设计",
+      "glyphs": "Q",
+      "brand": "HAN QUEEN",
+      "industry": "Beauty/Spa",
+      "formula_ids": [
+        "F30",
+        "F34",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [],
+      "evidence": "assets/lessons/dayu_6_secrets/evidence/S01_Q_HAN_QUEEN_NegativeSpace.jpg",
+      "observed": "Sans Q morphs inner counter into right-facing female profile and tail into lower hair swash (4.00-4.61s); eye and mole appear inside white counter (5.22-5.83s); crown blooms at top apex (6.44-7.06s); unified shrink + HAN QUEEN lockup (8.89-9.50s).",
+      "invariants": [
+        "Preserve the measured outer envelope; do not force the opened portrait to remain a closed Q ring",
+        "Facial profile driven strictly by inner counter contour",
+        "Accent details appear only after silhouette settles"
+      ],
+      "source": "dayu_kuaishou_6_secrets_2026_12_02",
+      "source_id": "dayu_kuaishou_6_secrets_2026_12_02",
+      "window": [
+        4.0,
+        9.5
+      ],
+      "variant": null,
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "engineering_status": "not_client_validated",
+      "engineering_inference": "Map portrait landmarks on the inner counter; keep the measured outer envelope and grow only accents present in the new artwork. No recovered author Bezier source.",
+      "uncertainty": "No original vector/project or exact author easing was supplied. Source timecodes are pack observations; short clips have their own 30fps clock. Dense samples and playback do not prove every original-frame contour or exact pivot.",
+      "failure_traps": [
+        "Counter/profile collapses into a black blob",
+        "Face accents precede a settled portrait",
+        "Forcing a closed Q ring when the target portrait opens its envelope"
+      ],
+      "lesson_id": "L01",
+      "clip_file": "assets/lessons/dayu_6_secrets/clips/L01_NegativeSpace_Q_HAN_QUEEN.mp4",
+      "dense_evidence": "assets/lessons/dayu_6_secrets/evidence/L01_verified_6fps.jpg",
+      "supplied_invariants": [
+        "Continuous outer Q oval",
+        "Facial profile driven strictly by inner counter contour",
+        "Accent details appear only after silhouette settles"
+      ]
+    },
+    {
+      "id": "O30",
+      "timecode": "00:12.00-00:17.00",
+      "title_cn": "二、共笔组合法",
+      "glyphs": "SK",
+      "brand": "SK JEWELRY",
+      "industry": "Skincare/Jewelry",
+      "formula_ids": [
+        "F16",
+        "F17",
+        "F18",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V02",
+        "V18"
+      ],
+      "evidence": "assets/lessons/dayu_6_secrets/evidence/S02_SK_JEWELRY_SharedStroke.jpg",
+      "observed": "Sans S and K are presented separately; a red pedagogical shared-stroke highlight is shown, then the redundant K stem retires while serif S/K dock into a monogram. The short clip does not establish continuous motion of convergence during its initial hold.",
+      "invariants": [
+        "Do not copy pedagogical red highlight",
+        "Retract K vertical stem cleanly before docking",
+        "Preserve crisp K-arm junction"
+      ],
+      "source": "dayu_kuaishou_6_secrets_2026_12_02",
+      "source_id": "dayu_kuaishou_6_secrets_2026_12_02",
+      "window": [
+        12.0,
+        17.0
+      ],
+      "variant": "V02",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "engineering_status": "not_client_validated",
+      "engineering_inference": "Declare the shared stroke owner before docking; retract only the redundant K stem and protect its arm junction.",
+      "uncertainty": "No original vector/project or exact author easing was supplied. Source timecodes are pack observations; short clips have their own 30fps clock. Dense samples and playback do not prove every original-frame contour or exact pivot.",
+      "failure_traps": [
+        "Copying the red teaching highlight into client artwork",
+        "Unretired K stem doubles the shared black stroke",
+        "K-arm junction detaches during docking"
+      ],
+      "lesson_id": "L02",
+      "clip_file": "assets/lessons/dayu_6_secrets/clips/L02_SharedStroke_SK_JEWELRY.mp4",
+      "dense_evidence": "assets/lessons/dayu_6_secrets/evidence/L02_verified_6fps.jpg",
+      "supplied_observed": "Sans S and K converge (12.00-12.56s); red teaching highlight marks shared S-spine and K-stem (13.11-13.67s); K drops vertical stem while both stylize to high-contrast serif (14.78s); K arms dock onto S spine (15.33s); shrink + SK JEWELRY (15.89-17.00s)."
+    },
+    {
+      "id": "O31",
+      "timecode": "00:19.50-00:24.00",
+      "title_cn": "三、交叉组合法",
+      "glyphs": "nS",
+      "brand": "NEW SOAKC",
+      "industry": "Souvenir/Gift",
+      "formula_ids": [
+        "F01",
+        "F17",
+        "F32",
+        "F34",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V18"
+      ],
+      "evidence": "assets/lessons/dayu_6_secrets/evidence/S03_nS_NEW_SOAKC_Interlock.jpg",
+      "observed": "Bold Sans n and S slide into heavy overlap (19.50-21.00s); convert to high-contrast Didone serif with local white halo gaps at over/under crossings (21.50s); top teardrop accent appears (22.00s); shrink + NEW SOAKC (22.50-24.00s).",
+      "invariants": [
+        "Separate semantic owners for n and S",
+        "Local halo cutter opens under-passing stroke only",
+        "No solid black blob at crossings"
+      ],
+      "source": "dayu_kuaishou_6_secrets_2026_12_02",
+      "source_id": "dayu_kuaishou_6_secrets_2026_12_02",
+      "window": [
+        19.5,
+        24.0
+      ],
+      "variant": "V18",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "engineering_status": "not_client_validated",
+      "engineering_inference": "Use registered owner-specific crossing masks. A visible white gap alone does not prove the author used a halo boolean.",
+      "uncertainty": "No original vector/project or exact author easing was supplied. Source timecodes are pack observations; short clips have their own 30fps clock. Dense samples and playback do not prove every original-frame contour or exact pivot.",
+      "failure_traps": [
+        "Cutting the upper owner or both letters at an interlock",
+        "Black blob hides over-under ownership",
+        "Global rectangular wipe destroys the thin serif"
+      ],
+      "lesson_id": "L03",
+      "clip_file": "assets/lessons/dayu_6_secrets/clips/L03_InterlockWeave_nS_NEW_SOAKC.mp4",
+      "dense_evidence": "assets/lessons/dayu_6_secrets/evidence/L03_verified_6fps.jpg"
+    },
+    {
+      "id": "O32",
+      "timecode": "00:26.00-00:31.50",
+      "title_cn": "四、复制旋转法",
+      "glyphs": "W",
+      "brand": "WHITE MOON",
+      "industry": "Apparel/Fashion",
+      "formula_ids": [
+        "F25",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V14",
+        "V06"
+      ],
+      "evidence": "assets/lessons/dayu_6_secrets/evidence/S04_W_WHITE_MOON_Rotate4x90.jpg",
+      "observed": "Sans W morphs into high-contrast ribbon W (26.61-27.22s); orbits and tilts to bottom-right slot (27.83s); sequential 90-degree cloning builds 4 interlocked modules framing a central negative-space 4-point star (28.44-29.67s); shrink + WHITE MOON (30.28-31.50s).",
+      "invariants": [
+        "Complete ribbon morph before orbiting",
+        "Rigid 90-degree clones around shared pivot",
+        "Keep central negative-space star open"
+      ],
+      "source": "dayu_kuaishou_6_secrets_2026_12_02",
+      "source_id": "dayu_kuaishou_6_secrets_2026_12_02",
+      "window": [
+        26.0,
+        31.5
+      ],
+      "variant": "V14",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "engineering_status": "not_client_validated",
+      "engineering_inference": "Fit module, pivot, orbit and chained 90-degree births from artwork; source snapshots do not recover the exact transform hierarchy.",
+      "uncertainty": "No original vector/project or exact author easing was supplied. Source timecodes are pack observations; short clips have their own 30fps clock. Dense samples and playback do not prove every original-frame contour or exact pivot.",
+      "failure_traps": [
+        "Cloning before the W module has completed its ribbon morph",
+        "Replacing the observed sequential chain with a simultaneous fan",
+        "Orbit radius collapses the central negative star"
+      ],
+      "lesson_id": "L04",
+      "clip_file": "assets/lessons/dayu_6_secrets/clips/L04_Rotate4x90_W_WHITE_MOON.mp4",
+      "dense_evidence": "assets/lessons/dayu_6_secrets/evidence/L04_verified_6fps.jpg"
+    },
+    {
+      "id": "O33",
+      "timecode": "00:34.00-00:39.00",
+      "title_cn": "五、删减法",
+      "glyphs": "G",
+      "brand": "GLOBAL COSMIC",
+      "industry": "Jewelry/Accessories",
+      "formula_ids": [
+        "F07",
+        "F34",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V20"
+      ],
+      "evidence": "assets/lessons/dayu_6_secrets/evidence/S05_G_GLOBAL_COSMIC_Subtractive.jpg",
+      "observed": "Geometric G tilts until its spur points upper-right. Its thick body becomes two tapered arc pieces plus a corner; a black four-point motif grows at the inner elbow after the arc pose settles, followed by shrink and GLOBAL COSMIC. In the supplied clip this is positive black on a light field, not an observed white star hole. The tilt corresponds approximately to -45 degrees in SVG y-down coordinates; the pack called it +45/clockwise.",
+      "invariants": [
+        "Constant outer circle radius during arc split",
+        "Radial/normal gap cuts (no rectangular wipe)",
+        "Star motif is anchored to the G elbow; observed polarity is positive black, while a negative carve is an engineering option only for matching artwork"
+      ],
+      "source": "dayu_kuaishou_6_secrets_2026_12_02",
+      "source_id": "dayu_kuaishou_6_secrets_2026_12_02",
+      "window": [
+        34.0,
+        39.0
+      ],
+      "variant": "V20",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "engineering_status": "not_client_validated",
+      "engineering_inference": "V20 parameterizes constant-radius outer arcs, bounded angular cuts, smooth inner-radius taper and delayed anchored star. This is a reconstruction, not proof of the author algorithm. The visible central motif is black on a light field; negative carve is a selectable engineering demonstration.",
+      "uncertainty": "No original vector/project or exact author easing was supplied. Source timecodes are pack observations; short clips have their own 30fps clock. Dense samples and playback do not prove every original-frame contour or exact pivot.",
+      "failure_traps": [
+        "Outer radius changes during the proposed arc split",
+        "Rectangular wipe replaces radial taper geometry",
+        "Inverting the observed black star into a white hole without artwork justification",
+        "Star begins before arcs settle",
+        "Wrong tilt sign after changing screen coordinate conventions"
+      ],
+      "lesson_id": "L05",
+      "clip_file": "assets/lessons/dayu_6_secrets/clips/L05_SubtractiveArcStar_G_GLOBAL_COSMIC.mp4",
+      "dense_evidence": "assets/lessons/dayu_6_secrets/evidence/L05_verified_6fps.jpg",
+      "supplied_observed": "Bold geometric G rotates ~45 deg clockwise (34.00-34.56s); subtractive arc-split reduces outer ring into two tapered crescent arcs plus chevron corner retaining G spur (35.11-36.22s); 4-point negative-space star carves/blooms at inner G-spur vertex (36.78-37.33s); shrink + GLOBAL COSMIC (37.89-39.00s).",
+      "observed_polarity": "positive_black",
+      "supplied_invariants": [
+        "Constant outer circle radius during arc split",
+        "Radial/normal gap cuts (no rectangular wipe)",
+        "4-point star anchored strictly at G-spur vertex"
+      ],
+      "rotation_note": "Reference upper-right pose uses rotateDeg=-45 in the SVG y-down demo. The helper also supports/test-verifies +45; sign is a measured artwork/coordinate choice."
+    },
+    {
+      "id": "O34",
+      "timecode": "00:41.50-00:47.00",
+      "title_cn": "六、形意法",
+      "glyphs": "G",
+      "brand": "GRACE LOVELY",
+      "industry": "Florist/Flower",
+      "formula_ids": [
+        "F01",
+        "F07",
+        "F23",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V21"
+      ],
+      "evidence": "assets/lessons/dayu_6_secrets/evidence/S06_G_GRACE_LOVELY_MirrorBud.jpg",
+      "observed": "Bold Sans G compresses horizontally and thins into a uniform monoline left half-petal with G's inner hook forming the petal vein (41.50-43.33s); vertical Flip-Y mirror clone spawns right half to complete a symmetric flower bud with clean center gap (43.94-45.17s); shrink + GRACE LOVELY (46.39-47.00s).",
+      "invariants": [
+        "Uniform monoline width locked before mirror clone",
+        "Original left half stays 100% static during Flip-Y",
+        "Clean uniform center gap without double-thick seam"
+      ],
+      "source": "dayu_kuaishou_6_secrets_2026_12_02",
+      "source_id": "dayu_kuaishou_6_secrets_2026_12_02",
+      "window": [
+        41.5,
+        47.0
+      ],
+      "variant": "V21",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "engineering_status": "not_client_validated",
+      "engineering_inference": "V21 needs matched source/half-target landmarks and measured monoline width. A pure cosine projection narrows a nonzero central gap, so the helper exposes projectionPts plus an explicit clone-only gap offset; this is not claimed as recovered author motion.",
+      "uncertainty": "No original vector/project or exact author easing was supplied. Source timecodes are pack observations; short clips have their own 30fps clock. Dense samples and playback do not prove every original-frame contour or exact pivot.",
+      "failure_traps": [
+        "Z180 rotation inverts the petal rather than preserving y",
+        "Original left half drifts during clone projection",
+        "Center seam overlaps into a double-thick line",
+        "Thin edge disappears at the actual export scale"
+      ],
+      "lesson_id": "L06",
+      "clip_file": "assets/lessons/dayu_6_secrets/clips/L06_ProportionMirrorBud_G_GRACE_LOVELY.mp4",
+      "dense_evidence": "assets/lessons/dayu_6_secrets/evidence/L06_verified_6fps.jpg"
+    },
+    {
+      "id": "O35",
+      "lesson_id": "L07",
+      "timecode": "00:02.50-00:07.20",
+      "glyphs": "WF",
+      "brand": "WICT FATCT",
+      "industry": "Beauty/Spa",
+      "formula_ids": [
+        "F01",
+        "F17",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V22"
+      ],
+      "sub_pattern": "V22-A Horizontal Flag Swash",
+      "evidence": "assets/lessons/dayu_swash_L07_L12/evidence/L07_WF_WICT_FATCT_HorizontalSwash.jpg",
+      "clip": "clips/L07_WF_WICT_FATCT_HorizontalSwash.mp4",
+      "observed": "Sans W and F enter and morph into Didone W + italic script f overlapping W's right leg (2.60-4.07s); top bar of f extends smoothly rightward into a tapered sinusoidal wave tail while body stays locked (4.56-5.53s); shrink + WICT FATCT (6.02-7.00s).",
+      "invariants": [
+        "Complete Wf serif body before swash starts",
+        "G1 tangent continuity at f top bar",
+        "Tapered hairline tip with static body"
+      ],
+      "source": "dayu_kuaishou_swash_L07_L12_2026_12_02",
+      "source_id": "dayu_kuaishou_swash_L07_L12_2026_12_02",
+      "window": [
+        2.5,
+        7.2
+      ],
+      "variant": "V22",
+      "clip_file": "assets/lessons/dayu_swash_L07_L12/clips/L07_WF_WICT_FATCT_HorizontalSwash.mp4",
+      "morph_deep_strip": "assets/lessons/dayu_swash_L07_L12/evidence/morph_deep/L07_WF_MORPH_12f.jpg",
+      "engineering_status": "not_client_validated",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "engineering_inference": "The supplied stroke-by-stroke table proposes semantic ancestry, width ratios, slants and G1 geometry; these are not recovered author vector paths. extendSwashArcLength only extends an already-fitted swash after the body has settled. Measure actual glyph terminals, widths, tangents and crossing owners on each new artwork.",
+      "stroke_anatomy": [
+        {
+          "source_stroke": "Chân 1 & Chân 3 của `W` (2 nét đi xuống)",
+          "target_stroke": "2 nét xiên đậm chính của `W` serif",
+          "engineering_rule": "**Giữ đậm** (chỉ thu nhẹ 10–15%), khóa 2 đỉnh trên mở serif ngang, vuốt sắc 2 đáy chữ V",
+          "engineering_status": "not_client_validated"
+        },
+        {
+          "source_stroke": "Chân 2 & Chân 4 của `W` (2 nét đi lên)",
+          "target_stroke": "2 nét xiên mảnh (hairline) của `W`",
+          "engineering_rule": "**Thu mảnh mạnh** quanh tim nét (`w: 100% → 20%`), giữ thẳng tuyệt đối (không cong cao su)",
+          "engineering_status": "not_client_validated"
+        },
+        {
+          "source_stroke": "Trụ dọc chữ `F`",
+          "target_stroke": "Thân chữ `f` nghiêng chữ ký",
+          "engineering_rule": "**Xoay/nghiêng trục dọc `F` song song đúng góc chân 4 của `W` (`~22°`)**, uốn cong mềm 2 đầu thành chữ `f` nghiêng, chân dưới vuốt nhọn (`taper`)",
+          "engineering_status": "not_client_validated"
+        },
+        {
+          "source_stroke": "Thanh ngang giữa `F`",
+          "target_stroke": "Nét gạch ngang mảnh giữa thân `f`",
+          "engineering_rule": "Thu mảnh và rút gọn chiều dài cân xứng 2 bên thân `f`",
+          "engineering_status": "not_client_validated"
+        },
+        {
+          "source_stroke": "Thanh ngang trên `F`",
+          "target_stroke": "**Nguồn của nét sóng kéo dài (`V22-A`)**",
+          "engineering_rule": "Giữ ngắn ở Pha 1; sau khi `Wf` đứng yên mới **kéo dài đầu phải theo arc-length cubic** thành sóng chữ S vươn sang phải",
+          "engineering_status": "not_client_validated"
+        }
+      ],
+      "anatomy_source_file": "assets/lessons/dayu_swash_L07_L12/stroke-anatomy-source.md",
+      "source_transition_windows": [],
+      "reconstruction_requirement": "continuous_native_vector_60fps",
+      "uncertainty": "Finite snapshots/MP4 do not recover original Bezier topology, easing or exact source-to-crop offset. Per-stroke matching must be tested with native intermediate geometry.",
+      "failure_traps": [
+        "Swash appears before body settles",
+        "Swash root has no declared source terminal or wrong owner",
+        "Equal time per cubic causes speed change",
+        "Moving parent/body during extension",
+        "Nonzero/thick moving tip or kinked G1 root"
+      ]
+    },
+    {
+      "id": "O36",
+      "lesson_id": "L08",
+      "timecode": "00:07.80-00:12.40",
+      "glyphs": "EU",
+      "brand": "UNIQUE EXPENIENOE",
+      "industry": "Jewelry/Accessories",
+      "formula_ids": [
+        "F01",
+        "F17",
+        "F34",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V22"
+      ],
+      "sub_pattern": "V22-B Cross-Glyph Wave Swash",
+      "evidence": "assets/lessons/dayu_swash_L07_L12/evidence/L08_EU_UNIQUE_CrossWaveSwash.jpg",
+      "clip": "clips/L08_EU_UNIQUE_CrossWaveSwash.mp4",
+      "observed": "Sans E and U stylize to staggered high-contrast serif with a 4-point star at inner junction (8.11-9.64s); E's lower-right terminal extends as a sweeping S-wave ribbon across U's belly to the outer right (10.16-10.67s); shrink + wordmark (11.18-12.20s).",
+      "invariants": [
+        "Continuous origin from E bottom-right terminal",
+        "Clean ribbon thickness modulation across U belly",
+        "Star locked before wave sweep"
+      ],
+      "source": "dayu_kuaishou_swash_L07_L12_2026_12_02",
+      "source_id": "dayu_kuaishou_swash_L07_L12_2026_12_02",
+      "window": [
+        7.8,
+        12.4
+      ],
+      "variant": "V22",
+      "clip_file": "assets/lessons/dayu_swash_L07_L12/clips/L08_EU_UNIQUE_CrossWaveSwash.mp4",
+      "morph_deep_strip": "assets/lessons/dayu_swash_L07_L12/evidence/morph_deep/L08_EU_MORPH_12f.jpg",
+      "engineering_status": "not_client_validated",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "engineering_inference": "The supplied stroke-by-stroke table proposes semantic ancestry, width ratios, slants and G1 geometry; these are not recovered author vector paths. extendSwashArcLength only extends an already-fitted swash after the body has settled. Measure actual glyph terminals, widths, tangents and crossing owners on each new artwork.",
+      "stroke_anatomy": [
+        {
+          "source_stroke": "Trụ dọc + thanh trên `E`",
+          "target_stroke": "Khung trái cao của monogram",
+          "engineering_rule": "Dịch `E` lên trên-trái; giữ **trụ dọc đậm**, thanh trên thu mảnh và mở serif sắc ở đầu phải",
+          "engineering_status": "not_client_validated"
+        },
+        {
+          "source_stroke": "**Thanh ngang giữa của `E`**",
+          "target_stroke": "**Ngôi sao 4 cánh ở khe giao**",
+          "engineering_rule": "**ĐIỂM ĐẮT GIÁ:** Co ngắn thanh ngang giữa từ 2 đầu về điểm giao giữa `E` và `U`, rồi nở/biến điểm tụ đó thành ngôi sao 4 cánh (sao có nguồn gốc từ chính nét giữa `E`, không mọc từ hư không!)",
+          "engineering_status": "not_client_validated"
+        },
+        {
+          "source_stroke": "Trụ trái + đáy + trụ phải `U`",
+          "target_stroke": "Thân `U` serif lệch tầng dưới-phải",
+          "engineering_rule": "Hạ `U` xuống dưới-phải; trụ trái giữ đậm, đáy cong và trụ phải thu mảnh kiểu Didone, mở serif trên 2 đỉnh `U`",
+          "engineering_status": "not_client_validated"
+        },
+        {
+          "source_stroke": "**Thanh ngang dưới của `E`**",
+          "target_stroke": "**Dải sóng chữ S xuyên bụng `U` (`V22-B`)**",
+          "engineering_rule": "Khi `E` và `U` đã khóa dáng serif, **đầu phải thanh ngang dưới `E`** uốn cong mượt theo đường sóng S chạy xuyên ngang qua bụng `U` và vuốt nhọn vươn ra ngoài bên phải",
+          "engineering_status": "not_client_validated"
+        }
+      ],
+      "anatomy_source_file": "assets/lessons/dayu_swash_L07_L12/stroke-anatomy-source.md",
+      "source_transition_windows": [],
+      "reconstruction_requirement": "continuous_native_vector_60fps",
+      "uncertainty": "Finite snapshots/MP4 do not recover original Bezier topology, easing or exact source-to-crop offset. Per-stroke matching must be tested with native intermediate geometry.",
+      "failure_traps": [
+        "Swash appears before body settles",
+        "Swash root has no declared source terminal or wrong owner",
+        "Equal time per cubic causes speed change",
+        "Moving parent/body during extension",
+        "Nonzero/thick moving tip or kinked G1 root"
+      ]
+    },
+    {
+      "id": "O37",
+      "lesson_id": "L09",
+      "timecode": "00:15.00-00:19.80",
+      "glyphs": "BJ",
+      "brand": "BOAOR FOYZ",
+      "industry": "Hair Salon",
+      "formula_ids": [
+        "F01",
+        "F16",
+        "F27",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V22"
+      ],
+      "sub_pattern": "V22-C Orbital Hairline Envelope",
+      "evidence": "assets/lessons/dayu_swash_L07_L12/evidence/L09_BJ_BOAOR_OrbitalLoopSwash.jpg",
+      "clip": "clips/L09_BJ_BOAOR_OrbitalLoopSwash.mp4",
+      "observed": "Source shows Sans and completed serif/assembled poses separated by a reported quick transition; continuous intermediate vector body morph is not demonstrated. The subsequent swash/end lockup states are visible. See source_transition_windows and supplied_observed for pack timing.",
+      "invariants": [
+        "De Casteljau arc-length draw-on from B shoulder (no opacity fade)",
+        "Uniform delicate hairline weight",
+        "Wordmark tucked cleanly without touching strokes"
+      ],
+      "source": "dayu_kuaishou_swash_L07_L12_2026_12_02",
+      "source_id": "dayu_kuaishou_swash_L07_L12_2026_12_02",
+      "window": [
+        15.0,
+        19.8
+      ],
+      "variant": "V22",
+      "clip_file": "assets/lessons/dayu_swash_L07_L12/clips/L09_BJ_BOAOR_OrbitalLoopSwash.mp4",
+      "morph_deep_strip": "assets/lessons/dayu_swash_L07_L12/evidence/morph_deep/L09_BJ_MORPH_12f.jpg",
+      "engineering_status": "not_client_validated",
+      "continuity": "cut",
+      "claim": "sampled_visible_states",
+      "engineering_inference": "The supplied stroke-by-stroke table proposes semantic ancestry, width ratios, slants and G1 geometry; these are not recovered author vector paths. extendSwashArcLength only extends an already-fitted swash after the body has settled. Reconstruct continuous vector morph/one-actor Flip-Y at60fps rather than copy the source quick transition.",
+      "stroke_anatomy": [
+        {
+          "source_stroke": "Trụ dọc `B` + Trụ dọc `J`",
+          "target_stroke": "**Trục đứng chung ở trung tâm**",
+          "engineering_rule": "Đưa `B` lên trên, `J` xuống dưới sao cho trục dọc của 2 chữ thẳng hàng (hoặc song song sát nhau tạo khe dọc hẹp); thu mảnh cả 2 trụ về dáng thư pháp cao",
+          "engineering_status": "not_client_validated"
+        },
+        {
+          "source_stroke": "Bầu trên & bầu dưới `B`",
+          "target_stroke": "2 bầu thư pháp chênh tỷ lệ",
+          "engineering_rule": "Giữ bầu trên nhỏ gọn, **phình rộng bầu dưới về bên phải** (nét dọc ngoài bụng đậm, nét ngang nối mảnh), bảo toàn tuyệt đối 2 khoang âm",
+          "engineering_status": "not_client_validated"
+        },
+        {
+          "source_stroke": "Móc cong dưới `J`",
+          "target_stroke": "Đuôi móc mảnh cân đối sang trái",
+          "engineering_rule": "Mảnh hóa móc `J` và kéo mở rộng sang trái để đối trọng thị giác với bầu dưới phình phải của `B`",
+          "engineering_status": "not_client_validated"
+        },
+        {
+          "source_stroke": "**Đỉnh vai trái trên của `B`**",
+          "target_stroke": "**Vòng cung elip ôm nửa trái (`V22-C`)**",
+          "engineering_rule": "Sau khi `BJ` đứng yên, từ đúng đỉnh vai trái trên `B`, vẽ mượt (`de Casteljau`) 1 cung elip siêu mảnh ôm xuống bên trái đến gần móc dưới `J`",
+          "engineering_status": "not_client_validated"
+        }
+      ],
+      "anatomy_source_file": "assets/lessons/dayu_swash_L07_L12/stroke-anatomy-source.md",
+      "source_transition_windows": [
+        [
+          16.19,
+          16.44
+        ]
+      ],
+      "reconstruction_requirement": "continuous_native_vector_60fps",
+      "uncertainty": "Finite snapshots/MP4 do not recover original Bezier topology, easing or exact source-to-crop offset. The reported quick transition does not prove continuous body morph.",
+      "failure_traps": [
+        "Swash appears before body settles",
+        "Swash root has no declared source terminal or wrong owner",
+        "Equal time per cubic causes speed change",
+        "Moving parent/body during extension",
+        "Nonzero/thick moving tip or kinked G1 root"
+      ],
+      "supplied_observed": "Sans B and J converge into vertical calligraphic monogram (15.33-16.93s); hairline elliptical arc draws smoothly from B's upper-left shoulder down and around the left flank (17.47-18.53s); wordmark tucks into lower-right negative space (19.07-19.60s)."
+    },
+    {
+      "id": "O38",
+      "lesson_id": "L10",
+      "timecode": "00:20.60-00:25.20",
+      "glyphs": "JW",
+      "brand": "JET'AIME",
+      "industry": "Apparel/Fashion",
+      "formula_ids": [
+        "F01",
+        "F03",
+        "F16",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V22"
+      ],
+      "sub_pattern": "V22-D Calligraphic Crest Curl",
+      "evidence": "assets/lessons/dayu_swash_L07_L12/evidence/L10_JW_JETAIME_CrestCurlSwash.jpg",
+      "clip": "clips/L10_JW_JETAIME_CrestCurlSwash.mp4",
+      "observed": "Sans J and W morph to italic serif and fuse J's lower hook into W's left downstroke (20.91-22.44s); J's top terminal extends and curls upward-left into a signature scroll crest (22.96-23.98s); shrink + JET'AIME (24.49-25.00s).",
+      "invariants": [
+        "Fuse J-W spine before curling crest",
+        "Smooth decreasing-radius spiral curl (no kink)",
+        "Static W strokes during curl"
+      ],
+      "source": "dayu_kuaishou_swash_L07_L12_2026_12_02",
+      "source_id": "dayu_kuaishou_swash_L07_L12_2026_12_02",
+      "window": [
+        20.6,
+        25.2
+      ],
+      "variant": "V22",
+      "clip_file": "assets/lessons/dayu_swash_L07_L12/clips/L10_JW_JETAIME_CrestCurlSwash.mp4",
+      "morph_deep_strip": "assets/lessons/dayu_swash_L07_L12/evidence/morph_deep/L10_JW_MORPH_12f.jpg",
+      "engineering_status": "not_client_validated",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "engineering_inference": "The supplied stroke-by-stroke table proposes semantic ancestry, width ratios, slants and G1 geometry; these are not recovered author vector paths. extendSwashArcLength only extends an already-fitted swash after the body has settled. Measure actual glyph terminals, widths, tangents and crossing owners on each new artwork.",
+      "stroke_anatomy": [
+        {
+          "source_stroke": "`J` và `W` Sans",
+          "target_stroke": "`J` và `W` serif nghiêng (trước nối)",
+          "engineering_rule": "Đổi đồng thời cả 2 chữ sang nghiêng `~12–15°`, nét xuống đậm, nét lên mảnh; giữ riêng 2 chữ rõ ràng ở giữa pha",
+          "engineering_status": "not_client_validated"
+        },
+        {
+          "source_stroke": "Trụ phải `J` + Chân 1 của `W`",
+          "target_stroke": "**1 nét nối liền duy nhất**",
+          "engineering_rule": "Trượt `J` áp sát bên trái `W` sao cho đầu móc lên của `J` nối tiếp tuyến `G1` vào đỉnh chân đi xuống thứ nhất của `W` (không tạo cục đen chồng nét)",
+          "engineering_status": "not_client_validated"
+        },
+        {
+          "source_stroke": "3 chân còn lại của `W`",
+          "target_stroke": "Thân chữ `W` tương phản cao",
+          "engineering_rule": "Chân đi xuống thứ 2 giữ đậm, 2 nét đi lên mảnh sắc, đáy V vuốt nhọn",
+          "engineering_status": "not_client_validated"
+        },
+        {
+          "source_stroke": "**Đầu đỉnh trên của `J`**",
+          "target_stroke": "**Móc cuộn chữ ký trên-trái (`V22-D`)**",
+          "engineering_rule": "Khi thân `JW` đứng yên 100%, kéo dài đỉnh trên `J` uốn cong lên trên-trái rồi cuộn xuống theo xoắn ốc mượt (`taper` nhọn đầu)",
+          "engineering_status": "not_client_validated"
+        }
+      ],
+      "anatomy_source_file": "assets/lessons/dayu_swash_L07_L12/stroke-anatomy-source.md",
+      "source_transition_windows": [],
+      "reconstruction_requirement": "continuous_native_vector_60fps",
+      "uncertainty": "Finite snapshots/MP4 do not recover original Bezier topology, easing or exact source-to-crop offset. Per-stroke matching must be tested with native intermediate geometry.",
+      "failure_traps": [
+        "Swash appears before body settles",
+        "Swash root has no declared source terminal or wrong owner",
+        "Equal time per cubic causes speed change",
+        "Moving parent/body during extension",
+        "Nonzero/thick moving tip or kinked G1 root"
+      ]
+    },
+    {
+      "id": "O39",
+      "lesson_id": "L11",
+      "timecode": "00:26.40-00:30.80",
+      "glyphs": "BQ",
+      "brand": "BOAS QLAT",
+      "industry": "Luxury Handbag",
+      "formula_ids": [
+        "F02",
+        "F08",
+        "F16",
+        "F23",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V22"
+      ],
+      "sub_pattern": "V22-E Back-to-Back Mirror Spine + Dual Tail Extension",
+      "evidence": "assets/lessons/dayu_swash_L07_L12/evidence/L11_BQ_BOASQLAT_MirrorSpineSwash.jpg",
+      "clip": "clips/L11_BQ_BOASQLAT_MirrorSpineSwash.mp4",
+      "observed": "Source shows Sans and completed serif/assembled poses separated by a reported quick transition; continuous intermediate vector body morph is not demonstrated. The subsequent swash/end lockup states are visible. See source_transition_windows and supplied_observed for pack timing.",
+      "invariants": [
+        "Keep both B counters and Q counter open",
+        "Clean shared vertical spine without double-thick seam",
+        "Dual tails taper cleanly with G1 origin"
+      ],
+      "source": "dayu_kuaishou_swash_L07_L12_2026_12_02",
+      "source_id": "dayu_kuaishou_swash_L07_L12_2026_12_02",
+      "window": [
+        26.4,
+        30.8
+      ],
+      "variant": "V22",
+      "clip_file": "assets/lessons/dayu_swash_L07_L12/clips/L11_BQ_BOASQLAT_MirrorSpineSwash.mp4",
+      "morph_deep_strip": "assets/lessons/dayu_swash_L07_L12/evidence/morph_deep/L11_BQ_MORPH_12f.jpg",
+      "engineering_status": "not_client_validated",
+      "continuity": "cut",
+      "claim": "sampled_visible_states",
+      "engineering_inference": "The supplied stroke-by-stroke table proposes semantic ancestry, width ratios, slants and G1 geometry; these are not recovered author vector paths. extendSwashArcLength only extends an already-fitted swash after the body has settled. Reconstruct continuous vector morph/one-actor Flip-Y at60fps rather than copy the source quick transition.",
+      "stroke_anatomy": [
+        {
+          "source_stroke": "Toàn bộ chữ `B`",
+          "target_stroke": "Chữ `B` **lật gương sang trái (`Flip-Y`)**",
+          "engineering_rule": "**BẮT BUỘC lật gương trực giao `Flip-Y` 1 chiều** (kẹp `|cos_eff| >= 0.032` chống nháy), KHÔNG xoay Z `180°` (vì xoay Z sẽ lộn bầu nhỏ xuống dưới!). Bầu nhỏ phải luôn ở trên, bầu lớn ở dưới",
+          "engineering_status": "not_client_validated"
+        },
+        {
+          "source_stroke": "Trụ dọc `B` + Cạnh trái vòng `Q`",
+          "target_stroke": "**Trục dọc chung giữa 2 chữ**",
+          "engineering_rule": "Áp sát trụ dọc `B` (sau khi lật) vào đúng cạnh trái vòng `Q`, xử lý union 1 owner để không bị dày gấp đôi; giữ mở sạch 2 khoang `B` + 1 khoang `Q`",
+          "engineering_status": "not_client_validated"
+        },
+        {
+          "source_stroke": "Đuôi chéo chữ `Q`",
+          "target_stroke": "Đuôi nhọn vươn sang phải (`V22-E1`)",
+          "engineering_rule": "Kéo dài đuôi `Q` uốn nhẹ sang phải và vuốt nhọn sắc như lưỡi kiếm",
+          "engineering_status": "not_client_validated"
+        },
+        {
+          "source_stroke": "Bụng dưới chữ `B`",
+          "target_stroke": "Dải mảnh chéo xuyên bụng `Q` (`V22-E2`)",
+          "engineering_rule": "Nối tiếp tuyến từ bờ dưới bầu `B`, kéo 1 nét mảnh vươn chéo lên trên-phải xuyên qua lòng `Q`",
+          "engineering_status": "not_client_validated"
+        }
+      ],
+      "anatomy_source_file": "assets/lessons/dayu_swash_L07_L12/stroke-anatomy-source.md",
+      "source_transition_windows": [
+        [
+          27.7,
+          27.9
+        ]
+      ],
+      "reconstruction_requirement": "continuous_native_vector_60fps",
+      "uncertainty": "Finite snapshots/MP4 do not recover original Bezier topology, easing or exact source-to-crop offset. The reported quick transition does not prove continuous body morph.",
+      "failure_traps": [
+        "Swash appears before body settles",
+        "Swash root has no declared source terminal or wrong owner",
+        "Equal time per cubic causes speed change",
+        "Moving parent/body during extension",
+        "Nonzero/thick moving tip or kinked G1 root"
+      ],
+      "supplied_observed": "Sans B and Q morph with B mirrored left-facing sharing central vertical spine with Q (26.69-28.16s); Q's tail extends sharply rightward while a fine diagonal flourish sweeps from B's lower bowl through Q's counter (28.64-29.13s); shrink + BOAS QLAT (29.62-30.60s)."
+    },
+    {
+      "id": "O40",
+      "lesson_id": "L12",
+      "timecode": "00:31.60-00:36.60",
+      "glyphs": "MS",
+      "brand": "MEISHUNN",
+      "industry": "Yoga/Wellness",
+      "formula_ids": [
+        "F01",
+        "F06",
+        "F17",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V22"
+      ],
+      "sub_pattern": "V22-F Under-Sweep Base Tail",
+      "evidence": "assets/lessons/dayu_swash_L07_L12/evidence/L12_MS_MEISHUNN_UnderSweepSwash.jpg",
+      "clip": "clips/L12_MS_MEISHUNN_UnderSweepSwash.mp4",
+      "observed": "Sans M and S morph into Didone M with calligraphic S weaving along M's central diagonal (31.60-33.73s); S's lower-left tail sweeps downward and leftward underneath M's left foot into a thin crescent flourish (34.27-34.80s); shrink + MEISHUNN (35.33-36.40s).",
+      "invariants": [
+        "Lock M serif feet static during tail sweep",
+        "Preserve breathing gap between M foot and S under-sweep",
+        "Continuous tapered hairline end"
+      ],
+      "source": "dayu_kuaishou_swash_L07_L12_2026_12_02",
+      "source_id": "dayu_kuaishou_swash_L07_L12_2026_12_02",
+      "window": [
+        31.6,
+        36.6
+      ],
+      "variant": "V22",
+      "clip_file": "assets/lessons/dayu_swash_L07_L12/clips/L12_MS_MEISHUNN_UnderSweepSwash.mp4",
+      "morph_deep_strip": "assets/lessons/dayu_swash_L07_L12/evidence/morph_deep/L12_MS_MORPH_12f.jpg",
+      "engineering_status": "not_client_validated",
+      "continuity": "sampled_motion",
+      "claim": "sampled_visible_states",
+      "engineering_inference": "The supplied stroke-by-stroke table proposes semantic ancestry, width ratios, slants and G1 geometry; these are not recovered author vector paths. extendSwashArcLength only extends an already-fitted swash after the body has settled. Measure actual glyph terminals, widths, tangents and crossing owners on each new artwork.",
+      "stroke_anatomy": [
+        {
+          "source_stroke": "2 trụ ngoài + chữ V giữa của `M`",
+          "target_stroke": "`M` Didone serif làm khung trụ vững",
+          "engineering_rule": "Giữ 2 trụ dọc và nét xiên xuống của `M` đậm, nét xiên lên mảnh, mở chân serif phẳng sắc nét ở đáy",
+          "engineering_status": "not_client_validated"
+        },
+        {
+          "source_stroke": "Thân chéo giữa của `S`",
+          "target_stroke": "**Trục đan trùng khe chữ V của `M`**",
+          "engineering_rule": "Trượt `S` vào chính giữa tâm `M` sao cho đoạn xiên chéo của `S` nằm khớp đúng hướng nét xiên xuống ở khe V của `M`, vòng trên `S` đội lên đỉnh giữa `M`",
+          "engineering_status": "not_client_validated"
+        },
+        {
+          "source_stroke": "Vòng trên & vòng dưới `S`",
+          "target_stroke": "Đường cong mảnh mềm đối lập khối `M`",
+          "engineering_rule": "Thu mảnh 2 đầu cung trên–dưới của `S` để không che mất dáng chữ `M` (nếu cần, mở halo trắng mảnh tại điểm giao)",
+          "engineering_status": "not_client_validated"
+        },
+        {
+          "source_stroke": "**Đầu đuôi dưới bên trái `S`**",
+          "target_stroke": "**Đuôi vòng ôm đáy chân trái `M` (`V22-F`)**",
+          "engineering_rule": "Sau khi `MS` dừng hẳn, kéo dài đuôi dưới của `S` uốn cong mảnh sang trái ôm dưới chân serif trái `M`, giữ khoảng thở trắng đều (không dính bệt vào chân `M`)",
+          "engineering_status": "not_client_validated"
+        }
+      ],
+      "anatomy_source_file": "assets/lessons/dayu_swash_L07_L12/stroke-anatomy-source.md",
+      "source_transition_windows": [],
+      "reconstruction_requirement": "continuous_native_vector_60fps",
+      "uncertainty": "Finite snapshots/MP4 do not recover original Bezier topology, easing or exact source-to-crop offset. Per-stroke matching must be tested with native intermediate geometry.",
+      "failure_traps": [
+        "Swash appears before body settles",
+        "Swash root has no declared source terminal or wrong owner",
+        "Equal time per cubic causes speed change",
+        "Moving parent/body during extension",
+        "Nonzero/thick moving tip or kinked G1 root"
+      ]
+    }
+  ],
+  "rights": "Links and original analysis only. Third-party player screenshots and complete videos are not redistributed in this update.",
+  "dayu_update": {
+    "version": "2.3",
+    "source_id": "dayu_kuaishou_6_secrets_2026_12_02",
+    "observations": [
+      "O29",
+      "O30",
+      "O31",
+      "O32",
+      "O33",
+      "O34"
+    ],
+    "recipes": [
+      "V20",
+      "V21"
+    ],
+    "engineering_status": "not_client_validated"
+  },
+  "dayu_swash_update": {
+    "version": "2.4",
+    "source_id": "dayu_kuaishou_swash_L07_L12_2026_12_02",
+    "observations": [
+      "O35",
+      "O36",
+      "O37",
+      "O38",
+      "O39",
+      "O40"
+    ],
+    "recipe": "V22",
+    "engineering_status": "not_client_validated"
+  }
+}

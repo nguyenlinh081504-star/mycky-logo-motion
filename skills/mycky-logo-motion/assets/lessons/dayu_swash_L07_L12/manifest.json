@@ -1,0 +1,266 @@
+{
+  "lesson_group": "dayu_swash_L07_L12",
+  "source_id": "dayu_kuaishou_swash_L07_L12_2026_12_02",
+  "author": "大鱼品牌设计",
+  "platform": "Kuaishou",
+  "not_mycky1508_channel": true,
+  "engineering_status": "not_client_validated",
+  "source_file": "assets/lessons/dayu_swash_L07_L12/source/1796223628621_208552470073377573_443732730724764649.mp4",
+  "source_sha256": "19c4b988ca76dc0cdf6e00fb4c3f2bbd75c80e057c84f6b427f693d584f30470",
+  "source_metadata": {
+    "width": 720,
+    "height": 1556,
+    "fps": 29.62962962962963,
+    "fps_fraction": "800/27",
+    "duration": 37.8,
+    "declared_frames": 1120,
+    "codec": "h264",
+    "profile": "High",
+    "pixel_format": "yuv420p",
+    "audio": true
+  },
+  "anatomy_source_file": "assets/lessons/dayu_swash_L07_L12/stroke-anatomy-source.md",
+  "anatomy_sha256": "f0e8cad4df7b9d4ee1f262062139151d68bab8c82af6f63dea240441cc344a7d",
+  "lessons": [
+    {
+      "lesson_id": "L07",
+      "obs_id": "O35",
+      "clip_file": "assets/lessons/dayu_swash_L07_L12/clips/L07_WF_WICT_FATCT_HorizontalSwash.mp4",
+      "evidence_strip": "assets/lessons/dayu_swash_L07_L12/evidence/L07_WF_WICT_FATCT_HorizontalSwash.jpg",
+      "formula_ids": [
+        "F01",
+        "F17",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V22"
+      ],
+      "sub_pattern": "V22-A Horizontal Flag Swash",
+      "use_when": "WF (Beauty/Spa) — V22-A Horizontal Flag Swash",
+      "lesson_group": "dayu_swash_L07_L12",
+      "morph_deep_strip": "assets/lessons/dayu_swash_L07_L12/evidence/morph_deep/L07_WF_MORPH_12f.jpg",
+      "morph_deep_sha256": "95354cf14b8d59e59a4c6c48cf7d8a14ac4e6520479473938f308faa0da10af5",
+      "morph_source_window_sec": [
+        3.4,
+        5.4
+      ],
+      "dense_evidence_strip": "assets/lessons/dayu_swash_L07_L12/evidence/L07_verified_6fps.jpg",
+      "sha256": "dc7b4ae903ce4c4bb4578391f764aac9be93c4742f3e14bc10e0e590fb4f77ce",
+      "frames": 141,
+      "fps": 30.0,
+      "duration_s": 4.7,
+      "width": 720,
+      "height": 960,
+      "watch_window_sec": [
+        0.9,
+        3.2
+      ],
+      "source_author": "大鱼品牌设计",
+      "source_platform": "Kuaishou",
+      "not_mycky1508_channel": true,
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "lesson_id": "L08",
+      "obs_id": "O36",
+      "clip_file": "assets/lessons/dayu_swash_L07_L12/clips/L08_EU_UNIQUE_CrossWaveSwash.mp4",
+      "evidence_strip": "assets/lessons/dayu_swash_L07_L12/evidence/L08_EU_UNIQUE_CrossWaveSwash.jpg",
+      "formula_ids": [
+        "F01",
+        "F17",
+        "F34",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V22"
+      ],
+      "sub_pattern": "V22-B Cross-Glyph Wave Swash",
+      "use_when": "EU (Jewelry/Accessories) — V22-B Cross-Glyph Wave Swash",
+      "lesson_group": "dayu_swash_L07_L12",
+      "morph_deep_strip": "assets/lessons/dayu_swash_L07_L12/evidence/morph_deep/L08_EU_MORPH_12f.jpg",
+      "morph_deep_sha256": "c72191341f8e269fdb41164666f4ffd8e36272520e5b68451b550764d670b020",
+      "morph_source_window_sec": [
+        8.5,
+        10.7
+      ],
+      "dense_evidence_strip": "assets/lessons/dayu_swash_L07_L12/evidence/L08_verified_6fps.jpg",
+      "sha256": "58110f1d1d89351819fe03551bc56d05b9991049934fbf8f1ebb8bebbfdcf732",
+      "frames": 138,
+      "fps": 30.0,
+      "duration_s": 4.6,
+      "width": 720,
+      "height": 960,
+      "watch_window_sec": [
+        0.8,
+        3.4
+      ],
+      "source_author": "大鱼品牌设计",
+      "source_platform": "Kuaishou",
+      "not_mycky1508_channel": true,
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "lesson_id": "L09",
+      "obs_id": "O37",
+      "clip_file": "assets/lessons/dayu_swash_L07_L12/clips/L09_BJ_BOAOR_OrbitalLoopSwash.mp4",
+      "evidence_strip": "assets/lessons/dayu_swash_L07_L12/evidence/L09_BJ_BOAOR_OrbitalLoopSwash.jpg",
+      "formula_ids": [
+        "F01",
+        "F16",
+        "F27",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V22"
+      ],
+      "sub_pattern": "V22-C Orbital Hairline Envelope",
+      "use_when": "BJ (Hair Salon) — V22-C Orbital Hairline Envelope",
+      "lesson_group": "dayu_swash_L07_L12",
+      "morph_deep_strip": "assets/lessons/dayu_swash_L07_L12/evidence/morph_deep/L09_BJ_MORPH_12f.jpg",
+      "morph_deep_sha256": "5655d69bc2469d4e60ce07c48e94b299235000952a0c403cf0b95cf109311e89",
+      "morph_source_window_sec": [
+        15.7,
+        18.4
+      ],
+      "dense_evidence_strip": "assets/lessons/dayu_swash_L07_L12/evidence/L09_verified_6fps.jpg",
+      "sha256": "70e029f33c47d138d12961229cfe746ce1355281b1026954cc9885b6ddc6cd40",
+      "frames": 144,
+      "fps": 30.0,
+      "duration_s": 4.8,
+      "width": 720,
+      "height": 960,
+      "watch_window_sec": [
+        0.9,
+        3.8
+      ],
+      "source_author": "大鱼品牌设计",
+      "source_platform": "Kuaishou",
+      "not_mycky1508_channel": true,
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "lesson_id": "L10",
+      "obs_id": "O38",
+      "clip_file": "assets/lessons/dayu_swash_L07_L12/clips/L10_JW_JETAIME_CrestCurlSwash.mp4",
+      "evidence_strip": "assets/lessons/dayu_swash_L07_L12/evidence/L10_JW_JETAIME_CrestCurlSwash.jpg",
+      "formula_ids": [
+        "F01",
+        "F03",
+        "F16",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V22"
+      ],
+      "sub_pattern": "V22-D Calligraphic Crest Curl",
+      "use_when": "JW (Apparel/Fashion) — V22-D Calligraphic Crest Curl",
+      "lesson_group": "dayu_swash_L07_L12",
+      "morph_deep_strip": "assets/lessons/dayu_swash_L07_L12/evidence/morph_deep/L10_JW_MORPH_12f.jpg",
+      "morph_deep_sha256": "17c285b2a69aabebf4dd95cf3de381cf8a011acafae87a2dbfc4aa0fc3f5007b",
+      "morph_source_window_sec": [
+        21.3,
+        23.9
+      ],
+      "dense_evidence_strip": "assets/lessons/dayu_swash_L07_L12/evidence/L10_verified_6fps.jpg",
+      "sha256": "bbd14a83a903f01e2287698418d57555401fc3e4bf0be262c20c6a03e23a9efd",
+      "frames": 138,
+      "fps": 30.0,
+      "duration_s": 4.6,
+      "width": 720,
+      "height": 960,
+      "watch_window_sec": [
+        1.0,
+        3.5
+      ],
+      "source_author": "大鱼品牌设计",
+      "source_platform": "Kuaishou",
+      "not_mycky1508_channel": true,
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "lesson_id": "L11",
+      "obs_id": "O39",
+      "clip_file": "assets/lessons/dayu_swash_L07_L12/clips/L11_BQ_BOASQLAT_MirrorSpineSwash.mp4",
+      "evidence_strip": "assets/lessons/dayu_swash_L07_L12/evidence/L11_BQ_BOASQLAT_MirrorSpineSwash.jpg",
+      "formula_ids": [
+        "F02",
+        "F08",
+        "F16",
+        "F23",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V22"
+      ],
+      "sub_pattern": "V22-E Back-to-Back Mirror Spine + Dual Tail Extension",
+      "use_when": "BQ (Luxury Handbag) — V22-E Back-to-Back Mirror Spine + Dual Tail Extension",
+      "lesson_group": "dayu_swash_L07_L12",
+      "morph_deep_strip": "assets/lessons/dayu_swash_L07_L12/evidence/morph_deep/L11_BQ_MORPH_12f.jpg",
+      "morph_deep_sha256": "cc28b1a75d34bbc805647c474689aa04c5712e531211b79d48b060be492fdc91",
+      "morph_source_window_sec": [
+        27.1,
+        29.3
+      ],
+      "dense_evidence_strip": "assets/lessons/dayu_swash_L07_L12/evidence/L11_verified_6fps.jpg",
+      "sha256": "f2ef74b3e394049e0120a5e5fa35fc41c862614e66e5b7c3579d408601a01fb5",
+      "frames": 132,
+      "fps": 30.0,
+      "duration_s": 4.4,
+      "width": 720,
+      "height": 960,
+      "watch_window_sec": [
+        0.9,
+        3.1
+      ],
+      "source_author": "大鱼品牌设计",
+      "source_platform": "Kuaishou",
+      "not_mycky1508_channel": true,
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "lesson_id": "L12",
+      "obs_id": "O40",
+      "clip_file": "assets/lessons/dayu_swash_L07_L12/clips/L12_MS_MEISHUNN_UnderSweepSwash.mp4",
+      "evidence_strip": "assets/lessons/dayu_swash_L07_L12/evidence/L12_MS_MEISHUNN_UnderSweepSwash.jpg",
+      "formula_ids": [
+        "F01",
+        "F06",
+        "F17",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V22"
+      ],
+      "sub_pattern": "V22-F Under-Sweep Base Tail",
+      "use_when": "MS (Yoga/Wellness) — V22-F Under-Sweep Base Tail",
+      "lesson_group": "dayu_swash_L07_L12",
+      "morph_deep_strip": "assets/lessons/dayu_swash_L07_L12/evidence/morph_deep/L12_MS_MORPH_12f.jpg",
+      "morph_deep_sha256": "dbb788ec04796bde42814c9a7aaa56211601839e11f2e14d1ac8146c8f104a88",
+      "morph_source_window_sec": [
+        32.5,
+        34.9
+      ],
+      "dense_evidence_strip": "assets/lessons/dayu_swash_L07_L12/evidence/L12_verified_6fps.jpg",
+      "sha256": "1b3e481be7b4d58b11a0e1a697bc750dd80f06481fe7c07e882c7e7f84e7b751",
+      "frames": 150,
+      "fps": 30.0,
+      "duration_s": 5.0,
+      "width": 720,
+      "height": 960,
+      "watch_window_sec": [
+        1.0,
+        3.8
+      ],
+      "source_author": "大鱼品牌设计",
+      "source_platform": "Kuaishou",
+      "not_mycky1508_channel": true,
+      "engineering_status": "not_client_validated"
+    }
+  ]
+}
