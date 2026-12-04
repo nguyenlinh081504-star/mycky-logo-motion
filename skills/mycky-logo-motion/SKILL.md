@@ -54,6 +54,8 @@ Lab swash phải giữ silhouette serif/nét thanh–đậm của glyph tham chi
 thay bằng bộ xương stroke đều. Render và soi tiếp giáp thân–đuôi thật: test G1
 và arc-length pass vẫn có thể đi kèm khe hở hoặc contour gợn.
 
+**DAYU L13–L24 — nét chung và vòng đời nét:** khi cần chọn trụ bị hấp thụ/rút, shear trước ghép, tách trụ khỏi bowl, lật Y hay fade→draw-on, đọc [playbook sub-stroke](references/dayu-morph-shared-l13-l24.md), [operator spec](references/disappearance-operators-l13-l24.json), [visual addon](references/visual-playbook.md#dayu-shared-l13-l24) và [recipes](references/video-recipes-v22.md#dayu-shared-l13-l24). ID nguồn F43–F48 bị trùng: catalog dùng F74–F79 tương ứng, giữ F43–F48 cũ. [Manifest](assets/lessons/dayu_l13_l24/manifest.json) ghi mapping, clip/evidence/hash và adapter DRAW_ON_ACCENT. [Graph tổng hợp](references/dayu-knowledge-graph.json) giữ các lô Dayu cũ. Mốc giây clip và nguồn tách biệt; operator là đặc tả engineering, không phải mã tác giả hoặc nghiệm thu khách hàng. Khi artwork cần tách raster, phối hợp `logo-stroke-split-4k` để chuẩn bị ownership/target layers trước khi lên time; chỉ phục dựng nét che có căn cứ.
+
 ## Cổng hình học cho mọi logo mới
 
 1. **Chuẩn bị chữ:** artwork → glyph rời đầy đủ → bản đồ màu từng vai nét →

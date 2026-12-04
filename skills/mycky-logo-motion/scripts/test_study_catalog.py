@@ -26,7 +26,7 @@ class StudyCatalogTests(unittest.TestCase):
  def test_all_31_cases_have_real_evidence_and_reusable_formula(self):
   a=json.loads((S/'references/formulas.json').read_text(encoding='utf-8'))
   study=json.loads((S/'references/measured-study-v7.json').read_text(encoding='utf-8'))
-  self.assertEqual(a['count'],73);self.assertEqual(len(a['formulas']),73)
+  self.assertEqual(a['count'],len(a['formulas']));self.assertGreaterEqual(len(a['formulas']),73)
   cases=study['cases'];self.assertEqual(len(cases),31)
   self.assertEqual({x['mechanism_type'] for x in cases},set(range(1,11)))
   self.assertEqual(len({x['id'] for x in cases}),31)
@@ -121,8 +121,8 @@ class StudyCatalogTests(unittest.TestCase):
   self.assertIn('ideation-playbook.md#0-',skill)
  def test_existing_73_are_preserved_for_workflow_upgrade(self):
   a=json.loads((S/'references/formulas.json').read_text(encoding='utf-8'))
-  self.assertEqual(len(a['formulas']),73)
-  b=json.dumps(a['formulas'],ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()
+  self.assertGreaterEqual(len(a['formulas']),73)
+  b=json.dumps(a['formulas'][:73],ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()
   self.assertEqual(hashlib.sha256(b).hexdigest(),'6003604c264c25911ad30d985a74f7adbdd07652cfcf025095e3aa578bf495b0')
 
 if __name__=='__main__':unittest.main()

@@ -24,3 +24,6 @@ outputs/
 
 # Approved multi-generation radial reference set from Linh.
 !skills/mycky-logo-motion/assets/reference-library-v7/**/*.mp4
+
+# Linh explicitly requested publishing the Dayu L13-L24 lesson pack.
+!skills/mycky-logo-motion/assets/lessons/dayu_l13_l24/clips/*.mp4

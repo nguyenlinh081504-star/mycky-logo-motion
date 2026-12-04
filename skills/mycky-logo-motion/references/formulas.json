@@ -1,7 +1,7 @@
 {
   "version": 7,
   "language": "vi",
-  "count": 73,
+  "count": 79,
   "claim_boundary": "Sampled visible states/order are observed; construction steps are engineering reconstruction, not original author code. See channel-study for dense review and uncertainties.",
   "formulas": [
     {
@@ -4473,6 +4473,274 @@
         "casebook": "references/production-casebook.md",
         "limits": "R/D_box≈0.262 nhưng R/D_circle≈0.216: bbox span không là đường kính vòng tròn bao ngoài. Pre-place/birth sát nhau có vài pixel settling; không suy quỹ đạo/anchor tác giả chính xác từ một bbox."
       }
+    },
+    {
+      "id": "F74",
+      "source_formula_id": "F43",
+      "source_namespace": "dayu_l13_l24",
+      "name": "Trượt đồng trục + Khoét lõi rỗng / Shear nhập chân",
+      "features": [
+        "KD",
+        "HA",
+        "shared_stroke",
+        "stroke_lifecycle"
+      ],
+      "evidence": {
+        "type": "user_supplied_local_frame_study",
+        "lesson_ids": [
+          "L15",
+          "L21"
+        ],
+        "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+        "author": "大鱼品牌设计",
+        "not_mycky1508_channel": true
+      },
+      "requirements": [
+        "Fit source/target anatomy and crossing owners on actual artwork",
+        "Separate source timecodes from crop clock; resolve ambiguous hidden strokes before animation"
+      ],
+      "implementation": [
+        "Trụ thứ 2 hấp thụ 100% vào trụ thứ 1 (có thể shear trước khi trượt để trùng góc)."
+      ],
+      "acceptance": [
+        "Không khoét lõi hoặc xóa nét trước khi 2 trụ trùng khít hoàn toàn.",
+        "Inspect intermediate native geometry and 1x/.25x playback; numeric PASS alone does not approve motion"
+      ],
+      "avoid": "Do not erase a stroke before the measured overlap/retraction phase; do not transfer exemplar accent or fixed angle to unrelated artwork.",
+      "requires_repeated_module": false,
+      "lesson_family": "shared_stroke",
+      "lesson_guide": "references/dayu-morph-shared-l13-l24.md",
+      "engineering_status": "not_client_validated",
+      "learning_resources": {
+        "video": "assets/lessons/dayu_l13_l24/clips/L15_KD_CARTNEEN_SharedHollowStem.mp4",
+        "image": "assets/lessons/dayu_l13_l24/evidence/MICRO_V1_KD_MT_CL_L.png",
+        "operators": "references/disappearance-operators-l13-l24.json",
+        "limits": "Supplied analysis, not original author geometry."
+      }
+    },
+    {
+      "id": "F75",
+      "source_formula_id": "F44",
+      "source_namespace": "dayu_l13_l24",
+      "name": "Gập góc lục giác + Vẽ vỏ 3D bao ngoài",
+      "features": [
+        "CL",
+        "shared_stroke",
+        "stroke_lifecycle"
+      ],
+      "evidence": {
+        "type": "user_supplied_local_frame_study",
+        "lesson_ids": [
+          "L16"
+        ],
+        "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+        "author": "大鱼品牌设计",
+        "not_mycky1508_channel": true
+      },
+      "requirements": [
+        "Fit source/target anatomy and crossing owners on actual artwork",
+        "Separate source timecodes from crop clock; resolve ambiguous hidden strokes before animation"
+      ],
+      "implementation": [
+        "Không xóa nét; bẻ cong → góc 120°, sau đó draw-on khung lục giác 3D từ đỉnh."
+      ],
+      "acceptance": [
+        "Khe âm trắng giữa lõi chữ và vỏ 3D phải đều mọi cạnh.",
+        "Inspect intermediate native geometry and 1x/.25x playback; numeric PASS alone does not approve motion"
+      ],
+      "avoid": "Do not erase a stroke before the measured overlap/retraction phase; do not transfer exemplar accent or fixed angle to unrelated artwork.",
+      "requires_repeated_module": false,
+      "lesson_family": "shared_stroke",
+      "lesson_guide": "references/dayu-morph-shared-l13-l24.md",
+      "engineering_status": "not_client_validated",
+      "learning_resources": {
+        "video": "assets/lessons/dayu_l13_l24/clips/L16_CL_STONEORE_Hexagon3DWrap.mp4",
+        "image": "assets/lessons/dayu_l13_l24/evidence/MICRO_V1_KD_MT_CL_L.png",
+        "operators": "references/disappearance-operators-l13-l24.json",
+        "limits": "Supplied analysis, not original author geometry."
+      }
+    },
+    {
+      "id": "F76",
+      "source_formula_id": "F45",
+      "source_namespace": "dayu_l13_l24",
+      "name": "Lồng trục đối xứng tâm thành khiên/giáo",
+      "features": [
+        "MT",
+        "shared_stroke",
+        "stroke_lifecycle"
+      ],
+      "evidence": {
+        "type": "user_supplied_local_frame_study",
+        "lesson_ids": [
+          "L17"
+        ],
+        "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+        "author": "大鱼品牌设计",
+        "not_mycky1508_channel": true
+      },
+      "requirements": [
+        "Fit source/target anatomy and crossing owners on actual artwork",
+        "Separate source timecodes from crop clock; resolve ambiguous hidden strokes before animation"
+      ],
+      "implementation": [
+        "Không xóa nét; trục chữ `T` trượt đúng tâm `M` rồi kéo dài làm mũi giáo đáy."
+      ],
+      "acceptance": [
+        "Trục đối xứng `x = cx` khóa chặt suốt pha morph.",
+        "Inspect intermediate native geometry and 1x/.25x playback; numeric PASS alone does not approve motion"
+      ],
+      "avoid": "Do not erase a stroke before the measured overlap/retraction phase; do not transfer exemplar accent or fixed angle to unrelated artwork.",
+      "requires_repeated_module": false,
+      "lesson_family": "shared_stroke",
+      "lesson_guide": "references/dayu-morph-shared-l13-l24.md",
+      "engineering_status": "not_client_validated",
+      "learning_resources": {
+        "video": "assets/lessons/dayu_l13_l24/clips/L17_MT_ONLYTHEMEMBERS_CenterSpineCrest.mp4",
+        "image": "assets/lessons/dayu_l13_l24/evidence/MICRO_V1_KD_MT_CL_L.png",
+        "operators": "references/disappearance-operators-l13-l24.json",
+        "limits": "Supplied analysis, not original author geometry."
+      }
+    },
+    {
+      "id": "F77",
+      "source_formula_id": "F46",
+      "source_namespace": "dayu_l13_l24",
+      "name": "Fade chữ khối → Draw-on thư pháp đơn → Xoay Z 180° + Accent",
+      "features": [
+        "L",
+        "shared_stroke",
+        "stroke_lifecycle"
+      ],
+      "evidence": {
+        "type": "user_supplied_local_frame_study",
+        "lesson_ids": [
+          "L18"
+        ],
+        "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+        "author": "大鱼品牌设计",
+        "not_mycky1508_channel": true
+      },
+      "requirements": [
+        "Fit source/target anatomy and crossing owners on actual artwork",
+        "Separate source timecodes from crop clock; resolve ambiguous hidden strokes before animation"
+      ],
+      "implementation": [
+        "Toàn bộ chữ vuông fade trắng, thay bằng 1 đường bút thư pháp liên tục rồi xoay 180°."
+      ],
+      "acceptance": [
+        "Hoàn thành draw-on trước khi xoay; chấm đầu + vòng bao xuất hiện cuối cùng.",
+        "Inspect intermediate native geometry and 1x/.25x playback; numeric PASS alone does not approve motion"
+      ],
+      "avoid": "Do not erase a stroke before the measured overlap/retraction phase; do not transfer exemplar accent or fixed angle to unrelated artwork.",
+      "requires_repeated_module": false,
+      "lesson_family": "shared_stroke",
+      "lesson_guide": "references/dayu-morph-shared-l13-l24.md",
+      "engineering_status": "not_client_validated",
+      "learning_resources": {
+        "video": "assets/lessons/dayu_l13_l24/clips/L18_L_NVSE_Calligraphic180Dancer.mp4",
+        "image": "assets/lessons/dayu_l13_l24/evidence/MICRO_V1_KD_MT_CL_L.png",
+        "operators": "references/disappearance-operators-l13-l24.json",
+        "limits": "Supplied analysis, not original author geometry."
+      }
+    },
+    {
+      "id": "F78",
+      "source_formula_id": "F47",
+      "source_namespace": "dayu_l13_l24",
+      "name": "Lật 3D Y-axis / Đối xứng điểm + Ghép trụ chung hoặc trụ đôi",
+      "features": [
+        "DD",
+        "DL",
+        "shared_stroke",
+        "stroke_lifecycle"
+      ],
+      "evidence": {
+        "type": "user_supplied_local_frame_study",
+        "lesson_ids": [
+          "L19",
+          "L23"
+        ],
+        "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+        "author": "大鱼品牌设计",
+        "not_mycky1508_channel": true
+      },
+      "requirements": [
+        "Fit source/target anatomy and crossing owners on actual artwork",
+        "Separate source timecodes from crop clock; resolve ambiguous hidden strokes before animation"
+      ],
+      "implementation": [
+        "Trụ đứng `D` trùng khít trụ kia (`L19`) hoặc tách khỏi bụng để ghép song song tạo trục đôi (`L23`)."
+      ],
+      "acceptance": [
+        "Quá trình lật Y phải thấy độ mỏng chiếu cạnh (`cos θ`), không tráo trực tiếp.",
+        "Inspect intermediate native geometry and 1x/.25x playback; numeric PASS alone does not approve motion"
+      ],
+      "avoid": "Do not erase a stroke before the measured overlap/retraction phase; do not transfer exemplar accent or fixed angle to unrelated artwork.",
+      "requires_repeated_module": false,
+      "lesson_family": "shared_stroke",
+      "lesson_guide": "references/dayu-morph-shared-l13-l24.md",
+      "engineering_status": "not_client_validated",
+      "learning_resources": {
+        "video": "assets/lessons/dayu_l13_l24/clips/L19_DD_DUDHI_3DFlipSharedCentralSpine.mp4",
+        "image": "assets/lessons/dayu_l13_l24/evidence/MICRO_V2_SHARED_STROKE_6.png",
+        "operators": "references/disappearance-operators-l13-l24.json",
+        "limits": "Supplied analysis, not original author geometry."
+      }
+    },
+    {
+      "id": "F79",
+      "source_formula_id": "F48",
+      "source_namespace": "dayu_l13_l24",
+      "name": "Thu hồi trụ biên / thân ngắn để tạo chữ chung lõi (`V`/`/`/`\\`)",
+      "features": [
+        "VM",
+        "XY",
+        "KM",
+        "shared_stroke",
+        "stroke_lifecycle"
+      ],
+      "evidence": {
+        "type": "user_supplied_local_frame_study",
+        "lesson_ids": [
+          "L20",
+          "L22",
+          "L24"
+        ],
+        "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+        "author": "大鱼品牌设计",
+        "not_mycky1508_channel": true
+      },
+      "requirements": [
+        "Fit source/target anatomy and crossing owners on actual artwork",
+        "Separate source timecodes from crop clock; resolve ambiguous hidden strokes before animation"
+      ],
+      "implementation": [
+        "Trụ trái `M` rút thành mấu serif đáy (`L20`), thân dưới `Y` rút vào chéo `/` (`L22`), trụ trái `M` nhập vào trụ `K` (`L24`)."
+      ],
+      "acceptance": [
+        "Góc chéo phải khớp nhau trước khi nét dư bắt đầu rút; giữ nguyên khoảng âm tách nét.",
+        "Inspect intermediate native geometry and 1x/.25x playback; numeric PASS alone does not approve motion"
+      ],
+      "avoid": "Do not erase a stroke before the measured overlap/retraction phase; do not transfer exemplar accent or fixed angle to unrelated artwork.",
+      "requires_repeated_module": false,
+      "lesson_family": "shared_stroke",
+      "lesson_guide": "references/dayu-morph-shared-l13-l24.md",
+      "engineering_status": "not_client_validated",
+      "learning_resources": {
+        "video": "assets/lessons/dayu_l13_l24/clips/L20_VM_VMANYING_AbsorbLeftStemSharedV.mp4",
+        "image": "assets/lessons/dayu_l13_l24/evidence/MICRO_V2_SHARED_STROKE_6.png",
+        "operators": "references/disappearance-operators-l13-l24.json",
+        "limits": "Supplied analysis, not original author geometry."
+      }
     }
-  ]
+  ],
+  "dayu_source_formula_id_map": {
+    "F43": "F74",
+    "F44": "F75",
+    "F45": "F76",
+    "F46": "F77",
+    "F47": "F78",
+    "F48": "F79"
+  }
 }

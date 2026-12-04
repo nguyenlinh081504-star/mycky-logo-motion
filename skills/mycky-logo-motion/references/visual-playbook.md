@@ -446,3 +446,25 @@ phân vai chỗ giao và kiểm khe. [Lab V22](video-recipe-lab.html#v22Card).
 | Thân chéo giữa của `S` | **Trục đan trùng khe chữ V của `M`** | Trượt `S` vào chính giữa tâm `M` sao cho đoạn xiên chéo của `S` nằm khớp đúng hướng nét xiên xuống ở khe V của `M`, vòng trên `S` đội lên đỉnh giữa `M` |
 | Vòng trên & vòng dưới `S` | Đường cong mảnh mềm đối lập khối `M` | Thu mảnh 2 đầu cung trên–dưới của `S` để không che mất dáng chữ `M` (nếu cần, mở halo trắng mảnh tại điểm giao) |
 | **Đầu đuôi dưới bên trái `S`** | **Đuôi vòng ôm đáy chân trái `M` (`V22-F`)** | Sau khi `MS` dừng hẳn, kéo dài đuôi dưới của `S` uốn cong mảnh sang trái ôm dưới chân serif trái `M`, giữ khoảng thở trắng đều (không dính bệt vào chân `M`) |
+
+
+<a id="dayu-shared-l13-l24"></a>
+## Dayu L13–L24: shared stroke / disappearance
+
+**ID của gói nguồn khác catalog:** F43 → F74; F44 → F75; F45 → F76; F46 → F77; F47 → F78; F48 → F79. F43–F48 cũ giữ nguyên. Các tên F43–F48 trong playbook/spec nguồn thuộc namespace `dayu_l13_l24`; dùng ID canonical trên khi gọi catalog.
+
+## Bổ sung từ Dayu L13–L24 — Họ Tạo Nét Dùng Chung & Quy Luật Chọn Nét Biến Mất
+
+- **Họ 8 — Shared-Stem Collinear Merge (`L15 KD`, `L19 DD`, `L21 HA`, `L23 DL`)**:
+  Với L15/L19/L21, hai trụ (có thể sau shear/flip) trượt chồng khít thành một trụ chung; chỉ khoét rỗng sau khi nhập xong. **L23 DL là nhánh khác:** `DETACH_MIGRATE` + lật bowl, giữ hai trụ song song riêng và khe âm; không bắt trùng trục/100% overlap, không xóa trụ. Đây là hiệu chỉnh câu gộp trong addon nguồn theo playbook/spec chi tiết.
+- **Họ 9 — Boundary-Stem Retraction & Shared Diagonal (`L20 VM`, `L22 XY`, `L24 KM`)**:
+  Khi chữ 1 khớp trọn vào góc/lõi chữ 2, **chỉ xóa đúng 1 nét dư thừa cụ thể** (trụ trái `M`, thân dưới `Y`) bằng cách **thu hồi mượt hoặc hấp thụ khi chồng nét**, giữ lại mấu chân serif cân bằng (như `L20 VM`).
+- **Họ 10 — Geometric Crest / 3D Frame & Single-Stroke 180° Flip (`L16 CL`, `L17 MT`, `L18 L`)**:
+  Không xóa nét khi dựng khối cứng (`C+L` bẻ lục giác + vẽ vỏ 3D; `M+T` đưa `T` vào trục giữa); riêng chữ đơn chuyển nhân vật (`L → dancer`) dùng fade chữ khối + draw-on 1 nét thư pháp + xoay Z 180° + accent.
+
+Xem bảng giải phẫu chi tiết & 5 quy luật chọn nét biến mất tại [playbook chi tiết](dayu-morph-shared-l13-l24.md).
+
+
+[12 clips + evidence và hash](../assets/lessons/dayu_l13_l24/manifest.json) · [Operator spec](disappearance-operators-l13-l24.json) · [Graph tổng hợp](dayu-knowledge-graph.json). Nguồn Dayu, không phải @mycky1508. Các mốc giây/góc thuộc phân tích được cung cấp; đo lại trên artwork mới.
+
+**Hiệu chỉnh xung đột nguồn:** L14 dùng F01+F34 trong catalog; F06 nguồn không phù hợp vì F06 hiện là radial S. L24 áp dụng `SLIDE_ABSORB`/LAW_1, không rút trụ về serif như nhãn graph nguồn. Bản playbook và JSON spec giữ nguyên; xem `source_conflicts` trong manifest.

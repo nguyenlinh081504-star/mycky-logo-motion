@@ -1,0 +1,25 @@
+{
+  "exclusive_classes": ["A", "B", "SHARED_BAR", "RING"],
+  "scope_mask_key": null,
+  "shared_owners": {"SHARED_BAR": ["A", "B"]},
+  "allow_small_islands_classes": [],
+  "colors_bgr": {
+    "A": [35, 55, 225], "B": [225, 115, 25],
+    "SHARED_BAR": [0, 145, 245], "RING": [35, 165, 55]
+  },
+  "junction_rois": [{"id": "J1_TOP_CROSS", "roi": [120, 160, 220, 250]}],
+  "roles": {
+    "A": {
+      "owner": "A", "provenance": "inferred",
+      "occlusion": [{
+        "junction_id": "J1_TOP_CROSS", "other_role": "B", "relation": "unknown",
+        "provenance": "inferred", "evidence": "Replace with visible evidence or a local clarification."
+      }]
+    },
+    "B": {"owner": "B", "provenance": "inferred", "occlusion": []},
+    "RING": {"owner": "RING", "provenance": "inferred", "occlusion": []}
+  },
+  "boundaries": [],
+  "reconstructed_assets": [],
+  "geometry": {"notes": "Adapt class list, ROI and ownership to source. Add fitted boundaries with explicit evidence/provenance. Omitted pivots default to inferred core centroids. Never put reconstructed hidden pixels in exclusive masks."}
+}

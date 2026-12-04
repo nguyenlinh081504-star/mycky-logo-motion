@@ -293,6 +293,152 @@
         "visual_lab_source": "scripts/dayu-swash-native-geometry.json",
         "visual_lab_original_author_vector": false
       }
+    },
+    {
+      "id": "dayu_morph_L13_L18_20261204",
+      "source_id": "dayu_morph_L13_L18_20261204",
+      "kind": "video",
+      "origin": "local_upload",
+      "author": "大鱼品牌设计",
+      "reported_source": "1796369790720_208552470073377573_443732730724764649.mp4 (45.50s, 720x1280, 30fps, Dayu Shape-Morph & Combination)",
+      "source_original_supplied": false,
+      "local_clips": [
+        {
+          "file": "assets/lessons/dayu_l13_l24/clips/L13_JY_JUNYUNJIANGKANG_CrossInterlock.mp4",
+          "sha256": "dd668fae2eef03247a6e7c41055f38606abdfb942841c8a66b8b1afcf5f2b32d"
+        },
+        {
+          "file": "assets/lessons/dayu_l13_l24/clips/L14_SF_FASAINI_SerifCrownDiamond.mp4",
+          "sha256": "8dbfad2998e22b06adb16a97c0e5c7415887501f3c2e93cd16764058b55f9e2e"
+        },
+        {
+          "file": "assets/lessons/dayu_l13_l24/clips/L15_KD_CARTNEEN_SharedHollowStem.mp4",
+          "sha256": "4406e9fb1add9143594e6064d0d6ecd98f183a72894ce2ff84d4d8ccf8af9ba6"
+        },
+        {
+          "file": "assets/lessons/dayu_l13_l24/clips/L16_CL_STONEORE_Hexagon3DWrap.mp4",
+          "sha256": "964be658b6168ba87ed289e2c1c90dcebecb6d5c7b1c3232660efe30cfe56cd9"
+        },
+        {
+          "file": "assets/lessons/dayu_l13_l24/clips/L17_MT_ONLYTHEMEMBERS_CenterSpineCrest.mp4",
+          "sha256": "7e7eebd2dc6b57a7fc03ee63f431e41ce488148cf543144de55a0df0c8eac1ef"
+        },
+        {
+          "file": "assets/lessons/dayu_l13_l24/clips/L18_L_NVSE_Calligraphic180Dancer.mp4",
+          "sha256": "bb65eaefedb0aae0fd868bbb4d441f79891a291af6ac409cc70395ab6cf9c381"
+        }
+      ],
+      "not_mycky1508_channel": true,
+      "engineering_status": "not_client_validated",
+      "review_method": "Supplied micro evidence visually inspected; all local clips decoded; source metadata/timecodes retained as supplied, original videos absent.",
+      "upload_scope": "clips_and_frame_evidence_only",
+      "url": null,
+      "duration": 45.5,
+      "duration_basis": "supplied_original_source_metadata_not_probed",
+      "reviewed_window": [
+        1.15,
+        38.0
+      ],
+      "reviewed_windows": [
+        [
+          1.15,
+          3.8
+        ],
+        [
+          4.95,
+          9.6
+        ],
+        [
+          13.0,
+          17.6
+        ],
+        [
+          18.8,
+          23.0
+        ],
+        [
+          24.0,
+          28.6
+        ],
+        [
+          31.83,
+          38.0
+        ]
+      ],
+      "reviewed_window_basis": "supplied_source_timecodes_on_frame_evidence; original source not available; crop offsets unknown"
+    },
+    {
+      "id": "dayu_shared_L19_L24_20261204",
+      "source_id": "dayu_shared_L19_L24_20261204",
+      "kind": "video",
+      "origin": "local_upload",
+      "author": "大鱼品牌设计",
+      "reported_source": "1796369790718_208552470073377573_443732730724764649.mp4 (44.17s, 720x1280, 30fps, Dayu Shared-Stroke Creation)",
+      "source_original_supplied": false,
+      "local_clips": [
+        {
+          "file": "assets/lessons/dayu_l13_l24/clips/L19_DD_DUDHI_3DFlipSharedCentralSpine.mp4",
+          "sha256": "f9ecda5f1959bd4a0d5c5fd88c8a8b092771ff4d258d9f3cf3798fa436e2de71"
+        },
+        {
+          "file": "assets/lessons/dayu_l13_l24/clips/L20_VM_VMANYING_AbsorbLeftStemSharedV.mp4",
+          "sha256": "1eadd82810740ad2d36aecc091cdb22c6471d1aed7386008964c7d33503d4b94"
+        },
+        {
+          "file": "assets/lessons/dayu_l13_l24/clips/L21_HA_HOEIALITE_ShearMergeSharedLeg.mp4",
+          "sha256": "6b1ea12a56f5c1bf6dd49be277aec87bb32e4c5dc8b8fc55996f3552cdb7f972"
+        },
+        {
+          "file": "assets/lessons/dayu_l13_l24/clips/L22_XY_HUAXIYU_DropYStemSharedDiag.mp4",
+          "sha256": "bbb3861430a0650ef8fbe58d1aaff353be6f4360c34fc070d4bb84e47178f7dd"
+        },
+        {
+          "file": "assets/lessons/dayu_l13_l24/clips/L23_DL_DALITLIERO_DetachFlipDoubleStem.mp4",
+          "sha256": "5dd1e6fc7ac5660650fd505f9dae43ddd0b292b1cca68027b93d47aacb379505"
+        },
+        {
+          "file": "assets/lessons/dayu_l13_l24/clips/L24_KM_KAIMANN_DropMStemSharedDiag.mp4",
+          "sha256": "7a3c870e53601fccce8740ef3e0b0fd7e3ca16990b63d4abc651492caa5f9250"
+        }
+      ],
+      "not_mycky1508_channel": true,
+      "engineering_status": "not_client_validated",
+      "review_method": "Supplied micro evidence visually inspected; all local clips decoded; source metadata/timecodes retained as supplied, original videos absent.",
+      "upload_scope": "clips_and_frame_evidence_only",
+      "url": null,
+      "duration": 44.17,
+      "duration_basis": "supplied_original_source_metadata_not_probed",
+      "reviewed_window": [
+        0.9,
+        36.2
+      ],
+      "reviewed_windows": [
+        [
+          0.9,
+          4.7
+        ],
+        [
+          6.49,
+          10.6
+        ],
+        [
+          14.4,
+          18.0
+        ],
+        [
+          19.69,
+          23.8
+        ],
+        [
+          26.43,
+          30.2
+        ],
+        [
+          32.0,
+          36.2
+        ]
+      ],
+      "reviewed_window_basis": "supplied_source_timecodes_on_frame_evidence; original source not available; crop offsets unknown"
     }
   ],
   "observations": [
@@ -1560,6 +1706,730 @@
         "Moving parent/body during extension",
         "Nonzero/thick moving tip or kinked G1 root"
       ]
+    },
+    {
+      "id": "O41",
+      "lesson_id": "L13",
+      "brand": "JUNYUNJIANGKANG",
+      "letters": "JY",
+      "timecode": "01.15-03.80",
+      "status": "observed_from_30fps_frames",
+      "formula_mapping": "F01+F14+F17",
+      "disappeared_or_merged_stroke": "none",
+      "key_mechanism": "Cross-interlock serif morph with clean halo crossing",
+      "formula_ids": [
+        "F01",
+        "F14",
+        "F17"
+      ],
+      "source_formula_mapping": "F01+F14+F17",
+      "source": "dayu_morph_L13_L18_20261204",
+      "source_id": "dayu_morph_L13_L18_20261204",
+      "window": [
+        1.15,
+        3.8
+      ],
+      "source_window_sec": [
+        1.15,
+        3.8
+      ],
+      "source_to_clip_offset_sec": null,
+      "clip_file": "assets/lessons/dayu_l13_l24/clips/L13_JY_JUNYUNJIANGKANG_CrossInterlock.mp4",
+      "evidence": "assets/lessons/dayu_l13_l24/evidence/MICRO_V1_JY_SF.png",
+      "engineering_status": "not_client_validated",
+      "not_mycky1508_channel": true,
+      "client_validated": false,
+      "claim": "supplied_sampled_visible_states",
+      "observed": "Cross-interlock serif morph with clean halo crossing",
+      "stroke_anatomy": [
+        {
+          "name": "J_shaft",
+          "op": "KEEP_MORPH",
+          "note": "Tilt -30 deg parallel to Y_left_arm, cross Y with halo gap"
+        },
+        {
+          "name": "J_hook",
+          "op": "KEEP_MORPH",
+          "note": "Thin serif sweep hugging Y base"
+        },
+        {
+          "name": "Y_arms_stem",
+          "op": "KEEP_MORPH",
+          "note": "High-contrast serif (thick left arm, thin right arm)"
+        }
+      ],
+      "disappeared_strokes": [],
+      "engineering_inference": "Sub-stroke operators, exact angles and lifecycle schedules are supplied engineering interpretations. Fit source/target geometry, owner and phase to each new artwork; source-to-clip offset is not measured.",
+      "operator_spec": "references/disappearance-operators-l13-l24.json",
+      "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+      "recipe_ids": [
+        "DAYU_SHARED_L13_L24"
+      ],
+      "continuity": "sampled_motion",
+      "uncertainty": "Finite frame studies do not recover exact control points, easing or original crop offset."
+    },
+    {
+      "id": "O42",
+      "lesson_id": "L14",
+      "brand": "FASAINI",
+      "letters": "SF",
+      "timecode": "04.95-09.60",
+      "status": "observed_from_30fps_frames",
+      "formula_mapping": "F01+F34",
+      "disappeared_or_merged_stroke": "F crossbar tip -> diamond",
+      "key_mechanism": "Calligraphic serif SF + crown top + diamond tip",
+      "formula_ids": [
+        "F01",
+        "F34"
+      ],
+      "source_formula_mapping": "F01+F06+F34",
+      "source": "dayu_morph_L13_L18_20261204",
+      "source_id": "dayu_morph_L13_L18_20261204",
+      "window": [
+        4.95,
+        9.6
+      ],
+      "source_window_sec": [
+        4.95,
+        9.6
+      ],
+      "source_to_clip_offset_sec": null,
+      "clip_file": "assets/lessons/dayu_l13_l24/clips/L14_SF_FASAINI_SerifCrownDiamond.mp4",
+      "evidence": "assets/lessons/dayu_l13_l24/evidence/MICRO_V1_JY_SF.png",
+      "engineering_status": "not_client_validated",
+      "not_mycky1508_channel": true,
+      "client_validated": false,
+      "claim": "supplied_sampled_visible_states",
+      "observed": "Calligraphic serif SF + crown top + diamond tip",
+      "stroke_anatomy": [
+        {
+          "name": "S_body",
+          "op": "KEEP_MORPH",
+          "note": "Lower belly hugs F_stem left edge with crisp white gap, flares left at base"
+        },
+        {
+          "name": "F_stem_bars",
+          "op": "KEEP_MORPH",
+          "note": "Serif base flares right symmetrically; mid bar tip morphs to diamond at 8.27s"
+        },
+        {
+          "name": "Crown",
+          "op": "DRAW_ON_ACCENT",
+          "note": "Appears at 7.20s AFTER SF locks"
+        }
+      ],
+      "disappeared_strokes": [
+        "F_mid_bar_right_tip (replaced by diamond)"
+      ],
+      "engineering_inference": "Sub-stroke operators, exact angles and lifecycle schedules are supplied engineering interpretations. Fit source/target geometry, owner and phase to each new artwork; source-to-clip offset is not measured.",
+      "operator_spec": "references/disappearance-operators-l13-l24.json",
+      "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+      "recipe_ids": [
+        "DAYU_SHARED_L13_L24"
+      ],
+      "continuity": "sampled_motion",
+      "uncertainty": "Finite frame studies do not recover exact control points, easing or original crop offset.",
+      "formula_mapping_correction": "Supplied F06 denotes S radial swirl in this catalog and requires repetition; L14 micro evidence shows nonrepeating S serif contour with F and later crown/diamond. Use F01+F34; retain original source mapping."
+    },
+    {
+      "id": "O43",
+      "lesson_id": "L15",
+      "brand": "CARTNEEN",
+      "letters": "KD",
+      "timecode": "13.00-17.60",
+      "status": "observed_from_30fps_frames",
+      "formula_mapping": "F74",
+      "disappeared_or_merged_stroke": "D vertical stem absorbed into K stem -> hollow core",
+      "key_mechanism": "Red highlight shared vertical stems then overlap & hollow",
+      "formula_ids": [
+        "F74"
+      ],
+      "source_formula_mapping": "F43",
+      "source": "dayu_morph_L13_L18_20261204",
+      "source_id": "dayu_morph_L13_L18_20261204",
+      "window": [
+        13.0,
+        17.6
+      ],
+      "source_window_sec": [
+        13.0,
+        17.6
+      ],
+      "source_to_clip_offset_sec": null,
+      "clip_file": "assets/lessons/dayu_l13_l24/clips/L15_KD_CARTNEEN_SharedHollowStem.mp4",
+      "evidence": "assets/lessons/dayu_l13_l24/evidence/MICRO_V1_KD_MT_CL_L.png",
+      "engineering_status": "not_client_validated",
+      "not_mycky1508_channel": true,
+      "client_validated": false,
+      "claim": "supplied_sampled_visible_states",
+      "observed": "Red highlight shared vertical stems then overlap & hollow",
+      "stroke_anatomy": [
+        {
+          "name": "K_stem",
+          "op": "PUNCH_HOLLOW",
+          "note": "Highlighted RED at 14.97s; hollows after D_stem overlaps 100% at 16.13s"
+        },
+        {
+          "name": "D_stem",
+          "op": "SLIDE_ABSORB",
+          "note": "Highlighted RED at 14.97s; slides left onto K_stem at 15.89-16.13s"
+        },
+        {
+          "name": "K_diagonals_D_bowl",
+          "op": "KEEP_MORPH",
+          "note": "Serif contrast; K lower tail pierces slightly below D base"
+        }
+      ],
+      "disappeared_strokes": [
+        "D_vertical_stem (absorbed into K_stem then hollowed)"
+      ],
+      "engineering_inference": "Sub-stroke operators, exact angles and lifecycle schedules are supplied engineering interpretations. Fit source/target geometry, owner and phase to each new artwork; source-to-clip offset is not measured.",
+      "operator_spec": "references/disappearance-operators-l13-l24.json",
+      "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+      "recipe_ids": [
+        "DAYU_SHARED_L13_L24"
+      ],
+      "continuity": "sampled_motion",
+      "uncertainty": "Finite frame studies do not recover exact control points, easing or original crop offset."
+    },
+    {
+      "id": "O44",
+      "lesson_id": "L16",
+      "brand": "C.L STONE ORE",
+      "letters": "CL",
+      "timecode": "18.80-23.00",
+      "status": "observed_from_30fps_frames",
+      "formula_mapping": "F75",
+      "disappeared_or_merged_stroke": "none",
+      "key_mechanism": "120-deg hexagonal morph + 3D outer hex frame draw-on",
+      "formula_ids": [
+        "F75"
+      ],
+      "source_formula_mapping": "F44",
+      "source": "dayu_morph_L13_L18_20261204",
+      "source_id": "dayu_morph_L13_L18_20261204",
+      "window": [
+        18.8,
+        23.0
+      ],
+      "source_window_sec": [
+        18.8,
+        23.0
+      ],
+      "source_to_clip_offset_sec": null,
+      "clip_file": "assets/lessons/dayu_l13_l24/clips/L16_CL_STONEORE_Hexagon3DWrap.mp4",
+      "evidence": "assets/lessons/dayu_l13_l24/evidence/MICRO_V1_KD_MT_CL_L.png",
+      "engineering_status": "not_client_validated",
+      "not_mycky1508_channel": true,
+      "client_validated": false,
+      "claim": "supplied_sampled_visible_states",
+      "observed": "120-deg hexagonal morph + 3D outer hex frame draw-on",
+      "stroke_anatomy": [
+        {
+          "name": "C_curve",
+          "op": "KEEP_MORPH",
+          "note": "Straighten into 3-segment 120-deg hexagonal half"
+        },
+        {
+          "name": "L_body",
+          "op": "KEEP_MORPH",
+          "note": "Tilt bottom bar +30 deg to match 120-deg hex"
+        },
+        {
+          "name": "Hex_3D_frame",
+          "op": "DRAW_ON_ACCENT",
+          "note": "Draws from top apex downwards with uniform negative-space gap"
+        }
+      ],
+      "disappeared_strokes": [],
+      "engineering_inference": "Sub-stroke operators, exact angles and lifecycle schedules are supplied engineering interpretations. Fit source/target geometry, owner and phase to each new artwork; source-to-clip offset is not measured.",
+      "operator_spec": "references/disappearance-operators-l13-l24.json",
+      "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+      "recipe_ids": [
+        "DAYU_SHARED_L13_L24"
+      ],
+      "continuity": "sampled_motion",
+      "uncertainty": "Finite frame studies do not recover exact control points, easing or original crop offset."
+    },
+    {
+      "id": "O45",
+      "lesson_id": "L17",
+      "brand": "ONLY THE MEMBERS",
+      "letters": "MT",
+      "timecode": "24.00-28.60",
+      "status": "observed_from_30fps_frames",
+      "formula_mapping": "F76",
+      "disappeared_or_merged_stroke": "none",
+      "key_mechanism": "T slides to exact center spine of M -> symmetric shield crest",
+      "formula_ids": [
+        "F76"
+      ],
+      "source_formula_mapping": "F45",
+      "source": "dayu_morph_L13_L18_20261204",
+      "source_id": "dayu_morph_L13_L18_20261204",
+      "window": [
+        24.0,
+        28.6
+      ],
+      "source_window_sec": [
+        24.0,
+        28.6
+      ],
+      "source_to_clip_offset_sec": null,
+      "clip_file": "assets/lessons/dayu_l13_l24/clips/L17_MT_ONLYTHEMEMBERS_CenterSpineCrest.mp4",
+      "evidence": "assets/lessons/dayu_l13_l24/evidence/MICRO_V1_KD_MT_CL_L.png",
+      "engineering_status": "not_client_validated",
+      "not_mycky1508_channel": true,
+      "client_validated": false,
+      "claim": "supplied_sampled_visible_states",
+      "observed": "T slides to exact center spine of M -> symmetric shield crest",
+      "stroke_anatomy": [
+        {
+          "name": "T_stem",
+          "op": "KEEP_MORPH",
+          "note": "Slides to exact M center x=cx and extends down as central spear"
+        },
+        {
+          "name": "T_crossbar",
+          "op": "KEEP_MORPH",
+          "note": "Bends into angled crest crown"
+        },
+        {
+          "name": "M_body",
+          "op": "KEEP_MORPH",
+          "note": "Tapers outer legs symmetrically around T spine"
+        }
+      ],
+      "disappeared_strokes": [],
+      "engineering_inference": "Sub-stroke operators, exact angles and lifecycle schedules are supplied engineering interpretations. Fit source/target geometry, owner and phase to each new artwork; source-to-clip offset is not measured.",
+      "operator_spec": "references/disappearance-operators-l13-l24.json",
+      "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+      "recipe_ids": [
+        "DAYU_SHARED_L13_L24"
+      ],
+      "continuity": "sampled_motion",
+      "uncertainty": "Finite frame studies do not recover exact control points, easing or original crop offset."
+    },
+    {
+      "id": "O46",
+      "lesson_id": "L18",
+      "brand": "NVSE",
+      "letters": "L",
+      "timecode": "31.83-38.00",
+      "status": "observed_from_30fps_frames",
+      "formula_mapping": "F77",
+      "disappeared_or_merged_stroke": "Block L fades out -> single calligraphic stroke draw-on",
+      "key_mechanism": "Calligraphic L draw-on -> 180 deg Z rotate -> head dot + outer ring",
+      "formula_ids": [
+        "F77"
+      ],
+      "source_formula_mapping": "F46",
+      "source": "dayu_morph_L13_L18_20261204",
+      "source_id": "dayu_morph_L13_L18_20261204",
+      "window": [
+        31.83,
+        38.0
+      ],
+      "source_window_sec": [
+        31.83,
+        38.0
+      ],
+      "source_to_clip_offset_sec": null,
+      "clip_file": "assets/lessons/dayu_l13_l24/clips/L18_L_NVSE_Calligraphic180Dancer.mp4",
+      "evidence": "assets/lessons/dayu_l13_l24/evidence/MICRO_V1_KD_MT_CL_L.png",
+      "engineering_status": "not_client_validated",
+      "not_mycky1508_channel": true,
+      "client_validated": false,
+      "claim": "supplied_sampled_visible_states",
+      "observed": "Calligraphic L draw-on -> 180 deg Z rotate -> head dot + outer ring",
+      "stroke_anatomy": [
+        {
+          "name": "Block_L",
+          "op": "FADE_SWAP_DRAWON",
+          "note": "Fades out at 32.10s while calligraphic L draws on 32.10-32.99s"
+        },
+        {
+          "name": "Calligraphic_L",
+          "op": "ROTATE_Z_180",
+          "note": "Rotates 180 deg Z at 33.21-33.43s into dancer torso"
+        },
+        {
+          "name": "Head_dot_and_ring",
+          "op": "DRAW_ON_ACCENT",
+          "note": "Dot pops at 34.91s; outer brush circle draws CCW 35.94-36.97s"
+        }
+      ],
+      "disappeared_strokes": [
+        "Block_sans_L (full fade swap)"
+      ],
+      "engineering_inference": "Sub-stroke operators, exact angles and lifecycle schedules are supplied engineering interpretations. Fit source/target geometry, owner and phase to each new artwork; source-to-clip offset is not measured.",
+      "operator_spec": "references/disappearance-operators-l13-l24.json",
+      "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+      "recipe_ids": [
+        "DAYU_SHARED_L13_L24"
+      ],
+      "continuity": "sampled_motion",
+      "uncertainty": "Finite frame studies do not recover exact control points, easing or original crop offset."
+    },
+    {
+      "id": "O47",
+      "lesson_id": "L19",
+      "brand": "DUDHI",
+      "letters": "DD",
+      "timecode": "00.90-04.70",
+      "status": "observed_from_30fps_frames",
+      "formula_mapping": "F78",
+      "disappeared_or_merged_stroke": "D1 stem absorbed into D2 stem (blue highlight)",
+      "key_mechanism": "D1 3D/point flip -> central shared vertical spine + interlocking ovals",
+      "formula_ids": [
+        "F78"
+      ],
+      "source_formula_mapping": "F47",
+      "source": "dayu_shared_L19_L24_20261204",
+      "source_id": "dayu_shared_L19_L24_20261204",
+      "window": [
+        0.9,
+        4.7
+      ],
+      "source_window_sec": [
+        0.9,
+        4.7
+      ],
+      "source_to_clip_offset_sec": null,
+      "clip_file": "assets/lessons/dayu_l13_l24/clips/L19_DD_DUDHI_3DFlipSharedCentralSpine.mp4",
+      "evidence": "assets/lessons/dayu_l13_l24/evidence/MICRO_V2_SHARED_STROKE_6.png",
+      "engineering_status": "not_client_validated",
+      "not_mycky1508_channel": true,
+      "client_validated": false,
+      "claim": "supplied_sampled_visible_states",
+      "observed": "D1 3D/point flip -> central shared vertical spine + interlocking ovals",
+      "stroke_anatomy": [
+        {
+          "name": "D1_body",
+          "op": "FLIP_3D_Y",
+          "note": "Point-symmetry flip visible edge-on at 2.02s"
+        },
+        {
+          "name": "D1_stem",
+          "op": "SLIDE_ABSORB",
+          "note": "Merges 100% into D2_stem -> BLUE shared spine at 2.75s"
+        },
+        {
+          "name": "D1_D2_bowls",
+          "op": "KEEP_MORPH",
+          "note": "Interlock with clean white halo gap at crossings"
+        }
+      ],
+      "disappeared_strokes": [
+        "D1_vertical_stem (absorbed into D2_stem)"
+      ],
+      "engineering_inference": "Sub-stroke operators, exact angles and lifecycle schedules are supplied engineering interpretations. Fit source/target geometry, owner and phase to each new artwork; source-to-clip offset is not measured.",
+      "operator_spec": "references/disappearance-operators-l13-l24.json",
+      "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+      "recipe_ids": [
+        "DAYU_SHARED_L13_L24"
+      ],
+      "continuity": "sampled_motion",
+      "uncertainty": "Finite frame studies do not recover exact control points, easing or original crop offset."
+    },
+    {
+      "id": "O48",
+      "lesson_id": "L20",
+      "brand": "VMAN YING",
+      "letters": "VM",
+      "timecode": "06.49-10.60",
+      "status": "observed_from_30fps_frames",
+      "formula_mapping": "F79",
+      "disappeared_or_merged_stroke": "M left vertical stem retracts into tiny left serif foot",
+      "key_mechanism": "V overlaps M inner V (blue highlight) + top-right teardrop curl",
+      "formula_ids": [
+        "F79"
+      ],
+      "source_formula_mapping": "F48",
+      "source": "dayu_shared_L19_L24_20261204",
+      "source_id": "dayu_shared_L19_L24_20261204",
+      "window": [
+        6.49,
+        10.6
+      ],
+      "source_window_sec": [
+        6.49,
+        10.6
+      ],
+      "source_to_clip_offset_sec": null,
+      "clip_file": "assets/lessons/dayu_l13_l24/clips/L20_VM_VMANYING_AbsorbLeftStemSharedV.mp4",
+      "evidence": "assets/lessons/dayu_l13_l24/evidence/MICRO_V2_SHARED_STROKE_6.png",
+      "engineering_status": "not_client_validated",
+      "not_mycky1508_channel": true,
+      "client_validated": false,
+      "claim": "supplied_sampled_visible_states",
+      "observed": "V overlaps M inner V (blue highlight) + top-right teardrop curl",
+      "stroke_anatomy": [
+        {
+          "name": "V_arms",
+          "op": "SLIDE_ABSORB",
+          "note": "Overlaps M inner V 100% -> BLUE shared V at 8.54s"
+        },
+        {
+          "name": "M_left_stem",
+          "op": "RETRACT_TO_SERIF",
+          "note": "Retracts top-to-bottom 7.38-7.62s leaving pointed left serif foot"
+        },
+        {
+          "name": "Teardrop_curl",
+          "op": "DRAW_ON_ACCENT",
+          "note": "Blooms inward from top-right of V at 7.97-8.20s"
+        }
+      ],
+      "disappeared_strokes": [
+        "M_left_vertical_stem (retracts top-to-bottom leaving tiny bottom-left serif foot)"
+      ],
+      "engineering_inference": "Sub-stroke operators, exact angles and lifecycle schedules are supplied engineering interpretations. Fit source/target geometry, owner and phase to each new artwork; source-to-clip offset is not measured.",
+      "operator_spec": "references/disappearance-operators-l13-l24.json",
+      "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+      "recipe_ids": [
+        "DAYU_SHARED_L13_L24"
+      ],
+      "continuity": "sampled_motion",
+      "uncertainty": "Finite frame studies do not recover exact control points, easing or original crop offset."
+    },
+    {
+      "id": "O49",
+      "lesson_id": "L21",
+      "brand": "HOEI ALITE",
+      "letters": "HA",
+      "timecode": "14.40-18.00",
+      "status": "observed_from_30fps_frames",
+      "formula_mapping": "F74",
+      "disappeared_or_merged_stroke": "H right stem merges into A left leg; A bar fuses into curved bridge",
+      "key_mechanism": "H shears +20 deg to match A leg -> shared slanted leg (blue highlight)",
+      "formula_ids": [
+        "F74"
+      ],
+      "source_formula_mapping": "F43",
+      "source": "dayu_shared_L19_L24_20261204",
+      "source_id": "dayu_shared_L19_L24_20261204",
+      "window": [
+        14.4,
+        18.0
+      ],
+      "source_window_sec": [
+        14.4,
+        18.0
+      ],
+      "source_to_clip_offset_sec": null,
+      "clip_file": "assets/lessons/dayu_l13_l24/clips/L21_HA_HOEIALITE_ShearMergeSharedLeg.mp4",
+      "evidence": "assets/lessons/dayu_l13_l24/evidence/MICRO_V2_SHARED_STROKE_6.png",
+      "engineering_status": "not_client_validated",
+      "not_mycky1508_channel": true,
+      "client_validated": false,
+      "claim": "supplied_sampled_visible_states",
+      "observed": "H shears +20 deg to match A leg -> shared slanted leg (blue highlight)",
+      "stroke_anatomy": [
+        {
+          "name": "H_right_stem",
+          "op": "SHEAR_THEN_ABSORB",
+          "note": "Shears +20 deg (15.27s) then absorbs into A_left_leg -> BLUE shared leg at 16.05s"
+        },
+        {
+          "name": "H_A_crossbars",
+          "op": "KEEP_MORPH",
+          "note": "Fuse into one continuous curved arch bridge"
+        }
+      ],
+      "disappeared_strokes": [
+        "H_right_stem (shears +20 deg & absorbs into A_left_leg)",
+        "A_crossbar (fuses into H curved arch)"
+      ],
+      "engineering_inference": "Sub-stroke operators, exact angles and lifecycle schedules are supplied engineering interpretations. Fit source/target geometry, owner and phase to each new artwork; source-to-clip offset is not measured.",
+      "operator_spec": "references/disappearance-operators-l13-l24.json",
+      "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+      "recipe_ids": [
+        "DAYU_SHARED_L13_L24"
+      ],
+      "continuity": "sampled_motion",
+      "uncertainty": "Finite frame studies do not recover exact control points, easing or original crop offset."
+    },
+    {
+      "id": "O50",
+      "lesson_id": "L22",
+      "brand": "HUAXIYU",
+      "letters": "XY",
+      "timecode": "19.69-23.80",
+      "status": "observed_from_30fps_frames",
+      "formula_mapping": "F79",
+      "disappeared_or_merged_stroke": "Y lower vertical stem retracts into X '/' diagonal",
+      "key_mechanism": "Shared '/' diagonal (blue highlight) + parallel Y left arm with crisp gap",
+      "formula_ids": [
+        "F79"
+      ],
+      "source_formula_mapping": "F48",
+      "source": "dayu_shared_L19_L24_20261204",
+      "source_id": "dayu_shared_L19_L24_20261204",
+      "window": [
+        19.69,
+        23.8
+      ],
+      "source_window_sec": [
+        19.69,
+        23.8
+      ],
+      "source_to_clip_offset_sec": null,
+      "clip_file": "assets/lessons/dayu_l13_l24/clips/L22_XY_HUAXIYU_DropYStemSharedDiag.mp4",
+      "evidence": "assets/lessons/dayu_l13_l24/evidence/MICRO_V2_SHARED_STROKE_6.png",
+      "engineering_status": "not_client_validated",
+      "not_mycky1508_channel": true,
+      "client_validated": false,
+      "claim": "supplied_sampled_visible_states",
+      "observed": "Shared '/' diagonal (blue highlight) + parallel Y left arm with crisp gap",
+      "stroke_anatomy": [
+        {
+          "name": "Y_lower_stem",
+          "op": "RETRACT_TO_ZERO",
+          "note": "Tilts and shrinks into X '/' diagonal at 20.58-20.82s"
+        },
+        {
+          "name": "Y_right_arm_X_slash",
+          "op": "SLIDE_ABSORB",
+          "note": "Fuses into single continuous BLUE '/' diagonal at 21.74s"
+        },
+        {
+          "name": "Y_left_arm",
+          "op": "KEEP_MORPH",
+          "note": "Parallel short thick bar left of X '\\' with crisp white gap"
+        }
+      ],
+      "disappeared_strokes": [
+        "Y_lower_vertical_stem (retracts to zero inside X '/' diagonal)"
+      ],
+      "engineering_inference": "Sub-stroke operators, exact angles and lifecycle schedules are supplied engineering interpretations. Fit source/target geometry, owner and phase to each new artwork; source-to-clip offset is not measured.",
+      "operator_spec": "references/disappearance-operators-l13-l24.json",
+      "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+      "recipe_ids": [
+        "DAYU_SHARED_L13_L24"
+      ],
+      "continuity": "sampled_motion",
+      "uncertainty": "Finite frame studies do not recover exact control points, easing or original crop offset."
+    },
+    {
+      "id": "O51",
+      "lesson_id": "L23",
+      "brand": "DALIT LIERO",
+      "letters": "DL",
+      "timecode": "26.43-30.20",
+      "status": "observed_from_30fps_frames",
+      "formula_mapping": "F78",
+      "disappeared_or_merged_stroke": "none (D stem detaches, bowl Y-flips 180 deg)",
+      "key_mechanism": "Paired double vertical spine (blue highlight) + left-facing flipped D bowl",
+      "formula_ids": [
+        "F78"
+      ],
+      "source_formula_mapping": "F47",
+      "source": "dayu_shared_L19_L24_20261204",
+      "source_id": "dayu_shared_L19_L24_20261204",
+      "window": [
+        26.43,
+        30.2
+      ],
+      "source_window_sec": [
+        26.43,
+        30.2
+      ],
+      "source_to_clip_offset_sec": null,
+      "clip_file": "assets/lessons/dayu_l13_l24/clips/L23_DL_DALITLIERO_DetachFlipDoubleStem.mp4",
+      "evidence": "assets/lessons/dayu_l13_l24/evidence/MICRO_V2_SHARED_STROKE_6.png",
+      "engineering_status": "not_client_validated",
+      "not_mycky1508_channel": true,
+      "client_validated": false,
+      "claim": "supplied_sampled_visible_states",
+      "observed": "Paired double vertical spine (blue highlight) + left-facing flipped D bowl",
+      "stroke_anatomy": [
+        {
+          "name": "D_stem",
+          "op": "DETACH_MIGRATE",
+          "note": "Detaches from D_bowl at 26.88s and pairs beside L_stem -> BLUE double spine at 28.31s"
+        },
+        {
+          "name": "D_bowl",
+          "op": "FLIP_3D_Y",
+          "note": "3D Y-flip edge-on at 27.00s -> faces left like '('"
+        },
+        {
+          "name": "L_body",
+          "op": "KEEP_MORPH",
+          "note": "High-contrast serif right partner"
+        }
+      ],
+      "disappeared_strokes": [],
+      "engineering_inference": "Sub-stroke operators, exact angles and lifecycle schedules are supplied engineering interpretations. Fit source/target geometry, owner and phase to each new artwork; source-to-clip offset is not measured.",
+      "operator_spec": "references/disappearance-operators-l13-l24.json",
+      "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+      "recipe_ids": [
+        "DAYU_SHARED_L13_L24"
+      ],
+      "continuity": "sampled_motion",
+      "uncertainty": "Finite frame studies do not recover exact control points, easing or original crop offset."
+    },
+    {
+      "id": "O52",
+      "lesson_id": "L24",
+      "brand": "KAIMANN",
+      "letters": "KM",
+      "timecode": "32.00-36.20",
+      "status": "observed_from_30fps_frames",
+      "formula_mapping": "F79",
+      "disappeared_or_merged_stroke": "M left vertical stem absorbed into K vertical stem",
+      "key_mechanism": "Shared '\\' diagonal (blue highlight) + right inline watchmaker rail",
+      "formula_ids": [
+        "F79"
+      ],
+      "source_formula_mapping": "F48",
+      "source": "dayu_shared_L19_L24_20261204",
+      "source_id": "dayu_shared_L19_L24_20261204",
+      "window": [
+        32.0,
+        36.2
+      ],
+      "source_window_sec": [
+        32.0,
+        36.2
+      ],
+      "source_to_clip_offset_sec": null,
+      "clip_file": "assets/lessons/dayu_l13_l24/clips/L24_KM_KAIMANN_DropMStemSharedDiag.mp4",
+      "evidence": "assets/lessons/dayu_l13_l24/evidence/MICRO_V2_SHARED_STROKE_6.png",
+      "engineering_status": "not_client_validated",
+      "not_mycky1508_channel": true,
+      "client_validated": false,
+      "claim": "supplied_sampled_visible_states",
+      "observed": "Shared '\\' diagonal (blue highlight) + right inline watchmaker rail",
+      "stroke_anatomy": [
+        {
+          "name": "M_left_stem",
+          "op": "SLIDE_ABSORB",
+          "note": "Absorbs completely into K_stem at 33.07-33.19s"
+        },
+        {
+          "name": "K_lower_leg_M_left_diag",
+          "op": "SLIDE_ABSORB",
+          "note": "Merges into single BLUE '\\' diagonal at 34.80s"
+        },
+        {
+          "name": "M_right_inline",
+          "op": "DRAW_ON_ACCENT",
+          "note": "Thin inline watchmaker rail draws down M_right_stem at 33.56-33.80s"
+        }
+      ],
+      "disappeared_strokes": [
+        "M_left_vertical_stem (absorbed into K_stem)"
+      ],
+      "engineering_inference": "Sub-stroke operators, exact angles and lifecycle schedules are supplied engineering interpretations. Fit source/target geometry, owner and phase to each new artwork; source-to-clip offset is not measured.",
+      "operator_spec": "references/disappearance-operators-l13-l24.json",
+      "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+      "recipe_ids": [
+        "DAYU_SHARED_L13_L24"
+      ],
+      "continuity": "sampled_motion",
+      "uncertainty": "Finite frame studies do not recover exact control points, easing or original crop offset."
     }
   ],
   "rights": "Links and original analysis only. Third-party player screenshots and complete videos are not redistributed in this update.",
@@ -1593,5 +2463,44 @@
     ],
     "recipe": "V22",
     "engineering_status": "not_client_validated"
+  },
+  "dayu_morph_shared_update": {
+    "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+    "lessons": [
+      "L13",
+      "L14",
+      "L15",
+      "L16",
+      "L17",
+      "L18",
+      "L19",
+      "L20",
+      "L21",
+      "L22",
+      "L23",
+      "L24"
+    ],
+    "observations": [
+      "O41",
+      "O42",
+      "O43",
+      "O44",
+      "O45",
+      "O46",
+      "O47",
+      "O48",
+      "O49",
+      "O50",
+      "O51",
+      "O52"
+    ],
+    "source_formula_id_map": {
+      "F43": "F74",
+      "F44": "F75",
+      "F45": "F76",
+      "F46": "F77",
+      "F47": "F78",
+      "F48": "F79"
+    }
   }
 }

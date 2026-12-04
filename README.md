@@ -3,6 +3,14 @@
 Skill Codex để phân tích logo và video mẫu, chọn cách biến chữ thường thành icon
 có quan hệ hình học rõ, triển khai và tự kiểm tra chuyển động.
 
+## DAYU L13–L24 và Stroke Split v4 · 04/12/2026
+
+- Thêm **12 clip + 7 ảnh bằng chứng**, playbook sub-stroke chi tiết và JSON operator; giữ L01–L12/O01–O40.
+- Catalog có **79 công thức**. Sáu ID F43–F48 trong gói Dayu đã có nghĩa khác ở catalog cũ: dùng **F74–F79** tương ứng, giữ `source_formula_id` để truy vết.
+- [Playbook](skills/mycky-logo-motion/references/dayu-morph-shared-l13-l24.md) · [Operator spec](skills/mycky-logo-motion/references/disappearance-operators-l13-l24.json) · [Manifest + mapping + hash](skills/mycky-logo-motion/assets/lessons/dayu_l13_l24/manifest.json) · [Graph Dayu tổng hợp](skills/mycky-logo-motion/references/dayu-knowledge-graph.json).
+- Các góc, mốc giây và cơ chế là phân tích đi kèm gói; clip và video nguồn dùng đồng hồ riêng, không nhận khôi phục đúng control point của tác giả. JSON operator là đặc tả, chưa phải renderer đã triển khai. Bài mới vẫn `not_client_validated`.
+- [logo-stroke-split-4k](skills/logo-stroke-split-4k/SKILL.md) chuẩn bị lớp raster/ownership và kiểm tái ghép trước khi đưa vào timeline. Đọc giới hạn alpha, phục dựng và symmetry trong skill.
+
 ## DAYU L01–L12 · cập nhật ngày 03/12/2026
 
 Đã nạp hai gói bài học của **大鱼品牌设计 / Kuaishou**, tách khỏi @mycky1508:

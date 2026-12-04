@@ -533,3 +533,23 @@ const swash=v.extendSwashArcLength(fittedSwash,extensionQ,{
   freezeBody:true,body:registeredGlyphPaths,rootBlendFraction:.1});
 // Body giữ transform cũ. SVG body + swash.outline; debug bằng prefixCubics.
 ```
+
+
+<a id="dayu-shared-l13-l24"></a>
+## Dayu L13–L24: shared stroke / disappearance
+
+**ID của gói nguồn khác catalog:** F43 → F74; F44 → F75; F45 → F76; F46 → F77; F47 → F78; F48 → F79. F43–F48 cũ giữ nguyên. Các tên F43–F48 trong playbook/spec nguồn thuộc namespace `dayu_l13_l24`; dùng ID canonical trên khi gọi catalog.
+
+# Formula & Recipe Extension (F43–F48) — Dayu L13–L24
+
+| ID | Tên công thức | Ví dụ chuẩn | Nét nào biến mất / Cách xử lý | Invariant bắt buộc |
+|---|---|---|---|---|
+| **F74** (nguồn F43) | Trượt đồng trục + Khoét lõi rỗng / Shear nhập chân | `L15 KD`, `L21 HA` | Trụ thứ 2 hấp thụ 100% vào trụ thứ 1 (có thể shear trước khi trượt để trùng góc). | Không khoét lõi hoặc xóa nét trước khi 2 trụ trùng khít hoàn toàn. |
+| **F75** (nguồn F44) | Gập góc lục giác + Vẽ vỏ 3D bao ngoài | `L16 CL` | Không xóa nét; bẻ cong → góc 120°, sau đó draw-on khung lục giác 3D từ đỉnh. | Khe âm trắng giữa lõi chữ và vỏ 3D phải đều mọi cạnh. |
+| **F76** (nguồn F45) | Lồng trục đối xứng tâm thành khiên/giáo | `L17 MT` | Không xóa nét; trục chữ `T` trượt đúng tâm `M` rồi kéo dài làm mũi giáo đáy. | Trục đối xứng `x = cx` khóa chặt suốt pha morph. |
+| **F77** (nguồn F46) | Fade chữ khối → Draw-on thư pháp đơn → Xoay Z 180° + Accent | `L18 L (NVSE)` | Toàn bộ chữ vuông fade trắng, thay bằng 1 đường bút thư pháp liên tục rồi xoay 180°. | Hoàn thành draw-on trước khi xoay; chấm đầu + vòng bao xuất hiện cuối cùng. |
+| **F78** (nguồn F47) | Lật 3D Y-axis / Đối xứng điểm + Ghép trụ chung hoặc trụ đôi | `L19 DD`, `L23 DL` | Trụ đứng `D` trùng khít trụ kia (`L19`) hoặc tách khỏi bụng để ghép song song tạo trục đôi (`L23`). | Quá trình lật Y phải thấy độ mỏng chiếu cạnh (`cos θ`), không tráo trực tiếp. |
+| **F79** (nguồn F48) | Thu hồi trụ biên / thân ngắn để tạo chữ chung lõi (`V`/`/`/`\`) | `L20 VM`, `L22 XY`, `L24 KM` | Trụ trái `M` rút thành mấu serif đáy (`L20`), thân dưới `Y` rút vào chéo `/` (`L22`), trụ trái `M` nhập vào trụ `K` (`L24`). | Góc chéo phải khớp nhau trước khi nét dư bắt đầu rút; giữ nguyên khoảng âm tách nét. |
+
+
+Đây là phụ lục shared-stroke độc lập, không đổi định nghĩa V22 swash. Đọc [sub-stroke playbook](dayu-morph-shared-l13-l24.md), [operator spec](disappearance-operators-l13-l24.json), [manifest](../assets/lessons/dayu_l13_l24/manifest.json). `DRAW_ON_ACCENT` có adapter mô tả trong manifest vì spec nguồn chưa định nghĩa tên này. Các operator là đặc tả, chưa phải helper renderer đã chạy.

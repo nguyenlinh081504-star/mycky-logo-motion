@@ -1,0 +1,404 @@
+{
+  "nodes": [
+    {
+      "id": "LAW_1_COLLINEAR_ABSORB",
+      "type": "DisappearanceLaw",
+      "label": "Collinear Stem Absorption (L15, L19, L21, L24)",
+      "engineering_status": "not_client_validated",
+      "source_file": "references/dayu-morph-shared-l13-l24.md",
+      "source_label": "Collinear Stem Absorption (L15, L19, L21)"
+    },
+    {
+      "id": "LAW_2_BOUNDARY_RETRACT",
+      "type": "DisappearanceLaw",
+      "label": "Boundary Stem Retraction to Serif Foot (L20)",
+      "engineering_status": "not_client_validated",
+      "source_file": "references/dayu-morph-shared-l13-l24.md",
+      "source_label": "Boundary Stem Retraction to Serif Foot (L20, L24)"
+    },
+    {
+      "id": "LAW_3_SHORT_STEM_DROP",
+      "type": "DisappearanceLaw",
+      "label": "Short Stem Drop into Shared Diagonal (L22)",
+      "engineering_status": "not_client_validated",
+      "source_file": "references/dayu-morph-shared-l13-l24.md"
+    },
+    {
+      "id": "LAW_4_DETACH_3D_FLIP",
+      "type": "DisappearanceLaw",
+      "label": "Stem Detachment + 180 Y-Flip Double Spine (L23)",
+      "engineering_status": "not_client_validated",
+      "source_file": "references/dayu-morph-shared-l13-l24.md"
+    },
+    {
+      "id": "LAW_5_FADE_SINGLE_DRAW",
+      "type": "DisappearanceLaw",
+      "label": "Block Fade -> Single Calligraphic Draw-On + 180 Rotate (L18)",
+      "engineering_status": "not_client_validated",
+      "source_file": "references/dayu-morph-shared-l13-l24.md"
+    },
+    {
+      "id": "L13",
+      "type": "Lesson",
+      "label": "L13 JY (JUNYUNJIANGKANG)",
+      "formula": "F01+F14+F17",
+      "engineering_status": "not_client_validated",
+      "source_file": "references/dayu-morph-shared-l13-l24.md",
+      "source_formula": "F01+F14+F17"
+    },
+    {
+      "id": "L14",
+      "type": "Lesson",
+      "label": "L14 SF (FASAINI)",
+      "formula": "F01+F34",
+      "engineering_status": "not_client_validated",
+      "source_file": "references/dayu-morph-shared-l13-l24.md",
+      "source_formula": "F01+F06+F34",
+      "formula_mapping_correction": "Supplied F06 denotes S radial swirl in this catalog and requires repetition; L14 micro evidence shows nonrepeating S serif contour with F and later crown/diamond. Use F01+F34; retain original source mapping."
+    },
+    {
+      "id": "L15",
+      "type": "Lesson",
+      "label": "L15 KD (CARTNEEN)",
+      "formula": "F74",
+      "engineering_status": "not_client_validated",
+      "source_file": "references/dayu-morph-shared-l13-l24.md",
+      "source_formula": "F43"
+    },
+    {
+      "id": "L16",
+      "type": "Lesson",
+      "label": "L16 CL (C.L STONE ORE)",
+      "formula": "F75",
+      "engineering_status": "not_client_validated",
+      "source_file": "references/dayu-morph-shared-l13-l24.md",
+      "source_formula": "F44"
+    },
+    {
+      "id": "L17",
+      "type": "Lesson",
+      "label": "L17 MT (ONLY THE MEMBERS)",
+      "formula": "F76",
+      "engineering_status": "not_client_validated",
+      "source_file": "references/dayu-morph-shared-l13-l24.md",
+      "source_formula": "F45"
+    },
+    {
+      "id": "L18",
+      "type": "Lesson",
+      "label": "L18 L (NVSE)",
+      "formula": "F77",
+      "engineering_status": "not_client_validated",
+      "source_file": "references/dayu-morph-shared-l13-l24.md",
+      "source_formula": "F46"
+    },
+    {
+      "id": "L19",
+      "type": "Lesson",
+      "label": "L19 DD (DUDHI)",
+      "formula": "F78",
+      "engineering_status": "not_client_validated",
+      "source_file": "references/dayu-morph-shared-l13-l24.md",
+      "source_formula": "F47"
+    },
+    {
+      "id": "L20",
+      "type": "Lesson",
+      "label": "L20 VM (VMAN YING)",
+      "formula": "F79",
+      "engineering_status": "not_client_validated",
+      "source_file": "references/dayu-morph-shared-l13-l24.md",
+      "source_formula": "F48"
+    },
+    {
+      "id": "L21",
+      "type": "Lesson",
+      "label": "L21 HA (HOEI ALITE)",
+      "formula": "F74",
+      "engineering_status": "not_client_validated",
+      "source_file": "references/dayu-morph-shared-l13-l24.md",
+      "source_formula": "F43"
+    },
+    {
+      "id": "L22",
+      "type": "Lesson",
+      "label": "L22 XY (HUAXIYU)",
+      "formula": "F79",
+      "engineering_status": "not_client_validated",
+      "source_file": "references/dayu-morph-shared-l13-l24.md",
+      "source_formula": "F48"
+    },
+    {
+      "id": "L23",
+      "type": "Lesson",
+      "label": "L23 DL (DALIT LIERO)",
+      "formula": "F78",
+      "engineering_status": "not_client_validated",
+      "source_file": "references/dayu-morph-shared-l13-l24.md",
+      "source_formula": "F47"
+    },
+    {
+      "id": "L24",
+      "type": "Lesson",
+      "label": "L24 KM (KAIMANN)",
+      "formula": "F79",
+      "engineering_status": "not_client_validated",
+      "source_file": "references/dayu-morph-shared-l13-l24.md",
+      "source_formula": "F48"
+    },
+    {
+      "id": "F74",
+      "label": "Trượt đồng trục + Khoét lõi rỗng / Shear nhập chân",
+      "type": "formula",
+      "source_formula_id": "F43",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "F75",
+      "label": "Gập góc lục giác + Vẽ vỏ 3D bao ngoài",
+      "type": "formula",
+      "source_formula_id": "F44",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "F76",
+      "label": "Lồng trục đối xứng tâm thành khiên/giáo",
+      "type": "formula",
+      "source_formula_id": "F45",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "F77",
+      "label": "Fade chữ khối → Draw-on thư pháp đơn → Xoay Z 180° + Accent",
+      "type": "formula",
+      "source_formula_id": "F46",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "F78",
+      "label": "Lật 3D Y-axis / Đối xứng điểm + Ghép trụ chung hoặc trụ đôi",
+      "type": "formula",
+      "source_formula_id": "F47",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "F79",
+      "label": "Thu hồi trụ biên / thân ngắn để tạo chữ chung lõi (`V`/`/`/`\\`)",
+      "type": "formula",
+      "source_formula_id": "F48",
+      "engineering_status": "not_client_validated"
+    },
+    {
+      "id": "F01",
+      "label": "F01",
+      "type": "formula_existing"
+    },
+    {
+      "id": "F14",
+      "label": "F14",
+      "type": "formula_existing"
+    },
+    {
+      "id": "F17",
+      "label": "F17",
+      "type": "formula_existing"
+    },
+    {
+      "id": "F06",
+      "label": "F06",
+      "type": "formula_existing"
+    },
+    {
+      "id": "F34",
+      "label": "F34",
+      "type": "formula_existing"
+    }
+  ],
+  "edges": [
+    {
+      "source": "L15",
+      "target": "LAW_1_COLLINEAR_ABSORB",
+      "relation": "APPLIES"
+    },
+    {
+      "source": "L19",
+      "target": "LAW_1_COLLINEAR_ABSORB",
+      "relation": "APPLIES"
+    },
+    {
+      "source": "L21",
+      "target": "LAW_1_COLLINEAR_ABSORB",
+      "relation": "APPLIES"
+    },
+    {
+      "source": "L20",
+      "target": "LAW_2_BOUNDARY_RETRACT",
+      "relation": "APPLIES"
+    },
+    {
+      "source": "L24",
+      "target": "LAW_1_COLLINEAR_ABSORB",
+      "relation": "APPLIES",
+      "source_patch_target": "LAW_2_BOUNDARY_RETRACT",
+      "correction_basis": "L24 SLIDE_ABSORB in detailed playbook and operators spec"
+    },
+    {
+      "source": "L22",
+      "target": "LAW_3_SHORT_STEM_DROP",
+      "relation": "APPLIES"
+    },
+    {
+      "source": "L23",
+      "target": "LAW_4_DETACH_3D_FLIP",
+      "relation": "APPLIES"
+    },
+    {
+      "source": "L18",
+      "target": "LAW_5_FADE_SINGLE_DRAW",
+      "relation": "APPLIES"
+    },
+    {
+      "source": "L13",
+      "target": "F01",
+      "relation": "USES_FORMULA",
+      "confidence": "EXTRACTED",
+      "source_file": "references/dayu-morph-shared-l13-l24.md"
+    },
+    {
+      "source": "L13",
+      "target": "F14",
+      "relation": "USES_FORMULA",
+      "confidence": "EXTRACTED",
+      "source_file": "references/dayu-morph-shared-l13-l24.md"
+    },
+    {
+      "source": "L13",
+      "target": "F17",
+      "relation": "USES_FORMULA",
+      "confidence": "EXTRACTED",
+      "source_file": "references/dayu-morph-shared-l13-l24.md"
+    },
+    {
+      "source": "L14",
+      "target": "F01",
+      "relation": "USES_FORMULA",
+      "confidence": "EXTRACTED",
+      "source_file": "references/dayu-morph-shared-l13-l24.md"
+    },
+    {
+      "source": "L14",
+      "target": "F34",
+      "relation": "USES_FORMULA",
+      "confidence": "EXTRACTED",
+      "source_file": "references/dayu-morph-shared-l13-l24.md"
+    },
+    {
+      "source": "L15",
+      "target": "F74",
+      "relation": "USES_FORMULA",
+      "confidence": "EXTRACTED",
+      "source_file": "references/dayu-morph-shared-l13-l24.md"
+    },
+    {
+      "source": "L16",
+      "target": "F75",
+      "relation": "USES_FORMULA",
+      "confidence": "EXTRACTED",
+      "source_file": "references/dayu-morph-shared-l13-l24.md"
+    },
+    {
+      "source": "L17",
+      "target": "F76",
+      "relation": "USES_FORMULA",
+      "confidence": "EXTRACTED",
+      "source_file": "references/dayu-morph-shared-l13-l24.md"
+    },
+    {
+      "source": "L18",
+      "target": "F77",
+      "relation": "USES_FORMULA",
+      "confidence": "EXTRACTED",
+      "source_file": "references/dayu-morph-shared-l13-l24.md"
+    },
+    {
+      "source": "L19",
+      "target": "F78",
+      "relation": "USES_FORMULA",
+      "confidence": "EXTRACTED",
+      "source_file": "references/dayu-morph-shared-l13-l24.md"
+    },
+    {
+      "source": "L20",
+      "target": "F79",
+      "relation": "USES_FORMULA",
+      "confidence": "EXTRACTED",
+      "source_file": "references/dayu-morph-shared-l13-l24.md"
+    },
+    {
+      "source": "L21",
+      "target": "F74",
+      "relation": "USES_FORMULA",
+      "confidence": "EXTRACTED",
+      "source_file": "references/dayu-morph-shared-l13-l24.md"
+    },
+    {
+      "source": "L22",
+      "target": "F79",
+      "relation": "USES_FORMULA",
+      "confidence": "EXTRACTED",
+      "source_file": "references/dayu-morph-shared-l13-l24.md"
+    },
+    {
+      "source": "L23",
+      "target": "F78",
+      "relation": "USES_FORMULA",
+      "confidence": "EXTRACTED",
+      "source_file": "references/dayu-morph-shared-l13-l24.md"
+    },
+    {
+      "source": "L24",
+      "target": "F79",
+      "relation": "USES_FORMULA",
+      "confidence": "EXTRACTED",
+      "source_file": "references/dayu-morph-shared-l13-l24.md"
+    }
+  ],
+  "meta": {
+    "schema": "graphify-v1",
+    "nodes_count": 28,
+    "edges_count": 23,
+    "source_formula_id_map": {
+      "F43": "F74",
+      "F44": "F75",
+      "F45": "F76",
+      "F46": "F77",
+      "F47": "F78",
+      "F48": "F79"
+    },
+    "engineering_status": "not_client_validated",
+    "source_file": "references/dayu-morph-shared-l13-l24.md",
+    "supplied_conflicts_resolved": [
+      {
+        "lesson_id": "L14",
+        "supplied_formula_mapping": "F01+F06+F34",
+        "canonical_formula_ids": [
+          "F01",
+          "F34"
+        ],
+        "reason": "Supplied F06 denotes S radial swirl in this catalog and requires repetition; L14 micro evidence shows nonrepeating S serif contour with F and later crown/diamond. Use F01+F34; retain original source mapping."
+      },
+      {
+        "lesson_id": "L24",
+        "supplied_graph_law": "LAW_2_BOUNDARY_RETRACT",
+        "canonical_law": "LAW_1_COLLINEAR_ABSORB",
+        "reason": "Detailed playbook and operator spec specify SLIDE_ABSORB for M_left_stem into K_stem. No serif-foot retraction for KM."
+      },
+      {
+        "lesson_id": "L23",
+        "supplied_visual_addon": "Group8 conflates mandatory100% collinear absorption with a double stem retaining gap.",
+        "canonical_rule": "DETACH_MIGRATE and bowl flip preserve two parallel stems; no absorption100% requirement.",
+        "basis": "Detailed L23 playbook and operators spec list no disappeared strokes."
+      }
+    ]
+  }
+}

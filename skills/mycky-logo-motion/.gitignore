@@ -3,3 +3,6 @@ assets/lessons/**/*.mp4
 assets/lessons/dayu_6_secrets/evidence/
 
 assets/lessons/dayu_swash_L07_L12/evidence/
+
+# Explicitly requested Dayu L13-L24 publication.
+!assets/lessons/dayu_l13_l24/clips/*.mp4

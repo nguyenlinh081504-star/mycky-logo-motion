@@ -154,4 +154,6 @@ from test_workflow_tools import WorkflowToolsTests
 from test_dayu_lessons import DayuLessonTests
 from test_dayu_swash import DayuSwashTests
 
+from test_dayu_morph_shared import DayuMorphSharedTests
+
 if __name__=='__main__':unittest.main(verbosity=2)

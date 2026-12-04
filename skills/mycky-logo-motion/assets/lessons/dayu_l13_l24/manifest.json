@@ -1,0 +1,563 @@
+{
+  "schema": "dayu-lesson-pack-v1",
+  "pack_id": "dayu_l13_l24_morph_and_shared_stroke",
+  "import_date": "2026-12-04",
+  "source_pack_sha256": "473b72fec460ea2f658475300131716c10729996728fee39ef1960792255b53e",
+  "source_videos_reported": {
+    "V1": "1796369790720_208552470073377573_443732730724764649.mp4 (45.50s, 720x1280, 30fps, Dayu Shape-Morph & Combination)",
+    "V2": "1796369790718_208552470073377573_443732730724764649.mp4 (44.17s, 720x1280, 30fps, Dayu Shared-Stroke Creation)"
+  },
+  "source_original_videos_supplied": false,
+  "source_formula_id_map": {
+    "F43": "F74",
+    "F44": "F75",
+    "F45": "F76",
+    "F46": "F77",
+    "F47": "F78",
+    "F48": "F79"
+  },
+  "supplemental_operators": {
+    "DRAW_ON_ACCENT": {
+      "description": "Reveal fitted accent along its own path after the body locks; measure phase and attachment on actual artwork.",
+      "status": "engineering_adapter_for_operator_referenced_but_not_defined_in_supplied_spec"
+    }
+  },
+  "provenance": {
+    "supplied_claims": "Exact angles, times and operator descriptions are supplied lesson analysis, not recovered author control points.",
+    "verification": "All clips decoded fully and supplied dense micro evidence inspected. No claim of exact original crop offset or client approval.",
+    "source_and_crop_clocks": "Source timecodes preserved separately; clip watch window is its own 0..duration. Offset unknown.",
+    "operators_spec": "Supplied spec copied verbatim; DRAW_ON_ACCENT is resolved through supplemental_operators, not silently inserted into source."
+  },
+  "lessons": [
+    {
+      "lesson_id": "L13",
+      "observation_id": "O41",
+      "letters": "JY",
+      "brand": "JUNYUNJIANGKANG",
+      "source_video": "V1",
+      "timecode": "01.15-03.80",
+      "formula": "F01+F14+F17",
+      "stroke_disappearance_rule": "none",
+      "summary": "Cross-interlock serif morph with clean halo crossing",
+      "clip_file": "assets/lessons/dayu_l13_l24/clips/L13_JY_JUNYUNJIANGKANG_CrossInterlock.mp4",
+      "sha256": "dd668fae2eef03247a6e7c41055f38606abdfb942841c8a66b8b1afcf5f2b32d",
+      "frames": 102,
+      "fps": 30.0,
+      "width": 720,
+      "height": 1280,
+      "duration_s": 3.4,
+      "source_formula_mapping": "F01+F14+F17",
+      "formula_ids": [
+        "F01",
+        "F14",
+        "F17"
+      ],
+      "source_window_sec": [
+        1.15,
+        3.8
+      ],
+      "source_to_clip_offset_sec": null,
+      "evidence_strip": "assets/lessons/dayu_l13_l24/evidence/MICRO_V1_JY_SF.png",
+      "source_id": "dayu_morph_L13_L18_20261204",
+      "source_evidence_verified": true,
+      "engineering_status": "not_client_validated",
+      "not_mycky1508_channel": true,
+      "client_validated": false
+    },
+    {
+      "lesson_id": "L14",
+      "observation_id": "O42",
+      "letters": "SF",
+      "brand": "FASAINI",
+      "source_video": "V1",
+      "timecode": "04.95-09.60",
+      "formula": "F01+F34",
+      "stroke_disappearance_rule": "F crossbar tip -> diamond",
+      "summary": "Calligraphic serif SF + crown top + diamond tip",
+      "clip_file": "assets/lessons/dayu_l13_l24/clips/L14_SF_FASAINI_SerifCrownDiamond.mp4",
+      "sha256": "8dbfad2998e22b06adb16a97c0e5c7415887501f3c2e93cd16764058b55f9e2e",
+      "frames": 162,
+      "fps": 30.0,
+      "width": 720,
+      "height": 1280,
+      "duration_s": 5.4,
+      "source_formula_mapping": "F01+F06+F34",
+      "formula_ids": [
+        "F01",
+        "F34"
+      ],
+      "source_window_sec": [
+        4.95,
+        9.6
+      ],
+      "source_to_clip_offset_sec": null,
+      "evidence_strip": "assets/lessons/dayu_l13_l24/evidence/MICRO_V1_JY_SF.png",
+      "source_id": "dayu_morph_L13_L18_20261204",
+      "source_evidence_verified": true,
+      "engineering_status": "not_client_validated",
+      "not_mycky1508_channel": true,
+      "client_validated": false,
+      "formula_mapping_correction": "Supplied F06 denotes S radial swirl in this catalog and requires repetition; L14 micro evidence shows nonrepeating S serif contour with F and later crown/diamond. Use F01+F34; retain original source mapping."
+    },
+    {
+      "lesson_id": "L15",
+      "observation_id": "O43",
+      "letters": "KD",
+      "brand": "CARTNEEN",
+      "source_video": "V1",
+      "timecode": "13.00-17.60",
+      "formula": "F74",
+      "stroke_disappearance_rule": "D vertical stem absorbed into K stem -> hollow core",
+      "summary": "Red highlight shared vertical stems then overlap & hollow",
+      "clip_file": "assets/lessons/dayu_l13_l24/clips/L15_KD_CARTNEEN_SharedHollowStem.mp4",
+      "sha256": "4406e9fb1add9143594e6064d0d6ecd98f183a72894ce2ff84d4d8ccf8af9ba6",
+      "frames": 162,
+      "fps": 30.0,
+      "width": 720,
+      "height": 1280,
+      "duration_s": 5.4,
+      "source_formula_mapping": "F43",
+      "formula_ids": [
+        "F74"
+      ],
+      "source_window_sec": [
+        13.0,
+        17.6
+      ],
+      "source_to_clip_offset_sec": null,
+      "evidence_strip": "assets/lessons/dayu_l13_l24/evidence/MICRO_V1_KD_MT_CL_L.png",
+      "source_id": "dayu_morph_L13_L18_20261204",
+      "source_evidence_verified": true,
+      "engineering_status": "not_client_validated",
+      "not_mycky1508_channel": true,
+      "client_validated": false
+    },
+    {
+      "lesson_id": "L16",
+      "observation_id": "O44",
+      "letters": "CL",
+      "brand": "C.L STONE ORE",
+      "source_video": "V1",
+      "timecode": "18.80-23.00",
+      "formula": "F75",
+      "stroke_disappearance_rule": "none",
+      "summary": "120-deg hexagonal morph + 3D outer hex frame draw-on",
+      "clip_file": "assets/lessons/dayu_l13_l24/clips/L16_CL_STONEORE_Hexagon3DWrap.mp4",
+      "sha256": "964be658b6168ba87ed289e2c1c90dcebecb6d5c7b1c3232660efe30cfe56cd9",
+      "frames": 150,
+      "fps": 30.0,
+      "width": 720,
+      "height": 1280,
+      "duration_s": 5.0,
+      "source_formula_mapping": "F44",
+      "formula_ids": [
+        "F75"
+      ],
+      "source_window_sec": [
+        18.8,
+        23.0
+      ],
+      "source_to_clip_offset_sec": null,
+      "evidence_strip": "assets/lessons/dayu_l13_l24/evidence/MICRO_V1_KD_MT_CL_L.png",
+      "source_id": "dayu_morph_L13_L18_20261204",
+      "source_evidence_verified": true,
+      "engineering_status": "not_client_validated",
+      "not_mycky1508_channel": true,
+      "client_validated": false
+    },
+    {
+      "lesson_id": "L17",
+      "observation_id": "O45",
+      "letters": "MT",
+      "brand": "ONLY THE MEMBERS",
+      "source_video": "V1",
+      "timecode": "24.00-28.60",
+      "formula": "F76",
+      "stroke_disappearance_rule": "none",
+      "summary": "T slides to exact center spine of M -> symmetric shield crest",
+      "clip_file": "assets/lessons/dayu_l13_l24/clips/L17_MT_ONLYTHEMEMBERS_CenterSpineCrest.mp4",
+      "sha256": "7e7eebd2dc6b57a7fc03ee63f431e41ce488148cf543144de55a0df0c8eac1ef",
+      "frames": 162,
+      "fps": 30.0,
+      "width": 720,
+      "height": 1280,
+      "duration_s": 5.4,
+      "source_formula_mapping": "F45",
+      "formula_ids": [
+        "F76"
+      ],
+      "source_window_sec": [
+        24.0,
+        28.6
+      ],
+      "source_to_clip_offset_sec": null,
+      "evidence_strip": "assets/lessons/dayu_l13_l24/evidence/MICRO_V1_KD_MT_CL_L.png",
+      "source_id": "dayu_morph_L13_L18_20261204",
+      "source_evidence_verified": true,
+      "engineering_status": "not_client_validated",
+      "not_mycky1508_channel": true,
+      "client_validated": false
+    },
+    {
+      "lesson_id": "L18",
+      "observation_id": "O46",
+      "letters": "L",
+      "brand": "NVSE",
+      "source_video": "V1",
+      "timecode": "31.83-38.00",
+      "formula": "F77",
+      "stroke_disappearance_rule": "Block L fades out -> single calligraphic stroke draw-on",
+      "summary": "Calligraphic L draw-on -> 180 deg Z rotate -> head dot + outer ring",
+      "clip_file": "assets/lessons/dayu_l13_l24/clips/L18_L_NVSE_Calligraphic180Dancer.mp4",
+      "sha256": "bb65eaefedb0aae0fd868bbb4d441f79891a291af6ac409cc70395ab6cf9c381",
+      "frames": 222,
+      "fps": 30.0,
+      "width": 720,
+      "height": 1280,
+      "duration_s": 7.4,
+      "source_formula_mapping": "F46",
+      "formula_ids": [
+        "F77"
+      ],
+      "source_window_sec": [
+        31.83,
+        38.0
+      ],
+      "source_to_clip_offset_sec": null,
+      "evidence_strip": "assets/lessons/dayu_l13_l24/evidence/MICRO_V1_KD_MT_CL_L.png",
+      "source_id": "dayu_morph_L13_L18_20261204",
+      "source_evidence_verified": true,
+      "engineering_status": "not_client_validated",
+      "not_mycky1508_channel": true,
+      "client_validated": false
+    },
+    {
+      "lesson_id": "L19",
+      "observation_id": "O47",
+      "letters": "DD",
+      "brand": "DUDHI",
+      "source_video": "V2",
+      "timecode": "00.90-04.70",
+      "formula": "F78",
+      "stroke_disappearance_rule": "D1 stem absorbed into D2 stem (blue highlight)",
+      "summary": "D1 3D/point flip -> central shared vertical spine + interlocking ovals",
+      "clip_file": "assets/lessons/dayu_l13_l24/clips/L19_DD_DUDHI_3DFlipSharedCentralSpine.mp4",
+      "sha256": "f9ecda5f1959bd4a0d5c5fd88c8a8b092771ff4d258d9f3cf3798fa436e2de71",
+      "frames": 135,
+      "fps": 30.0,
+      "width": 720,
+      "height": 1280,
+      "duration_s": 4.5,
+      "source_formula_mapping": "F47",
+      "formula_ids": [
+        "F78"
+      ],
+      "source_window_sec": [
+        0.9,
+        4.7
+      ],
+      "source_to_clip_offset_sec": null,
+      "evidence_strip": "assets/lessons/dayu_l13_l24/evidence/MICRO_V2_SHARED_STROKE_6.png",
+      "source_id": "dayu_shared_L19_L24_20261204",
+      "source_evidence_verified": true,
+      "engineering_status": "not_client_validated",
+      "not_mycky1508_channel": true,
+      "client_validated": false
+    },
+    {
+      "lesson_id": "L20",
+      "observation_id": "O48",
+      "letters": "VM",
+      "brand": "VMAN YING",
+      "source_video": "V2",
+      "timecode": "06.49-10.60",
+      "formula": "F79",
+      "stroke_disappearance_rule": "M left vertical stem retracts into tiny left serif foot",
+      "summary": "V overlaps M inner V (blue highlight) + top-right teardrop curl",
+      "clip_file": "assets/lessons/dayu_l13_l24/clips/L20_VM_VMANYING_AbsorbLeftStemSharedV.mp4",
+      "sha256": "1eadd82810740ad2d36aecc091cdb22c6471d1aed7386008964c7d33503d4b94",
+      "frames": 153,
+      "fps": 30.0,
+      "width": 720,
+      "height": 1280,
+      "duration_s": 5.1,
+      "source_formula_mapping": "F48",
+      "formula_ids": [
+        "F79"
+      ],
+      "source_window_sec": [
+        6.49,
+        10.6
+      ],
+      "source_to_clip_offset_sec": null,
+      "evidence_strip": "assets/lessons/dayu_l13_l24/evidence/MICRO_V2_SHARED_STROKE_6.png",
+      "source_id": "dayu_shared_L19_L24_20261204",
+      "source_evidence_verified": true,
+      "engineering_status": "not_client_validated",
+      "not_mycky1508_channel": true,
+      "client_validated": false
+    },
+    {
+      "lesson_id": "L21",
+      "observation_id": "O49",
+      "letters": "HA",
+      "brand": "HOEI ALITE",
+      "source_video": "V2",
+      "timecode": "14.40-18.00",
+      "formula": "F74",
+      "stroke_disappearance_rule": "H right stem merges into A left leg; A bar fuses into curved bridge",
+      "summary": "H shears +20 deg to match A leg -> shared slanted leg (blue highlight)",
+      "clip_file": "assets/lessons/dayu_l13_l24/clips/L21_HA_HOEIALITE_ShearMergeSharedLeg.mp4",
+      "sha256": "6b1ea12a56f5c1bf6dd49be277aec87bb32e4c5dc8b8fc55996f3552cdb7f972",
+      "frames": 138,
+      "fps": 30.0,
+      "width": 720,
+      "height": 1280,
+      "duration_s": 4.6,
+      "source_formula_mapping": "F43",
+      "formula_ids": [
+        "F74"
+      ],
+      "source_window_sec": [
+        14.4,
+        18.0
+      ],
+      "source_to_clip_offset_sec": null,
+      "evidence_strip": "assets/lessons/dayu_l13_l24/evidence/MICRO_V2_SHARED_STROKE_6.png",
+      "source_id": "dayu_shared_L19_L24_20261204",
+      "source_evidence_verified": true,
+      "engineering_status": "not_client_validated",
+      "not_mycky1508_channel": true,
+      "client_validated": false
+    },
+    {
+      "lesson_id": "L22",
+      "observation_id": "O50",
+      "letters": "XY",
+      "brand": "HUAXIYU",
+      "source_video": "V2",
+      "timecode": "19.69-23.80",
+      "formula": "F79",
+      "stroke_disappearance_rule": "Y lower vertical stem retracts into X '/' diagonal",
+      "summary": "Shared '/' diagonal (blue highlight) + parallel Y left arm with crisp gap",
+      "clip_file": "assets/lessons/dayu_l13_l24/clips/L22_XY_HUAXIYU_DropYStemSharedDiag.mp4",
+      "sha256": "bbb3861430a0650ef8fbe58d1aaff353be6f4360c34fc070d4bb84e47178f7dd",
+      "frames": 156,
+      "fps": 30.0,
+      "width": 720,
+      "height": 1280,
+      "duration_s": 5.2,
+      "source_formula_mapping": "F48",
+      "formula_ids": [
+        "F79"
+      ],
+      "source_window_sec": [
+        19.69,
+        23.8
+      ],
+      "source_to_clip_offset_sec": null,
+      "evidence_strip": "assets/lessons/dayu_l13_l24/evidence/MICRO_V2_SHARED_STROKE_6.png",
+      "source_id": "dayu_shared_L19_L24_20261204",
+      "source_evidence_verified": true,
+      "engineering_status": "not_client_validated",
+      "not_mycky1508_channel": true,
+      "client_validated": false
+    },
+    {
+      "lesson_id": "L23",
+      "observation_id": "O51",
+      "letters": "DL",
+      "brand": "DALIT LIERO",
+      "source_video": "V2",
+      "timecode": "26.43-30.20",
+      "formula": "F78",
+      "stroke_disappearance_rule": "none (D stem detaches, bowl Y-flips 180 deg)",
+      "summary": "Paired double vertical spine (blue highlight) + left-facing flipped D bowl",
+      "clip_file": "assets/lessons/dayu_l13_l24/clips/L23_DL_DALITLIERO_DetachFlipDoubleStem.mp4",
+      "sha256": "5dd1e6fc7ac5660650fd505f9dae43ddd0b292b1cca68027b93d47aacb379505",
+      "frames": 159,
+      "fps": 30.0,
+      "width": 720,
+      "height": 1280,
+      "duration_s": 5.3,
+      "source_formula_mapping": "F47",
+      "formula_ids": [
+        "F78"
+      ],
+      "source_window_sec": [
+        26.43,
+        30.2
+      ],
+      "source_to_clip_offset_sec": null,
+      "evidence_strip": "assets/lessons/dayu_l13_l24/evidence/MICRO_V2_SHARED_STROKE_6.png",
+      "source_id": "dayu_shared_L19_L24_20261204",
+      "source_evidence_verified": true,
+      "engineering_status": "not_client_validated",
+      "not_mycky1508_channel": true,
+      "client_validated": false
+    },
+    {
+      "lesson_id": "L24",
+      "observation_id": "O52",
+      "letters": "KM",
+      "brand": "KAIMANN",
+      "source_video": "V2",
+      "timecode": "32.00-36.20",
+      "formula": "F79",
+      "stroke_disappearance_rule": "M left vertical stem absorbed into K vertical stem",
+      "summary": "Shared '\\' diagonal (blue highlight) + right inline watchmaker rail",
+      "clip_file": "assets/lessons/dayu_l13_l24/clips/L24_KM_KAIMANN_DropMStemSharedDiag.mp4",
+      "sha256": "7a3c870e53601fccce8740ef3e0b0fd7e3ca16990b63d4abc651492caa5f9250",
+      "frames": 156,
+      "fps": 30.0,
+      "width": 720,
+      "height": 1280,
+      "duration_s": 5.2,
+      "source_formula_mapping": "F48",
+      "formula_ids": [
+        "F79"
+      ],
+      "source_window_sec": [
+        32.0,
+        36.2
+      ],
+      "source_to_clip_offset_sec": null,
+      "evidence_strip": "assets/lessons/dayu_l13_l24/evidence/MICRO_V2_SHARED_STROKE_6.png",
+      "source_id": "dayu_shared_L19_L24_20261204",
+      "source_evidence_verified": true,
+      "engineering_status": "not_client_validated",
+      "not_mycky1508_channel": true,
+      "client_validated": false
+    }
+  ],
+  "files": [
+    {
+      "path": "assets/lessons/dayu_l13_l24/clips/L13_JY_JUNYUNJIANGKANG_CrossInterlock.mp4",
+      "sha256": "dd668fae2eef03247a6e7c41055f38606abdfb942841c8a66b8b1afcf5f2b32d",
+      "bytes": 147278
+    },
+    {
+      "path": "assets/lessons/dayu_l13_l24/clips/L14_SF_FASAINI_SerifCrownDiamond.mp4",
+      "sha256": "8dbfad2998e22b06adb16a97c0e5c7415887501f3c2e93cd16764058b55f9e2e",
+      "bytes": 226397
+    },
+    {
+      "path": "assets/lessons/dayu_l13_l24/clips/L15_KD_CARTNEEN_SharedHollowStem.mp4",
+      "sha256": "4406e9fb1add9143594e6064d0d6ecd98f183a72894ce2ff84d4d8ccf8af9ba6",
+      "bytes": 232715
+    },
+    {
+      "path": "assets/lessons/dayu_l13_l24/clips/L16_CL_STONEORE_Hexagon3DWrap.mp4",
+      "sha256": "964be658b6168ba87ed289e2c1c90dcebecb6d5c7b1c3232660efe30cfe56cd9",
+      "bytes": 186672
+    },
+    {
+      "path": "assets/lessons/dayu_l13_l24/clips/L17_MT_ONLYTHEMEMBERS_CenterSpineCrest.mp4",
+      "sha256": "7e7eebd2dc6b57a7fc03ee63f431e41ce488148cf543144de55a0df0c8eac1ef",
+      "bytes": 208722
+    },
+    {
+      "path": "assets/lessons/dayu_l13_l24/clips/L18_L_NVSE_Calligraphic180Dancer.mp4",
+      "sha256": "bb65eaefedb0aae0fd868bbb4d441f79891a291af6ac409cc70395ab6cf9c381",
+      "bytes": 252483
+    },
+    {
+      "path": "assets/lessons/dayu_l13_l24/clips/L19_DD_DUDHI_3DFlipSharedCentralSpine.mp4",
+      "sha256": "f9ecda5f1959bd4a0d5c5fd88c8a8b092771ff4d258d9f3cf3798fa436e2de71",
+      "bytes": 206600
+    },
+    {
+      "path": "assets/lessons/dayu_l13_l24/clips/L20_VM_VMANYING_AbsorbLeftStemSharedV.mp4",
+      "sha256": "1eadd82810740ad2d36aecc091cdb22c6471d1aed7386008964c7d33503d4b94",
+      "bytes": 237650
+    },
+    {
+      "path": "assets/lessons/dayu_l13_l24/clips/L21_HA_HOEIALITE_ShearMergeSharedLeg.mp4",
+      "sha256": "6b1ea12a56f5c1bf6dd49be277aec87bb32e4c5dc8b8fc55996f3552cdb7f972",
+      "bytes": 199859
+    },
+    {
+      "path": "assets/lessons/dayu_l13_l24/clips/L22_XY_HUAXIYU_DropYStemSharedDiag.mp4",
+      "sha256": "bbb3861430a0650ef8fbe58d1aaff353be6f4360c34fc070d4bb84e47178f7dd",
+      "bytes": 220890
+    },
+    {
+      "path": "assets/lessons/dayu_l13_l24/clips/L23_DL_DALITLIERO_DetachFlipDoubleStem.mp4",
+      "sha256": "5dd1e6fc7ac5660650fd505f9dae43ddd0b292b1cca68027b93d47aacb379505",
+      "bytes": 193509
+    },
+    {
+      "path": "assets/lessons/dayu_l13_l24/clips/L24_KM_KAIMANN_DropMStemSharedDiag.mp4",
+      "sha256": "7a3c870e53601fccce8740ef3e0b0fd7e3ca16990b63d4abc651492caa5f9250",
+      "bytes": 232077
+    },
+    {
+      "path": "assets/lessons/dayu_l13_l24/evidence/MICRO_V1_JY_SF.png",
+      "sha256": "f48a86ebf85d8c3778b1bd7024fded903345a0809e3bd2bbfc0b636dbce5a711",
+      "bytes": 234359
+    },
+    {
+      "path": "assets/lessons/dayu_l13_l24/evidence/MICRO_V1_KD_MT_CL_L.png",
+      "sha256": "87ea4869fc02848abec92152963446f6a87488c14a63e91cadbb9e3a63100521",
+      "bytes": 489902
+    },
+    {
+      "path": "assets/lessons/dayu_l13_l24/evidence/MICRO_V2_SHARED_STROKE_6.png",
+      "sha256": "8b6999ef83dc7d7f4ca0850a3a261ebaf7c923c71af5c720cbfe4fc08ec869e0",
+      "bytes": 941905
+    },
+    {
+      "path": "assets/lessons/dayu_l13_l24/evidence/V1_L13_L18_part1.png",
+      "sha256": "86c0b5aaf7f883c37646ae780b6d0744a1354edd4b65a74cc184710907e05796",
+      "bytes": 349737
+    },
+    {
+      "path": "assets/lessons/dayu_l13_l24/evidence/V1_L13_L18_part2.png",
+      "sha256": "74d5dc1d777c76460e8052e081c972e633dbddfa619690bfe68bcfdfdfea10a1",
+      "bytes": 346431
+    },
+    {
+      "path": "assets/lessons/dayu_l13_l24/evidence/V2_L19_L24_part1.png",
+      "sha256": "473f0215db24744bbcfc8ce12fb2d123841aa27562b7680fa01747fd4ad34403",
+      "bytes": 411691
+    },
+    {
+      "path": "assets/lessons/dayu_l13_l24/evidence/V2_L19_L24_part2.png",
+      "sha256": "ef80b744f65c28b497bbf88d7089d9b91029beb98bbdfa4a536f5dca1425bf2d",
+      "bytes": 423755
+    },
+    {
+      "path": "references/dayu-morph-shared-l13-l24.md",
+      "sha256": "40e7a80cb0a12b7266ee2867915ad67e83b3502e6c7cd2575d0c37dbd9b5d655",
+      "bytes": 16137
+    },
+    {
+      "path": "references/disappearance-operators-l13-l24.json",
+      "sha256": "195386a46a3a8a365a7c3fdb0f50afc633e2d9ac2069234d49658df68e8f0778",
+      "bytes": 9047
+    }
+  ],
+  "source_conflicts": [
+    {
+      "lesson_id": "L14",
+      "supplied_formula_mapping": "F01+F06+F34",
+      "canonical_formula_ids": [
+        "F01",
+        "F34"
+      ],
+      "reason": "Supplied F06 denotes S radial swirl in this catalog and requires repetition; L14 micro evidence shows nonrepeating S serif contour with F and later crown/diamond. Use F01+F34; retain original source mapping."
+    },
+    {
+      "lesson_id": "L24",
+      "supplied_graph_law": "LAW_2_BOUNDARY_RETRACT",
+      "canonical_law": "LAW_1_COLLINEAR_ABSORB",
+      "reason": "Detailed playbook and operator spec specify SLIDE_ABSORB for M_left_stem into K_stem. No serif-foot retraction for KM."
+    },
+    {
+      "lesson_id": "L23",
+      "supplied_visual_addon": "Group8 conflates mandatory100% collinear absorption with a double stem retaining gap.",
+      "canonical_rule": "DETACH_MIGRATE and bowl flip preserve two parallel stems; no absorption100% requirement.",
+      "basis": "Detailed L23 playbook and operators spec list no disappeared strokes."
+    }
+  ]
+}

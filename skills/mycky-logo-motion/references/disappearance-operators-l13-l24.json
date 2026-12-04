@@ -1,0 +1,305 @@
+{
+  "version": "2.0-detailed",
+  "operators": {
+    "KEEP_MORPH": "Preserve stroke topology and morph contour to serif/angular target",
+    "SLIDE_ABSORB": "Translate stroke B until 100% collinear overlap with stroke A, then union & retire B",
+    "SHEAR_THEN_ABSORB": "Apply horizontal shear x'=x+k*(y-cy) until angle delta < 1 deg, then SLIDE_ABSORB",
+    "RETRACT_TO_SERIF": "Retract boundary vertical stem top-to-bottom leaving a crisp bottom serif foot",
+    "RETRACT_TO_ZERO": "Slightly tilt and shrink redundant short stem to L=0 inside shared diagonal",
+    "DETACH_MIGRATE": "Split stem from bowl into independent layers and translate stem to new spine position",
+    "FLIP_3D_Y": "Orthographic Y-axis flip x'=cx+cos(pi*u)*(x-cx) passing through edge-on u=0.5",
+    "ROTATE_Z_180": "Planar 180-deg rotation around true ink centroid after stroke draw-on completes",
+    "FADE_SWAP_DRAWON": "Fade block sans-serif (1->0) while drawing single continuous calligraphic stroke (0->1)",
+    "PUNCH_HOLLOW": "Open inner vertical negative-space cutout ONLY after collinear stems overlap 100%"
+  },
+  "lessons_substroke_spec": [
+    {
+      "id": "L13",
+      "letters": "JY",
+      "brand": "JUNYUNJIANGKANG",
+      "disappeared_strokes": [],
+      "strokes": [
+        {
+          "name": "J_shaft",
+          "op": "KEEP_MORPH",
+          "note": "Tilt -30 deg parallel to Y_left_arm, cross Y with halo gap"
+        },
+        {
+          "name": "J_hook",
+          "op": "KEEP_MORPH",
+          "note": "Thin serif sweep hugging Y base"
+        },
+        {
+          "name": "Y_arms_stem",
+          "op": "KEEP_MORPH",
+          "note": "High-contrast serif (thick left arm, thin right arm)"
+        }
+      ]
+    },
+    {
+      "id": "L14",
+      "letters": "SF",
+      "brand": "FASAINI",
+      "disappeared_strokes": [
+        "F_mid_bar_right_tip (replaced by diamond)"
+      ],
+      "strokes": [
+        {
+          "name": "S_body",
+          "op": "KEEP_MORPH",
+          "note": "Lower belly hugs F_stem left edge with crisp white gap, flares left at base"
+        },
+        {
+          "name": "F_stem_bars",
+          "op": "KEEP_MORPH",
+          "note": "Serif base flares right symmetrically; mid bar tip morphs to diamond at 8.27s"
+        },
+        {
+          "name": "Crown",
+          "op": "DRAW_ON_ACCENT",
+          "note": "Appears at 7.20s AFTER SF locks"
+        }
+      ]
+    },
+    {
+      "id": "L15",
+      "letters": "KD",
+      "brand": "CARTNEEN",
+      "disappeared_strokes": [
+        "D_vertical_stem (absorbed into K_stem then hollowed)"
+      ],
+      "strokes": [
+        {
+          "name": "K_stem",
+          "op": "PUNCH_HOLLOW",
+          "note": "Highlighted RED at 14.97s; hollows after D_stem overlaps 100% at 16.13s"
+        },
+        {
+          "name": "D_stem",
+          "op": "SLIDE_ABSORB",
+          "note": "Highlighted RED at 14.97s; slides left onto K_stem at 15.89-16.13s"
+        },
+        {
+          "name": "K_diagonals_D_bowl",
+          "op": "KEEP_MORPH",
+          "note": "Serif contrast; K lower tail pierces slightly below D base"
+        }
+      ]
+    },
+    {
+      "id": "L16",
+      "letters": "CL",
+      "brand": "C.L STONE ORE",
+      "disappeared_strokes": [],
+      "strokes": [
+        {
+          "name": "C_curve",
+          "op": "KEEP_MORPH",
+          "note": "Straighten into 3-segment 120-deg hexagonal half"
+        },
+        {
+          "name": "L_body",
+          "op": "KEEP_MORPH",
+          "note": "Tilt bottom bar +30 deg to match 120-deg hex"
+        },
+        {
+          "name": "Hex_3D_frame",
+          "op": "DRAW_ON_ACCENT",
+          "note": "Draws from top apex downwards with uniform negative-space gap"
+        }
+      ]
+    },
+    {
+      "id": "L17",
+      "letters": "MT",
+      "brand": "ONLY THE MEMBERS",
+      "disappeared_strokes": [],
+      "strokes": [
+        {
+          "name": "T_stem",
+          "op": "KEEP_MORPH",
+          "note": "Slides to exact M center x=cx and extends down as central spear"
+        },
+        {
+          "name": "T_crossbar",
+          "op": "KEEP_MORPH",
+          "note": "Bends into angled crest crown"
+        },
+        {
+          "name": "M_body",
+          "op": "KEEP_MORPH",
+          "note": "Tapers outer legs symmetrically around T spine"
+        }
+      ]
+    },
+    {
+      "id": "L18",
+      "letters": "L",
+      "brand": "NVSE",
+      "disappeared_strokes": [
+        "Block_sans_L (full fade swap)"
+      ],
+      "strokes": [
+        {
+          "name": "Block_L",
+          "op": "FADE_SWAP_DRAWON",
+          "note": "Fades out at 32.10s while calligraphic L draws on 32.10-32.99s"
+        },
+        {
+          "name": "Calligraphic_L",
+          "op": "ROTATE_Z_180",
+          "note": "Rotates 180 deg Z at 33.21-33.43s into dancer torso"
+        },
+        {
+          "name": "Head_dot_and_ring",
+          "op": "DRAW_ON_ACCENT",
+          "note": "Dot pops at 34.91s; outer brush circle draws CCW 35.94-36.97s"
+        }
+      ]
+    },
+    {
+      "id": "L19",
+      "letters": "DD",
+      "brand": "DUDHI",
+      "disappeared_strokes": [
+        "D1_vertical_stem (absorbed into D2_stem)"
+      ],
+      "strokes": [
+        {
+          "name": "D1_body",
+          "op": "FLIP_3D_Y",
+          "note": "Point-symmetry flip visible edge-on at 2.02s"
+        },
+        {
+          "name": "D1_stem",
+          "op": "SLIDE_ABSORB",
+          "note": "Merges 100% into D2_stem -> BLUE shared spine at 2.75s"
+        },
+        {
+          "name": "D1_D2_bowls",
+          "op": "KEEP_MORPH",
+          "note": "Interlock with clean white halo gap at crossings"
+        }
+      ]
+    },
+    {
+      "id": "L20",
+      "letters": "VM",
+      "brand": "VMAN YING",
+      "disappeared_strokes": [
+        "M_left_vertical_stem (retracts top-to-bottom leaving tiny bottom-left serif foot)"
+      ],
+      "strokes": [
+        {
+          "name": "V_arms",
+          "op": "SLIDE_ABSORB",
+          "note": "Overlaps M inner V 100% -> BLUE shared V at 8.54s"
+        },
+        {
+          "name": "M_left_stem",
+          "op": "RETRACT_TO_SERIF",
+          "note": "Retracts top-to-bottom 7.38-7.62s leaving pointed left serif foot"
+        },
+        {
+          "name": "Teardrop_curl",
+          "op": "DRAW_ON_ACCENT",
+          "note": "Blooms inward from top-right of V at 7.97-8.20s"
+        }
+      ]
+    },
+    {
+      "id": "L21",
+      "letters": "HA",
+      "brand": "HOEI ALITE",
+      "disappeared_strokes": [
+        "H_right_stem (shears +20 deg & absorbs into A_left_leg)",
+        "A_crossbar (fuses into H curved arch)"
+      ],
+      "strokes": [
+        {
+          "name": "H_right_stem",
+          "op": "SHEAR_THEN_ABSORB",
+          "note": "Shears +20 deg (15.27s) then absorbs into A_left_leg -> BLUE shared leg at 16.05s"
+        },
+        {
+          "name": "H_A_crossbars",
+          "op": "KEEP_MORPH",
+          "note": "Fuse into one continuous curved arch bridge"
+        }
+      ]
+    },
+    {
+      "id": "L22",
+      "letters": "XY",
+      "brand": "HUAXIYU",
+      "disappeared_strokes": [
+        "Y_lower_vertical_stem (retracts to zero inside X '/' diagonal)"
+      ],
+      "strokes": [
+        {
+          "name": "Y_lower_stem",
+          "op": "RETRACT_TO_ZERO",
+          "note": "Tilts and shrinks into X '/' diagonal at 20.58-20.82s"
+        },
+        {
+          "name": "Y_right_arm_X_slash",
+          "op": "SLIDE_ABSORB",
+          "note": "Fuses into single continuous BLUE '/' diagonal at 21.74s"
+        },
+        {
+          "name": "Y_left_arm",
+          "op": "KEEP_MORPH",
+          "note": "Parallel short thick bar left of X '\\' with crisp white gap"
+        }
+      ]
+    },
+    {
+      "id": "L23",
+      "letters": "DL",
+      "brand": "DALIT LIERO",
+      "disappeared_strokes": [],
+      "strokes": [
+        {
+          "name": "D_stem",
+          "op": "DETACH_MIGRATE",
+          "note": "Detaches from D_bowl at 26.88s and pairs beside L_stem -> BLUE double spine at 28.31s"
+        },
+        {
+          "name": "D_bowl",
+          "op": "FLIP_3D_Y",
+          "note": "3D Y-flip edge-on at 27.00s -> faces left like '('"
+        },
+        {
+          "name": "L_body",
+          "op": "KEEP_MORPH",
+          "note": "High-contrast serif right partner"
+        }
+      ]
+    },
+    {
+      "id": "L24",
+      "letters": "KM",
+      "brand": "KAIMANN",
+      "disappeared_strokes": [
+        "M_left_vertical_stem (absorbed into K_stem)"
+      ],
+      "strokes": [
+        {
+          "name": "M_left_stem",
+          "op": "SLIDE_ABSORB",
+          "note": "Absorbs completely into K_stem at 33.07-33.19s"
+        },
+        {
+          "name": "K_lower_leg_M_left_diag",
+          "op": "SLIDE_ABSORB",
+          "note": "Merges into single BLUE '\\' diagonal at 34.80s"
+        },
+        {
+          "name": "M_right_inline",
+          "op": "DRAW_ON_ACCENT",
+          "note": "Thin inline watchmaker rail draws down M_right_stem at 33.56-33.80s"
+        }
+      ]
+    }
+  ]
+}

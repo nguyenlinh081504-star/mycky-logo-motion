@@ -78,3 +78,28 @@ Ngày review: 2026-11-06. Nguồn: https://www.tiktok.com/@mycky1508.
 → lấy dày vùng thay đổi → xem → ghi timecode/ancestry/confidence → chỉ thêm ID khi
 thật sự khác cơ chế. Nếu chỉ biến thể module/offset/số cánh, ghi variant_of ID
 thay vì thổi phồng số công thức. Gắn ảnh evidence với entry; không tự đánh watched.
+
+
+<a id="dayu-shared-l13-l24"></a>
+## Dayu L13–L24: shared stroke / disappearance
+
+**ID của gói nguồn khác catalog:** F43 → F74; F44 → F75; F45 → F76; F46 → F77; F47 → F78; F48 → F79. F43–F48 cũ giữ nguyên. Các tên F43–F48 trong playbook/spec nguồn thuộc namespace `dayu_l13_l24`; dùng ID canonical trên khi gọi catalog.
+
+Bổ sung 12 clip local Dayu; giữ nguyên study kênh Mycky ở trên. Full source V1/V2 không có trong ZIP, metadata/timecode là do gói cung cấp; không nhận đã xem bản gốc.
+
+| Observation | Lesson | Glyphs | Source window (s) | Formula canonical (source) |
+|---|---|---|---|---|
+| O41 | L13 | JY | 01.15-03.80 | F01+F14+F17 (F01+F14+F17) |
+| O42 | L14 | SF | 04.95-09.60 | F01+F34 (nguồn F01+F06+F34) |
+| O43 | L15 | KD | 13.00-17.60 | F74 (F43) |
+| O44 | L16 | CL | 18.80-23.00 | F75 (F44) |
+| O45 | L17 | MT | 24.00-28.60 | F76 (F45) |
+| O46 | L18 | L | 31.83-38.00 | F77 (F46) |
+| O47 | L19 | DD | 00.90-04.70 | F78 (F47) |
+| O48 | L20 | VM | 06.49-10.60 | F79 (F48) |
+| O49 | L21 | HA | 14.40-18.00 | F74 (F43) |
+| O50 | L22 | XY | 19.69-23.80 | F79 (F48) |
+| O51 | L23 | DL | 26.43-30.20 | F78 (F47) |
+| O52 | L24 | KM | 32.00-36.20 | F79 (F48) |
+
+[Playbook chi tiết](dayu-morph-shared-l13-l24.md) · [Operator spec](disappearance-operators-l13-l24.json) · [Graph tổng hợp](dayu-knowledge-graph.json)

@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:logo-stroke-split-4k:motion-handoff:1.0",
+  "title": "Observed logo ownership and motion handoff",
+  "type": "object",
+  "required": ["schema_version", "canvas", "roles", "junctions", "shared_owners", "boundaries", "reconstructed_assets", "composition_policy"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "canvas": {
+      "type": "object", "required": ["width", "height", "origin", "coordinates"],
+      "properties": {
+        "width": {"type": "integer", "minimum": 1}, "height": {"type": "integer", "minimum": 1},
+        "origin": {"const": "top-left"}, "coordinates": {"const": "source pixel centers"}
+      }
+    },
+    "roles": {
+      "type": "object", "minProperties": 1,
+      "propertyNames": {"$ref": "#/$defs/id"},
+      "additionalProperties": {"$ref": "#/$defs/role"}
+    },
+    "junctions": {"type": "array", "items": {"$ref": "#/$defs/junction"}},
+    "shared_owners": {
+      "type": "object", "propertyNames": {"$ref": "#/$defs/id"},
+      "additionalProperties": {"type": "array", "minItems": 2, "uniqueItems": true, "items": {"$ref": "#/$defs/id"}}
+    },
+    "boundaries": {
+      "type": "array", "items": {
+        "type": "object", "required": ["id", "provenance"],
+        "properties": {"id": {"$ref": "#/$defs/id"}, "provenance": {"enum": ["measured", "inferred"]}}
+      }
+    },
+    "reconstructed_assets": {
+      "type": "array", "items": {
+        "type": "object", "required": ["role", "file", "provenance", "evidence"],
+        "properties": {
+          "role": {"$ref": "#/$defs/id"}, "file": {"type": "string", "minLength": 1},
+          "provenance": {"const": "reconstructed"}, "evidence": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "composition_policy": {"type": "string", "minLength": 1}
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$"},
+    "provenance": {"enum": ["measured", "inferred", "reconstructed"]},
+    "xy": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number"}},
+    "junction": {
+      "type": "object", "required": ["id", "roi"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "roi": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "integer", "minimum": 0}}
+      }
+    },
+    "role": {
+      "type": "object", "required": ["owner", "pieces", "file", "provenance", "pivot", "occlusion", "occlusion_status"],
+      "properties": {
+        "owner": {"$ref": "#/$defs/id"},
+        "pieces": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "file": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,63}_target_pure\\.png$"},
+        "provenance": {"$ref": "#/$defs/provenance"},
+        "pivot": {
+          "type": "object", "required": ["xy", "provenance"],
+          "properties": {
+            "xy": {"$ref": "#/$defs/xy"}, "provenance": {"$ref": "#/$defs/provenance"}, "basis": {"type": "string"}
+          }
+        },
+        "occlusion_status": {"enum": ["specified", "unspecified"]},
+        "occlusion": {
+          "type": "array", "items": {
+            "type": "object", "required": ["junction_id", "other_role", "relation", "provenance"],
+            "properties": {
+              "junction_id": {"$ref": "#/$defs/id"}, "other_role": {"$ref": "#/$defs/id"},
+              "relation": {"enum": ["over", "under", "shared", "unknown"]},
+              "provenance": {"$ref": "#/$defs/provenance"}, "evidence": {"type": "string"}
+            }
+          }
+        }
+      }
+    }
+  }
+}
