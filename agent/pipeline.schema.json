@@ -1,0 +1,242 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mycky.local/schema/logo-motion-job-v4.5",
+  "title": "Mycky Logo Motion Agent Job V4.5",
+  "type": "object",
+  "required": [
+    "version",
+    "job_id",
+    "revision",
+    "mode",
+    "status",
+    "stage",
+    "config",
+    "artifacts",
+    "repair_history",
+    "events",
+    "created_at",
+    "updated_at"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "4.5"
+    },
+    "job_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-]{1,80}$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "mode": {
+      "enum": [
+        "auto",
+        "ideation"
+      ]
+    },
+    "status": {
+      "enum": [
+        "NEW",
+        "RUNNING",
+        "AWAITING_USER_SELECTION",
+        "AWAITING_RENDER_INPUT",
+        "NEEDS_RENDER_INPUT",
+        "ESCALATED_TO_USER",
+        "COMPLETED",
+        "FAILED"
+      ]
+    },
+    "stage": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 6
+    },
+    "config": {
+      "type": "object",
+      "required": [
+        "logo",
+        "logo_sha256",
+        "candidate",
+        "letters",
+        "letter_count",
+        "target",
+        "memory_dir",
+        "annotations",
+        "selected_candidate",
+        "require_blank",
+        "morph_window"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "logo": {
+          "type": "string",
+          "minLength": 1
+        },
+        "logo_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "candidate": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "letters": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "letter_count": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2
+        },
+        "target": {
+          "enum": [
+            "tiktok",
+            "capcut"
+          ]
+        },
+        "memory_dir": {
+          "type": "string",
+          "minLength": 1
+        },
+        "annotations": {
+          "type": "object"
+        },
+        "selected_candidate": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "require_blank": {
+          "type": "boolean"
+        },
+        "morph_window": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "working_morph_window": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      }
+    },
+    "artifacts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    "repair_history": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/repair"
+      }
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "time",
+          "stage",
+          "status",
+          "message"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "time": {
+            "type": "string"
+          },
+          "stage": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 6
+          },
+          "status": {
+            "type": "string"
+          },
+          "message": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "updated_at": {
+      "type": "string"
+    },
+    "error": {
+      "type": [
+        "object",
+        "null"
+      ]
+    }
+  },
+  "$defs": {
+    "repair": {
+      "type": "object",
+      "required": [
+        "code",
+        "prescription",
+        "fingerprint",
+        "parameters",
+        "status",
+        "round"
+      ],
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "prescription": {
+          "type": "string"
+        },
+        "fingerprint": {
+          "type": "string"
+        },
+        "parameters": {
+          "type": "object"
+        },
+        "status": {
+          "enum": [
+            "planned",
+            "success",
+            "failed",
+            "needs_render_input"
+          ]
+        },
+        "round": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        }
+      },
+      "additionalProperties": true
+    }
+  }
+}
