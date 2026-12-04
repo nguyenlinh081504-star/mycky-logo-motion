@@ -119,6 +119,12 @@ const ink='#151515',red='#d84433',blue='#246abb';
 const ease=q=>api.slideAbsorbStem({x:1},{x:0},q).t,cl=q=>Math.max(0,Math.min(1,q));
 function line(d,color=ink,w=14,extra=''){return `<path d="${d}" fill="none" stroke="${color}" stroke-width="${w}" stroke-linejoin="round" ${extra}/>`;}
 function rect(x,y,w,h,fill=ink){return `<rect x="${n(x)}" y="${n(y)}" width="${n(w)}" height="${n(Math.max(0,h))}" fill="${fill}"/>`;}
+// Filled calligraphic ribbon: width follows the stroke, not a uniform SVG pen.
+function ribbonOutline(cs,widths){
+ const left=[],right=[];
+ cs.forEach((c,j)=>{for(let i=0;i<=40;i++){if(j&&i===0)continue;const t=i/40,u=1-t,p=[0,1].map(k=>u*u*u*c[0][k]+3*u*u*t*c[1][k]+3*u*t*t*c[2][k]+t*t*t*c[3][k]),v=[0,1].map(k=>3*u*u*(c[1][k]-c[0][k])+6*u*t*(c[2][k]-c[1][k])+3*t*t*(c[3][k]-c[2][k])),len=Math.hypot(...v),width=widths[j]*(1-t)+widths[j+1]*t,nx=-v[1]/len*width/2,ny=v[0]/len*width/2;left.push([p[0]+nx,p[1]+ny]);right.push([p[0]-nx,p[1]-ny]);}});
+ return path(left.concat(right.reverse()))+'Z';
+}
 for(const [id,title] of titles){
  let modes=id==='43'?'<option>KD</option><option>HA</option>':id==='47'?'<option>DD</option><option>DL</option>':id==='48'?'<option>VM</option><option>XY</option><option>KM</option>':'';
  root.insertAdjacentHTML('beforeend',`<article class="card" id="sharedCard${id}" data-dayu-runtime-card data-source-formula="F${id}" data-catalog-formula="F${Number(id)+31}"><span class="badge">DAYU · nguồn F${id} → catalog F${Number(id)+31}</span><h2>${esc(title)}</h2><svg id="sharedSvg${id}" viewBox="0 0 420 360" role="img" aria-label="${esc(title)}"></svg><div class="controls"><label>q <output id="sharedOut${id}">0.00</output></label><button id="sharedPlay${id}">Phát</button>${modes?`<select id="sharedMode${id}" aria-label="Biến thể F${id}">${modes}</select>`:''}<label><input id="sharedColor${id}" type="checkbox" checked> Tô đỏ/xanh vai nét</label></div><input id="sharedQ${id}" aria-label="Scrub nguồn F${id}" type="range" min="0" max="1" step=".001" value="0"><p id="sharedPhase${id}" class="phase"></p></article>`);
@@ -128,29 +134,64 @@ function render(id,q){
  q=cl(q);const colored=$('sharedColor'+id).checked,cA=colored?red:ink,cB=colored?blue:ink,mode=$('sharedMode'+id)?.value;let svg='',state,phase='';
  if(id==='43'&&mode==='KD'){
   const s=api.slideAbsorbStem({x:120},{x:270},cl(q/.65),{showSharedHighlight:colored});const h=s.absorbed?api.punchHollowCore({x:120,w:24},cl((q-.65)/.35),{absorbed:s.absorbed}):null;
-  svg=line('M132 170L226 90M132 170L238 250',ink,18-8*ease(q))+line(`M${s.xB} 90C${s.xB+154} 90 ${s.xB+154} 250 ${s.xB} 250`,ink,18-5*ease(q))+rect(108,90,24,160,cA)+(s.renderB?rect(s.xB-12,90,24,160,cB):'');
+  svg=line('M132 170L226 90M132 170L238 250',ink,18-8*ease(q))+line(`M${s.xB} 90C${s.xB+120} 90 ${s.xB+120} 250 ${s.xB} 250`,ink,18-5*ease(q))+rect(108,90,24,160,cA)+(s.renderB?rect(s.xB-12,90,24,160,cB):'');
   if(h)svg+=rect(120-h.holeWidth/2,90,h.holeWidth,160,'#fff');state={slide:s,hollow:h};phase=s.absorbed?'Trụ đã nhập; mở lõi, không cộng alpha của hai bản.':'Giữ cả hai trụ đến khi khớp vị trí và pha.';
  }else if(id==='43'){
-  const s=api.shearThenAbsorb({x:85,cy:180},-20,200,q);const k=s.shearK;
+  const s=api.shearThenAbsorb({x:100,cy:180},-20,200,q);const k=s.shearK;
   const ax=y=>260+Math.tan(-20*Math.PI/180)*(y-180);svg=line(`M${ax(260)} 260L${ax(90)} 90L${2*ax(90)-ax(260)} 260M${ax(201)} 201H${2*ax(90)-ax(201)}`,ink,14)+`<g transform="matrix(1 0 ${k} 1 ${s.x-k*180} 0)">${line('M0 90V260',ink,14)}${s.renderDuplicateStem?line('M60 90V260',cB,14):''}${line('M0 175H60',ink,12)}</g>`;state=s;phase=s.phase==='shear'?'Khớp góc trước, chưa dịch ngang.':'Khóa góc rồi trượt vào chân A; chỉ bỏ trụ lặp khi đã hấp thụ.';
  }else if(id==='44'){
-  const t=ease(cl(q/.58)),circle=Array.from({length:61},(_,i)=>{const a=-Math.PI/2-i*Math.PI/60;return [210+100*Math.cos(a),180+100*Math.sin(a)];}),hex=[[210,80],[123.397,130],[123.397,230],[210,280]],curve=circle.map((p,i)=>{const u=i/60*3,k=Math.min(2,Math.floor(u)),f=u-k;return [p[0]*(1-t)+(hex[k][0]+(hex[k+1][0]-hex[k][0])*f)*t,p[1]];});
-  // The sampled C is fitted to the measured three-edge half hexagon; interpolate y separately.
-  curve.forEach((p,i)=>{const u=i/60*3,k=Math.min(2,Math.floor(u)),f=u-k;p[1]=circle[i][1]*(1-t)+(hex[k][1]+(hex[k+1][1]-hex[k][1])*f)*t;});
-  const frame=ease(cl((q-.58)/.42));svg=line(path(curve),cA,14)+line(`M243 82V${252-12*t}L${303-31*t} ${252-29*t}`,ink,14)+line('M210 53L320 116V244L210 307L100 244V116Z M210 66L309 123V237L210 294L111 237V123Z M210 53V66 M320 244L309 237 M100 244L111 237',cB,5,`pathLength="1" stroke-dasharray="1" stroke-dashoffset="${1-frame}"`);state={fold:t,frameTrim:frame,angleDeg:120};phase=q<.58?'Gập lõi CL vào nửa lục giác; không xóa nét.':'Lõi giữ nguyên; vẽ vỏ ngoài với khe âm riêng.';
+  // One regular point-up hexagon defines every slope: ±1/sqrt(3), vertical.
+  const t=ease(cl(q/.58)),cx=210,cy=180,r=132,h=Math.sqrt(3)*r/2;
+  const vertices=radius=>Array.from({length:6},(_,i)=>{const a=(-90+i*60)*Math.PI/180;return [cx+radius*Math.cos(a),cy+radius*Math.sin(a)];});
+  const outer=vertices(r),inner=vertices(116),core=vertices(96),cTarget=[core[0],core[5],core[4],core[3]];
+  const cSource=Array.from({length:61},(_,i)=>{const a=-Math.PI/2-i*Math.PI/60;return [cx-12+84*Math.cos(a),cy+96*Math.sin(a)];});
+  const curve=cSource.map((p,i)=>{const u=i/60*3,k=Math.min(2,Math.floor(u)),f=u-k;return [p[0]*(1-t)+(cTarget[k][0]+(cTarget[k+1][0]-cTarget[k][0])*f)*t,p[1]*(1-t)+(cTarget[k][1]+(cTarget[k+1][1]-cTarget[k][1])*f)*t];});
+  // L's top/bottom align with C; its foot uses exactly the lower-right hex slope.
+  const lx=cx+12,lBottom=cy+96,footX=core[2][0],footY=lBottom-(footX-lx)/Math.sqrt(3),ly=cy+96;
+  const lpts=[[lx,cy-96],[lx,ly],[lx+59*(1-t)+(footX-lx)*t,ly*(1-t)+footY*t]];
+  const frame=ease(cl((q-.58)/.42)),outline=path(outer)+'Z '+path(inner)+'Z '+[0,2,4].map(i=>'M'+outer[i].join(' ')+'L'+inner[i].join(' ')).join(' ');
+  svg=`<g data-cl-core>${line(path(curve),cA,12)}${line(path(lpts),ink,12)}</g>`+line(outline,cB,5,`data-cl-shell pathLength="1" stroke-dasharray="1" stroke-dashoffset="${1-frame}"`);
+  state={fold:t,frameTrim:frame,angleDeg:120,center:[cx,cy],hex:outer,coreC:cTarget,coreL:lpts};phase=q<.58?'C và L thẳng trục đứng; gập theo góc lục giác120°.':'Khóa lõi CL; cạnh xiên song song chính xác với khung lục giác.';
  }else if(id==='45'){
   const s=api.slideAbsorbStem({x:210},{x:303},cl(q/.6));const t=ease(cl((q-.6)/.4)),cx=s.xB;
   svg=line('M115 262V95L210 228L305 95V262',ink,14)+line(`M${cx-55} 92H${cx+55}M${cx} 92V${260+32*t}`,cB,14)+`<path d="M${cx-12*t} ${280*t+180*(1-t)}L${cx} ${292*t+180*(1-t)}L${cx+12*t} ${280*t+180*(1-t)}" fill="${cB}"/>`;state={spineX:cx,extension:t,stemRetired:false};phase=q<.6?'Đưa trục T về tâm M; giữ toàn bộ T.':'Khóa đối xứng x=210, kéo mũi giáo xuống đáy.';
  }else if(id==='46'){
   const s=api.fadeSwapSingleStroke180(q),accent=ease(cl((q-.9)/.1));
-  svg=`<path d="M148 82H176V245H276V273H148Z" fill="${cA}" opacity="${s.blockAlpha}"/><g transform="rotate(${s.rotateDeg} 210 180)">${line('M248 94C211 31 158 111 208 158C280 225 131 290 166 220C188 176 248 221 280 235',cB,9,`pathLength="1" stroke-dasharray="1" stroke-dashoffset="${1-s.strokeTrim}"`)}</g><circle cx="267" cy="80" r="${9*accent}" fill="${ink}"/><circle cx="210" cy="180" r="137" fill="none" stroke="${ink}" stroke-width="2" opacity="${accent}"/>`;state=s;phase=s.strokeTrim<1?'Fade chữ khối và draw-on theo độ dài nét; góc xoay=0.':'Nét đã vẽ đủ; xoay180°, accent xuất hiện sau.';
+  // Final pose is centered first; rotate its inverse initial pose into place.
+  const cs=[[[112,133],[125,114],[201,148],[232,139]],[[232,139],[263,130],[276,105],[255,112]],[[255,112],[234,119],[210,169],[196,206]],[[196,206],[182,243],[177,264],[189,273]],[[189,273],[201,282],[217,260],[204,232]],[[204,232],[199,222],[197,213],[194,209]]];
+  const dancer='M'+cs[0][0].join(' ')+cs.map(c=>'C'+c.slice(1).map(p=>p.join(' ')).join(' ')).join(''),outline=ribbonOutline(cs,[.6,2.2,3,10,7,3,.1]);
+  const ring={cx:210,cy:180,r:120},offset=[24,-13],neck=[256,126],head=[256,93];
+  svg=`<path d="M151 84H176V247H269V272H151Z" fill="${cA}" opacity="${s.blockAlpha}"/><defs><mask id="dancerTrim" maskUnits="userSpaceOnUse" x="90" y="70" width="210" height="220">${line(dancer,'white',24,`pathLength="1" stroke-dasharray="1" stroke-dashoffset="${1-s.strokeTrim}" stroke-linecap="round"`)}</mask></defs><g transform="rotate(${s.rotateDeg-180} 210 180)"><g transform="translate(24 -13)"><path data-dancer d="${outline}" fill="${cB}" mask="url(#dancerTrim)"/></g></g><circle data-head cx="${head[0]}" cy="${head[1]}" r="${8*accent}" fill="${ink}"/><circle data-dancer-ring cx="${ring.cx}" cy="${ring.cy}" r="${ring.r}" fill="none" stroke="${ink}" stroke-width="2" opacity="${accent}"/>`;
+  state={...s,ring,neck,head,targetRotation:0,offset};phase=s.strokeTrim<1?'Vẽ nét thư pháp thanh–đậm trước khi xoay; giữ cùng tâm vòng.':'Tư thế đích cân tâm; chấm đầu nằm thẳng phía trên hõm cổ.';
  }else if(id==='47'){
-  const pts=Array.from({length:51},(_,i)=>[130+100*Math.sin(i*Math.PI/50),170-90*Math.cos(i*Math.PI/50)]),target=mode==='DL'?286:310,pivot=(target+130)/2,s=api.detachMigrateAndFlipY(pts,{x:130},target,pivot,q);const retire=mode==='DD'&&q>=.98&&Math.abs(s.stemX-target)<=.25;
-  svg=line(path(s.bowlPts),ink,14)+(retire?'':rect(s.stemX-7,80,14,180,cA));
-  svg+=mode==='DL'?line('M310 80V260H370',cB,14):line('M310 80C438 80 438 260 310 260Z',cB,14);state={...s,mode,sharedStemRetired:retire};phase=`Chiếu cạnh |cosθ|=${s.edgeOnWidthRatio.toFixed(3)} · ${mode==='DL'?'giữ hai trụ và khe riêng':'hai D nhập trụ tại đích'}.`;
+  const cx=210,cy=180;
+  if(mode==='DD'){
+   // Hooked D lobe; its partner is the exact point-symmetric image, not a
+   // second right-facing semicircle. A central spine is shared at the end.
+   const hook='M207 82L215 82L215 121L207 121C207 111 201 111 191 113C159 121 131 138 118 159C107 176 106 192 117 202C135 220 165 210 185 197C207 183 226 165 231 151L218 146L223 138L250 149L246 157L240 156C230 180 211 199 188 213C159 231 125 233 107 215C83 190 100 157 122 136C146 114 173 103 193 98C206 95 207 91 207 82Z';
+   const birth=.52,fit=ease(cl((q-birth)/(1-birth))),blend=ease(cl((q-birth)/.18)),s=api.detachMigrateAndFlipY([[120,94],[183,94],[183,266],[120,266]],{x:120},210,165,q);
+   const cos=s.cosTheta,showTarget=q>=birth,dx=(1-fit)*(-52),scale=.80+.20*fit;
+   if(blend<1){
+    const d='M0 -86H19C94 -86 94 86 19 86H0Z',bowl='M0 -86C94 -86 94 86 0 86';
+    svg=`<g opacity="${1-blend}"><g transform="translate(120 180) scale(${cos} 1)">${line(bowl,cA,14)}</g>${rect(113,94,14,172,cA)}<g transform="translate(276 180)">${line(d,cB,14)}</g></g>`;
+   }
+   if(blend>0){
+    const left=`<path data-dd-lobe="a" d="${hook}" fill="${cA}"/>`,right=`<path data-dd-lobe="b" d="${hook}" fill="${cB}" transform="rotate(180 210 180)"/>`;
+    svg+=`<g data-dd-pair opacity="${blend}" transform="translate(${dx} 0) translate(210 180) scale(${scale}) translate(-210 -180)">${left}${right}</g>`;
+   }
+   state={...s,center:[cx,cy],pointSymmetric:blend===1&&fit===1,fit,blend,sharedStemRetired:q>=.98,mode};phase=showTarget?'Hai bụng D cong móc là cặp xoay180° quanh (210,180); khe đan giữ thoáng.':`Tách trụ và lật Y qua cạnh mỏng |cosθ|=${s.edgeOnWidthRatio.toFixed(3)} trước khi khớp cặp D.`;
+  }else{
+   const pts=Array.from({length:51},(_,i)=>[124+92*Math.sin(i*Math.PI/50),180-84*Math.cos(i*Math.PI/50)]),s=api.detachMigrateAndFlipY(pts,{x:124},222,173,q);
+   svg=line(path(s.bowlPts),ink,12)+rect(s.stemX-6,96,12,168,cA)+line('M244 96V264H304',cB,12);state={...s,center:[cx,cy],mode,sharedStemRetired:false};phase=`Chiếu cạnh |cosθ|=${s.edgeOnWidthRatio.toFixed(3)} · DL giữ hai trụ và khe riêng.`;
+  }
  }else if(id==='48'&&mode==='VM'){
-  const s=api.retractStemToSerif({x:120,yTop:90,yBottom:260,w:16},cl((q-.3)/.7));const x=api.slideAbsorbStem({x:0},{x:-70},cl(q/.3)).xB;
-  svg=line('M120 90L210 260L300 90V260',ink,14)+rect(112,s.yTop,16,s.remainingHeight,cA)+`<g transform="translate(${x} 0)">${line('M120 90L210 260L300 90',cB,14)}</g>`;state=s;phase='Khớp lõi V rồi rút trụ M từ trên xuống; giữ mấu serif đáy.';
+  const s=api.retractStemToSerif({x:120,yTop:90,yBottom:260,w:16},cl((q-.3)/.7)),x=api.slideAbsorbStem({x:0},{x:-70},cl(q/.3)).xB;
+  const ratio=cl((s.remainingHeight-s.minSerifHeight)/(170-s.minSerifHeight)),top=s.yTop;
+  // The last fraction is a pointed serif anchored on the baseline. The two
+  // concave sides meet at a cusp, never a detached rectangle.
+  const foot=`M99 260C110 259 117 ${n(top+9)} 120 ${n(top)}C123 ${n(top+9)} 130 259 141 260Z`,stem=ratio>.001?rect(112,top,16,Math.max(0,260-top-9),cA):'';
+  svg=line('M120 90L210 260L300 90V260',ink,12)+stem+`<path data-vm-serif d="${foot}" fill="${cA}"/><g transform="translate(${x} 0)">${line('M120 90L210 260L300 90',cB,12)}</g>`;
+  state={...s,serifBaseline:260,serifTip:[120,top]};phase='Trụ trái thu về một serif tam giác nhọn trên cùng đường đáy; không còn khối vuông rời.';
  }else if(id==='48'&&mode==='XY'){
   const s=api.retractShortStemToZero({length:95},-45,q),r=s.angleDeg*Math.PI/180;
   svg=line('M100 90L300 270M300 90L100 270',ink,14)+line('M125 80L210 170L300 80',cB,12)+(s.visible?line(`M210 170L${210+Math.sin(r)*s.length} ${170+Math.cos(r)*s.length}`,cA,12):'');state=s;phase='Chỉ thu hồi thân ngắn Y vào chéo /; không fade cả chữ.';
@@ -158,6 +199,8 @@ function render(id,q){
   const s=api.slideAbsorbStem({x:120},{x:255},q,{showSharedHighlight:colored});
   svg=line('M120 90V260M120 175L225 90M120 175L230 260',ink,14)+line(`M${s.xB} 90L${(s.xB+320)/2} 210L320 90V260`,cB,14)+(s.renderB?rect(s.xB-7,90,14,170,cA):'');state=s;phase='Trụ M hấp thụ vào K; đây không phải nhánh rút về mấu serif.';
  }
+ const registration=id==='43'?(mode==='KD'?[37,10]:[-52.7573,5]):id==='45'?[0,-12]:id==='47'&&mode==='DL'?[-7,0]:id==='48'?(mode==='VM'?[10.5,5]:mode==='XY'?[10,5]:[-10,5]):[0,0];
+ svg=`<g data-registration transform="translate(${registration.join(' ')})">${svg}</g>`;
  $('sharedSvg'+id).innerHTML=svg;$('sharedQ'+id).value=q;$('sharedOut'+id).textContent=q.toFixed(2);$('sharedPhase'+id).textContent=phase;states[id]=state;return state;
 }
 function stop(id){playing[id]=false;$('sharedPlay'+id).textContent='Phát';}
