@@ -37,7 +37,8 @@
 <li><a href="../assets/lessons/dayu_6_secrets/clips/L04_Rotate4x90_W_WHITE_MOON.mp4">DAYU L04 · W / WHITE MOON</a> · module ribbon rồi ba lượt nhân 90°.</li>
 <li><a href="../assets/lessons/dayu_6_secrets/clips/L05_SubtractiveArcStar_G_GLOBAL_COSMIC.mp4">DAYU L05 · G / GLOBAL COSMIC</a> · cửa sổ chính 0,5–3,6s.</li>
 <li><a href="../assets/lessons/dayu_6_secrets/clips/L06_ProportionMirrorBud_G_GRACE_LOVELY.mp4">DAYU L06 · G / GRACE LOVELY</a> · cửa sổ chính 1,0–4,2s.</li>
-</ul><p><a href="visual-playbook.md#dayu-swash-L07-L12">L07–L12 · video swash, deep12frame và anatomy</a> · <a href="../scripts/dayu-swash-native-geometry.json">Source contour chỉnh sửa được của Lab V22</a></p></section><footer><a href="visual-playbook.md#dayu-recipes-links">Visual playbook</a> · <a href="reference-video-ledger.json">Ledger</a> · <a href="dayu-6-secrets-graph.json">Knowledge graph</a>. Giữ nguyên artwork mới; demo không thay static fit và kiểm chuyển động.</footer>
+</ul><p><a href="visual-playbook.md#dayu-swash-L07-L12">L07–L12 · video swash, deep12frame và anatomy</a> · <a href="../scripts/dayu-swash-native-geometry.json">Source contour chỉnh sửa được của Lab V22</a></p></section><section id="dayuRuntimeOperators"><h2>DAYU L13–L24 · Runtime operators</h2><p class="note">Sáu sơ đồ có thể tua, gọi trực tiếp MyckyVideoRecipes. Đây là geometry minh họa cơ chế, không phải vector tác giả hoặc artwork khách. F43–F48 dưới đây là ID trong gói Dayu; catalog giữ F43–F48 cũ và dùng F74–F79 tương ứng cho các bài mới. L23 DL giữ hai trụ/khe riêng; L24 KM hấp thụ trụ. Fit contour, width và owner thật trước khi áp dụng.</p><div class="grid" id="morphSharedCards"></div></section>
+<footer><a href="visual-playbook.md#dayu-recipes-links">Visual playbook</a> · <a href="reference-video-ledger.json">Ledger</a> · <a href="dayu-6-secrets-graph.json">Knowledge graph</a>. Giữ nguyên artwork mới; demo không thay static fit và kiểm chuyển động.</footer>
 </main><script src="../scripts/video-recipes.cjs"></script><script>
 'use strict';
 const api=window.MyckyVideoRecipes,$=id=>document.getElementById(id),fmt=x=>Number(x.toFixed(5));
@@ -106,6 +107,67 @@ $('mode22').addEventListener('change',()=>{stop();renderV22(Number($('q22').valu
 $('debug22').addEventListener('change',()=>renderV22(Number($('q22').value)));
 $('play22').addEventListener('click',()=>{if(playing){stop();return;}playing=true;$('play22').textContent='Dừng';let start=performance.now(),speed=Number($('speed22').value);function tick(now){if(!playing)return;let q=Math.min(1,(now-start)*speed/4000);renderV22(q);if(q<1)requestAnimationFrame(tick);else stop();}requestAnimationFrame(tick);});
 window.dayuSwashLab={renderV22,examples};renderV22(0);
+})();
+</script>
+<script>
+(function(){'use strict';
+const api=window.MyckyVideoRecipes,root=document.getElementById('morphSharedCards');
+const titles=[['43','KD / HA · Nhập trụ trước, khoét lõi sau','KD / HA'],['44','CL · Gập lục giác rồi vẽ vỏ','CL'],['45','MT · Trục giữa và mũi giáo','MT'],['46','L · Draw-on rồi xoay180°','L'],['47','DD / DL · Tách trụ và lật Y','DD / DL'],['48','VM / XY / KM · Rút hoặc hấp thụ đúng nét','VM / XY / KM']];
+const states={},playing={};const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const n=x=>Number(x.toFixed(5)),path=ps=>'M'+ps.map(p=>p.map(n).join(' ')).join('L');
+const ink='#151515',red='#d84433',blue='#246abb';
+const ease=q=>api.slideAbsorbStem({x:1},{x:0},q).t,cl=q=>Math.max(0,Math.min(1,q));
+function line(d,color=ink,w=14,extra=''){return `<path d="${d}" fill="none" stroke="${color}" stroke-width="${w}" stroke-linejoin="round" ${extra}/>`;}
+function rect(x,y,w,h,fill=ink){return `<rect x="${n(x)}" y="${n(y)}" width="${n(w)}" height="${n(Math.max(0,h))}" fill="${fill}"/>`;}
+for(const [id,title] of titles){
+ let modes=id==='43'?'<option>KD</option><option>HA</option>':id==='47'?'<option>DD</option><option>DL</option>':id==='48'?'<option>VM</option><option>XY</option><option>KM</option>':'';
+ root.insertAdjacentHTML('beforeend',`<article class="card" id="sharedCard${id}" data-dayu-runtime-card data-source-formula="F${id}" data-catalog-formula="F${Number(id)+31}"><span class="badge">DAYU · nguồn F${id} → catalog F${Number(id)+31}</span><h2>${esc(title)}</h2><svg id="sharedSvg${id}" viewBox="0 0 420 360" role="img" aria-label="${esc(title)}"></svg><div class="controls"><label>q <output id="sharedOut${id}">0.00</output></label><button id="sharedPlay${id}">Phát</button>${modes?`<select id="sharedMode${id}" aria-label="Biến thể F${id}">${modes}</select>`:''}<label><input id="sharedColor${id}" type="checkbox" checked> Tô đỏ/xanh vai nét</label></div><input id="sharedQ${id}" aria-label="Scrub nguồn F${id}" type="range" min="0" max="1" step=".001" value="0"><p id="sharedPhase${id}" class="phase"></p></article>`);
+}
+const $=id=>document.getElementById(id);
+function render(id,q){
+ q=cl(q);const colored=$('sharedColor'+id).checked,cA=colored?red:ink,cB=colored?blue:ink,mode=$('sharedMode'+id)?.value;let svg='',state,phase='';
+ if(id==='43'&&mode==='KD'){
+  const s=api.slideAbsorbStem({x:120},{x:270},cl(q/.65),{showSharedHighlight:colored});const h=s.absorbed?api.punchHollowCore({x:120,w:24},cl((q-.65)/.35),{absorbed:s.absorbed}):null;
+  svg=line('M132 170L226 90M132 170L238 250',ink,18-8*ease(q))+line(`M${s.xB} 90C${s.xB+154} 90 ${s.xB+154} 250 ${s.xB} 250`,ink,18-5*ease(q))+rect(108,90,24,160,cA)+(s.renderB?rect(s.xB-12,90,24,160,cB):'');
+  if(h)svg+=rect(120-h.holeWidth/2,90,h.holeWidth,160,'#fff');state={slide:s,hollow:h};phase=s.absorbed?'Trụ đã nhập; mở lõi, không cộng alpha của hai bản.':'Giữ cả hai trụ đến khi khớp vị trí và pha.';
+ }else if(id==='43'){
+  const s=api.shearThenAbsorb({x:85,cy:180},-20,200,q);const k=s.shearK;
+  const ax=y=>260+Math.tan(-20*Math.PI/180)*(y-180);svg=line(`M${ax(260)} 260L${ax(90)} 90L${2*ax(90)-ax(260)} 260M${ax(201)} 201H${2*ax(90)-ax(201)}`,ink,14)+`<g transform="matrix(1 0 ${k} 1 ${s.x-k*180} 0)">${line('M0 90V260',ink,14)}${s.renderDuplicateStem?line('M60 90V260',cB,14):''}${line('M0 175H60',ink,12)}</g>`;state=s;phase=s.phase==='shear'?'Khớp góc trước, chưa dịch ngang.':'Khóa góc rồi trượt vào chân A; chỉ bỏ trụ lặp khi đã hấp thụ.';
+ }else if(id==='44'){
+  const t=ease(cl(q/.58)),circle=Array.from({length:61},(_,i)=>{const a=-Math.PI/2-i*Math.PI/60;return [210+100*Math.cos(a),180+100*Math.sin(a)];}),hex=[[210,80],[123.397,130],[123.397,230],[210,280]],curve=circle.map((p,i)=>{const u=i/60*3,k=Math.min(2,Math.floor(u)),f=u-k;return [p[0]*(1-t)+(hex[k][0]+(hex[k+1][0]-hex[k][0])*f)*t,p[1]];});
+  // The sampled C is fitted to the measured three-edge half hexagon; interpolate y separately.
+  curve.forEach((p,i)=>{const u=i/60*3,k=Math.min(2,Math.floor(u)),f=u-k;p[1]=circle[i][1]*(1-t)+(hex[k][1]+(hex[k+1][1]-hex[k][1])*f)*t;});
+  const frame=ease(cl((q-.58)/.42));svg=line(path(curve),cA,14)+line(`M243 82V${252-12*t}L${303-31*t} ${252-29*t}`,ink,14)+line('M210 53L320 116V244L210 307L100 244V116Z M210 66L309 123V237L210 294L111 237V123Z M210 53V66 M320 244L309 237 M100 244L111 237',cB,5,`pathLength="1" stroke-dasharray="1" stroke-dashoffset="${1-frame}"`);state={fold:t,frameTrim:frame,angleDeg:120};phase=q<.58?'Gập lõi CL vào nửa lục giác; không xóa nét.':'Lõi giữ nguyên; vẽ vỏ ngoài với khe âm riêng.';
+ }else if(id==='45'){
+  const s=api.slideAbsorbStem({x:210},{x:303},cl(q/.6));const t=ease(cl((q-.6)/.4)),cx=s.xB;
+  svg=line('M115 262V95L210 228L305 95V262',ink,14)+line(`M${cx-55} 92H${cx+55}M${cx} 92V${260+32*t}`,cB,14)+`<path d="M${cx-12*t} ${280*t+180*(1-t)}L${cx} ${292*t+180*(1-t)}L${cx+12*t} ${280*t+180*(1-t)}" fill="${cB}"/>`;state={spineX:cx,extension:t,stemRetired:false};phase=q<.6?'Đưa trục T về tâm M; giữ toàn bộ T.':'Khóa đối xứng x=210, kéo mũi giáo xuống đáy.';
+ }else if(id==='46'){
+  const s=api.fadeSwapSingleStroke180(q),accent=ease(cl((q-.9)/.1));
+  svg=`<path d="M148 82H176V245H276V273H148Z" fill="${cA}" opacity="${s.blockAlpha}"/><g transform="rotate(${s.rotateDeg} 210 180)">${line('M248 94C211 31 158 111 208 158C280 225 131 290 166 220C188 176 248 221 280 235',cB,9,`pathLength="1" stroke-dasharray="1" stroke-dashoffset="${1-s.strokeTrim}"`)}</g><circle cx="267" cy="80" r="${9*accent}" fill="${ink}"/><circle cx="210" cy="180" r="137" fill="none" stroke="${ink}" stroke-width="2" opacity="${accent}"/>`;state=s;phase=s.strokeTrim<1?'Fade chữ khối và draw-on theo độ dài nét; góc xoay=0.':'Nét đã vẽ đủ; xoay180°, accent xuất hiện sau.';
+ }else if(id==='47'){
+  const pts=Array.from({length:51},(_,i)=>[130+100*Math.sin(i*Math.PI/50),170-90*Math.cos(i*Math.PI/50)]),target=mode==='DL'?286:310,pivot=(target+130)/2,s=api.detachMigrateAndFlipY(pts,{x:130},target,pivot,q);const retire=mode==='DD'&&q>=.98&&Math.abs(s.stemX-target)<=.25;
+  svg=line(path(s.bowlPts),ink,14)+(retire?'':rect(s.stemX-7,80,14,180,cA));
+  svg+=mode==='DL'?line('M310 80V260H370',cB,14):line('M310 80C438 80 438 260 310 260Z',cB,14);state={...s,mode,sharedStemRetired:retire};phase=`Chiếu cạnh |cosθ|=${s.edgeOnWidthRatio.toFixed(3)} · ${mode==='DL'?'giữ hai trụ và khe riêng':'hai D nhập trụ tại đích'}.`;
+ }else if(id==='48'&&mode==='VM'){
+  const s=api.retractStemToSerif({x:120,yTop:90,yBottom:260,w:16},cl((q-.3)/.7));const x=api.slideAbsorbStem({x:0},{x:-70},cl(q/.3)).xB;
+  svg=line('M120 90L210 260L300 90V260',ink,14)+rect(112,s.yTop,16,s.remainingHeight,cA)+`<g transform="translate(${x} 0)">${line('M120 90L210 260L300 90',cB,14)}</g>`;state=s;phase='Khớp lõi V rồi rút trụ M từ trên xuống; giữ mấu serif đáy.';
+ }else if(id==='48'&&mode==='XY'){
+  const s=api.retractShortStemToZero({length:95},-45,q),r=s.angleDeg*Math.PI/180;
+  svg=line('M100 90L300 270M300 90L100 270',ink,14)+line('M125 80L210 170L300 80',cB,12)+(s.visible?line(`M210 170L${210+Math.sin(r)*s.length} ${170+Math.cos(r)*s.length}`,cA,12):'');state=s;phase='Chỉ thu hồi thân ngắn Y vào chéo /; không fade cả chữ.';
+ }else if(id==='48'){
+  const s=api.slideAbsorbStem({x:120},{x:255},q,{showSharedHighlight:colored});
+  svg=line('M120 90V260M120 175L225 90M120 175L230 260',ink,14)+line(`M${s.xB} 90L${(s.xB+320)/2} 210L320 90V260`,cB,14)+(s.renderB?rect(s.xB-7,90,14,170,cA):'');state=s;phase='Trụ M hấp thụ vào K; đây không phải nhánh rút về mấu serif.';
+ }
+ $('sharedSvg'+id).innerHTML=svg;$('sharedQ'+id).value=q;$('sharedOut'+id).textContent=q.toFixed(2);$('sharedPhase'+id).textContent=phase;states[id]=state;return state;
+}
+function stop(id){playing[id]=false;$('sharedPlay'+id).textContent='Phát';}
+for(const [id] of titles){
+ $('sharedQ'+id).addEventListener('input',()=>{stop(id);render(id,Number($('sharedQ'+id).value));});
+ $('sharedColor'+id).addEventListener('change',()=>render(id,Number($('sharedQ'+id).value)));
+ $('sharedMode'+id)?.addEventListener('change',()=>{stop(id);render(id,Number($('sharedQ'+id).value));});
+ $('sharedPlay'+id).addEventListener('click',()=>{if(playing[id]){stop(id);return;}playing[id]=true;$('sharedPlay'+id).textContent='Dừng';const start=performance.now();function tick(now){if(!playing[id])return;const q=Math.min(1,(now-start)/5000);render(id,q);if(q<1)requestAnimationFrame(tick);else stop(id);}requestAnimationFrame(tick);});render(id,0);
+}
+window.dayuMorphSharedLab={render,states,stop};
 })();
 </script>
 </body></html>

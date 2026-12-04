@@ -232,5 +232,61 @@ function validateStudy(data){
  }
  return errors;
 }
-return {fanClones,changeClock,validateStudy,subtractiveArcSplit,mirrorFoldHalfGlyph,extendSwashArcLength};
+/* DAYU L13-L24 runtime operators. Source F43-F48 map to catalog F74-F79.
+ * Pure deterministic state: the renderer still owns actual measured contours. */
+function mix(a,b,t){const v=a*(1-t)+b*t;finite(v);return v;}
+function runtimeOptions(opts){if(!opts||typeof opts!=='object'||Array.isArray(opts))throw Error('Options must be an object');return opts;}
+function runtimeRange(value,lo,hi){finite(value);return Math.max(lo,Math.min(hi,value));}
+function absorbTolerance(opts){const tol=opts.absorbTolerance??.25;finite(tol);if(tol<0)throw Error('Nonnegative absorbTolerance required');return tol;}
+function slideAbsorbStem(stemA,stemB,q,opts={}){
+ runtimeOptions(opts);finite(stemA.x,stemB.x,q);const u=clamp(q),t=smooth(u),tol=absorbTolerance(opts);
+ const xB=mix(stemB.x,stemA.x,t),dx=Math.abs(xB-stemA.x);finite(dx);
+ const absorbed=u>=.98&&dx<=tol;
+ return {q:u,t,xA:stemA.x,xB:absorbed?stemA.x:xB,dx,absorbed,renderA:true,renderB:!absorbed,highlightShared:Boolean(opts.showSharedHighlight&&absorbed)};
+}
+function shearThenAbsorb(glyphH,targetAngleDeg,targetX,q,opts={}){
+ runtimeOptions(opts);finite(glyphH.x,glyphH.cy,targetAngleDeg,targetX,q);
+ const u=clamp(q),split=runtimeRange(opts.split??.45,.2,.8),tol=absorbTolerance(opts);
+ const uShear=clamp(u/split),uSlide=u<=split?0:clamp((u-split)/(1-split));
+ const angleDeg=targetAngleDeg*smooth(uShear),angleDeltaDeg=Math.abs(targetAngleDeg-angleDeg),r=angleDeg*Math.PI/180;
+ if(Math.abs(Math.cos(r))<1e-10)throw Error('Shear angle is singular');
+ const shearK=Math.tan(r),x=u<=split?glyphH.x:mix(glyphH.x,targetX,smooth(uSlide)),dx=Math.abs(x-targetX);finite(shearK,dx);
+ const absorbed=u>=.98&&angleDeltaDeg<=.5&&dx<=tol;
+ return {q:u,phase:u<=split?'shear':'absorb',angleDeg,angleDeltaDeg,shearK,x:absorbed?targetX:x,dx,absorbed,renderDuplicateStem:!absorbed};
+}
+function retractStemToSerif(stem,q,opts={}){
+ runtimeOptions(opts);finite(stem.x,stem.yTop,stem.yBottom,stem.w,q);
+ if(stem.yBottom<=stem.yTop||stem.w<=0)throw Error('Positive stem height and width required');
+ const ratio=runtimeRange(opts.serifHeightRatio??.14,.06,.35),u=clamp(q),fullH=stem.yBottom-stem.yTop,serifH=fullH*ratio;
+ finite(fullH,serifH);const remainingHeight=mix(fullH,serifH,smooth(u)),yTop=stem.yBottom-remainingHeight;
+ finite(yTop);return {q:u,x:stem.x,w:stem.w,yTop,yBottom:stem.yBottom,remainingHeight,minSerifHeight:serifH,serifPreserved:remainingHeight>=serifH-1e-6};
+}
+function retractShortStemToZero(stem,targetDiagAngleDeg,q){
+ finite(stem.length,targetDiagAngleDeg,q);if(stem.length<0)throw Error('stem.length must be non-negative');
+ const u=clamp(q),t=smooth(u);return {q:u,angleDeg:targetDiagAngleDeg*t,length:stem.length*(1-t),visible:u<.995};
+}
+function detachMigrateAndFlipY(bowlPts,stemRect,targetStemX,pivotX,q,opts={}){
+ runtimeOptions(opts);finite(stemRect.x,targetStemX,pivotX,q);
+ if(!Array.isArray(bowlPts)||bowlPts.length<2)throw Error('At least two finite bowl points required');
+ bowlPts.forEach(p=>{if(!Array.isArray(p)||p.length!==2)throw Error('2D bowl points required');finite(...p);});
+ const u=clamp(q),uDetach=clamp(u/.20),uFlip=u<=.20?0:clamp((u-.20)/.55),uSlide=u<=.55?0:u===1?1:clamp((u-.55)/.45);
+ const cosTheta=Math.cos(Math.PI*smooth(uFlip));
+ const transformedBowl=bowlPts.map(([px,py])=>{const x=pivotX+cosTheta*(px-pivotX);finite(x);return [x,py];});
+ return {q:u,detached:uDetach>0,cosTheta,edgeOnWidthRatio:Math.abs(cosTheta),bowlPts:transformedBowl,stemX:mix(stemRect.x,targetStemX,smooth(uSlide))};
+}
+function punchHollowCore(sharedStem,q,opts={}){
+ runtimeOptions(opts);finite(sharedStem.x,sharedStem.w,q);if(sharedStem.w<=0)throw Error('Positive shared stem width required');
+ if(opts.absorbed!==true)throw Error('Cannot punch hollow core before collinear stems are100% absorbed');
+ const u=clamp(q),ratio=runtimeRange(opts.holeWidthRatio??.34,.12,.65),holeWidth=sharedStem.w*ratio*smooth(u);
+ return {q:u,centerX:sharedStem.x,holeWidth,wallWidthEachSide:(sharedStem.w-holeWidth)/2};
+}
+function fadeSwapSingleStroke180(q,opts={}){
+ runtimeOptions(opts);finite(q);const u=clamp(q),fadeEnd=opts.fadeEnd??.25,drawStart=opts.drawStart??.05,drawEnd=opts.drawEnd??.65,rotateEnd=opts.rotateEnd??1;
+ finite(fadeEnd,drawStart,drawEnd,rotateEnd);
+ if(!(fadeEnd>0&&fadeEnd<=1&&drawStart>=0&&drawStart<drawEnd&&drawEnd<rotateEnd&&rotateEnd<=1))throw Error('Require0<fadeEnd<=1 and0<=drawStart<drawEnd<rotateEnd<=1');
+ const blockAlpha=u>=fadeEnd?0:1-smooth(u/fadeEnd),strokeTrim=u<=drawStart?0:u>=drawEnd?1:smooth((u-drawStart)/(drawEnd-drawStart));
+ const rotateDeg=u<=drawEnd?0:180*smooth((u-drawEnd)/(rotateEnd-drawEnd));
+ return {q:u,blockAlpha,strokeTrim,rotateDeg};
+}
+return {fanClones,changeClock,validateStudy,subtractiveArcSplit,mirrorFoldHalfGlyph,extendSwashArcLength,slideAbsorbStem,shearThenAbsorb,retractStemToSerif,retractShortStemToZero,detachMigrateAndFlipY,punchHollowCore,fadeSwapSingleStroke180};
 });

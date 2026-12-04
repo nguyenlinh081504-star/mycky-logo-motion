@@ -139,6 +139,29 @@ $tool = 'D:/Codex/skills/mycky-logo-motion/scripts/run.ps1'
   decoded contact. `technical_pass` không phải nghiệm thu thẩm mỹ.
 - `retime`: tăng tốc và giữ cuối, xem mục 10 để không cộng hold hai lần.
 
+**Runtime L13–L24 và hai CLI v3:** bảy toán tử chạy thật đã export từ `scripts/video-recipes.cjs`: `slideAbsorbStem`, `shearThenAbsorb`, `retractStemToSerif`, `retractShortStemToZero`, `detachMigrateAndFlipY`, `punchHollowCore`, `fadeSwapSingleStroke180`. [Lab sáu thẻ](references/video-recipe-lab.html#dayuRuntimeOperators) gọi trực tiếp các hàm, có q/play/màu nét và các biến thể. ID F43–F48 ở lab là namespace nguồn Dayu, tương ứng F74–F79 trong catalog; không đổi các F43–F48 cũ. Hàm trả trạng thái hình học, renderer vẫn phải dùng contour/width/owner đã fit trên artwork thật.
+
+```powershell
+$tool = 'D:/Codex/skills/mycky-logo-motion/scripts/run.ps1'
+& $tool pack-tiktok 'D:/input/source.mp4' 'D:/DỮ LIỆU DÀNH CHO AI/logo-tiktok.mp4' `
+  --max-box 650 --center-x 540 --center-y 820 `
+  --f-hold 21 --letters 2 --fps 60 --crf 12 --capcut `
+  --fade-out-frames 0 --qa-json 'D:/DỮ LIỆU DÀNH CHO AI/logo-tiktok-qa.json'
+& $tool retime-morph 'D:/input/source-silent.mp4' 'D:/DỮ LIỆU DÀNH CHO AI/logo-morph-sdf.mp4' `
+  --start-frame 35 --end-frame 75 --factor 1.75 --fps 60 --crf 12 `
+  --qa-json 'D:/DỮ LIỆU DÀNH CHO AI/logo-morph-sdf-qa.json'
+```
+
+- `pack-tiktok`: khung1080×1920, fit đều theo bbox lockup cuối, mặc định max650/tâm(540,820). `--letters 1|2`; hai chữ cần khe tách có căn cứ trong frame `f_hold`. `--f-hold 0` giữ chuyển động entry nguồn. Chuẩn hóa vùng trung tính gần trắng từ230 lên trắng; màu bão hòa giữ nguyên, nhưng artwork xám rất nhạt có thể bị coi là nền. H.264 High L4.2/yuv420p/CFR/+faststart vẫn là nén có mất mát.
+- `--capcut` luôn tắt fade cuối và bỏ audio; ngoài CapCut, audio nguồn được giữ, chỉnh atempo theo FPS đầu ra rồi pad/trim về thời lượng video. Nếu cần fade cuối dùng `--fade-out-frames N` không kèm CapCut. File có lockup cuối trắng/rỗng hoặc hai chữ không tách được sẽ báo lỗi.
+- `retime-morph`: cửa sổ frame là `[start_frame,end_frame)` theo thứ tự giải mã, không phải giây; giữ hai endpoint cửa sổ và số frame ngoài cửa sổ. Số frame mới dùng `round(N*factor)`, `0<factor<=5`. Với VFR, chỉ số frame không thay phân tích PTS khi dựng timeline.
+- `retime-morph` giữ frame nguồn thô ngoài cửa sổ và tại mốc lấy nguyên frame, không chạy bộ ép trắng của `pack-tiktok`. Nguồn có góc nền250 thay vì255 sẽ fail QA thay vì tự sửa artwork. Mực quá sáng không tạo lõi dưới ngưỡng128 sẽ bị từ chối.
+- SDF là nội suy silhouette, không phải optical flow hay bảo đảm topology/không bóng mờ cho mọi chuyển động. Mực màu ở frame nội suy dùng **một màu median**: không giữ được nhiều màu/gradient/texture. QA ghi cờ palette; xem vùng chuyển tiếp trước khi dùng. `retime-morph` nhận nguồn không audio; giữ/remix audio ngoài công cụ theo kế hoạch timing riêng.
+- Hai lệnh giải mã lại MP4 để QA; report mặc định `<output>.qa.json`, hoặc `--qa-json`. Kiểm frame count, góc nền255, entry f000 không mực và tâm lệch≤1.5px khi áp dụng. Fade có center kiểm ở frame trước fade, ghi `center_frame`. Tỷ lệ midgray của SDF gồm cả AA hợp lệ, không chứng minh chất lượng thẩm mỹ. QA fail không công bố video và ghi report `passed:false`; không ghi đè nguồn, output hoặc report có sẵn.
+- Scratch, output và QA report phải cùng ổ để công bố file hoàn chỉnh mà không ghi đè. Frame thô spool ra ổ làm việc để giới hạn RAM. Dùng `MYCKY_SCRATCH_ROOT` cho runtime và `MYCKY_TEST_SCRATCH` cho test; tuân thủ vị trí Linh đã cho phép, kiểm dung lượng trước clip dài. Không tự cài dependency.
+
+Nghiệm thu tại thư mục skill: `node scripts/test-morph-shared-recipes.cjs`, `node scripts/test-video-recipes.cjs`, `python scripts/self_test.py`. Đọc [đặc tả nguồn v3](references/runtime-operators-and-cli-v3.md) khi cần đối chiếu chữ ký/tham số; các giới hạn thực thi ở trên vẫn áp dụng.
+
 Có thể chạy `python scripts/logo_lab.py ...` trực tiếp. Cần NumPy/OpenCV/Pillow
 đã có. Dùng `MYCKY_PYTHON_DEPS`, `MYCKY_FFMPEG`, `MYCKY_FFPROBE` để chỉ runtime
 khác; launcher dùng runtime local sẵn có trên máy Linh. Không cài lại framework.

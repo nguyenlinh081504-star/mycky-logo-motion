@@ -156,4 +156,6 @@ from test_dayu_swash import DayuSwashTests
 
 from test_dayu_morph_shared import DayuMorphSharedTests
 
+from test_delivery_and_sdf_morph import DeliveryAndSdfMorphTests
+
 if __name__=='__main__':unittest.main(verbosity=2)
