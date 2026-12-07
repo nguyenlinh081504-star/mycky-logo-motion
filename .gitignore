@@ -1,11 +1,15 @@
 __pycache__/
 *.py[cod]
+.pytest_cache/
 runtime.local.json
 .venv/
 node_modules/
 outputs/
+test_scratch/
+graphify-out/
 *.mp4
 *.mov
+*.mkv
 .env
 .env.*
 

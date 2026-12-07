@@ -16,7 +16,10 @@ class TikTokPackagerTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.lab = get_lab()
-        root = Path(os.environ.get('MYCKY_SCRATCH_ROOT', 'D:/DỮ LIỆU DÀNH CHO AI/_work'))
+        default_scratch = ('D:/DỮ LIỆU DÀNH CHO AI/_work'
+                           if os.name == 'nt' and Path('D:/').is_dir()
+                           else tempfile.gettempdir())
+        root = Path(os.environ.get('MYCKY_SCRATCH_ROOT') or default_scratch)
         root.mkdir(parents=True, exist_ok=True)
         cls.temp = tempfile.TemporaryDirectory(prefix='packager-test-', dir=root)
         cls.root = Path(cls.temp.name)

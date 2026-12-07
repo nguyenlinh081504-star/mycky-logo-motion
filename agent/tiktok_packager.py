@@ -48,10 +48,17 @@ def _workspace(out_dir, names, minimum_bytes=64*1024*1024):
     for name in names:
         if (out/name).exists():
             raise FileExistsError('Refusing to overwrite '+str(out/name))
-    root = Path(os.environ.get('MYCKY_SCRATCH_ROOT') or
-                ('D:/DỮ LIỆU DÀNH CHO AI/_work' if os.name == 'nt' else tempfile.gettempdir()))
+    explicit_scratch = os.environ.get('MYCKY_SCRATCH_ROOT')
+    default_scratch = ('D:/DỮ LIỆU DÀNH CHO AI/_work'
+                       if os.name == 'nt' and Path('D:/').is_dir()
+                       else tempfile.gettempdir())
+    root = Path(explicit_scratch or default_scratch)
     root.mkdir(parents=True, exist_ok=True)
     out.mkdir(parents=True, exist_ok=True)
+    if not explicit_scratch and root.stat().st_dev != out.stat().st_dev:
+        # Trên Linux VM / container, /tmp thường là tmpfs khác volume với repo; tự đặt scratch cùng volume với out
+        root = out.parent
+        root.mkdir(parents=True, exist_ok=True)
     if root.stat().st_dev != out.stat().st_dev:
         raise ValueError('Set MYCKY_SCRATCH_ROOT on the output volume for atomic delivery.')
     if shutil.disk_usage(root).free < minimum_bytes:

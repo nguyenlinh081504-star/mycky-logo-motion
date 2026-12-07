@@ -13,6 +13,8 @@ Code chạy được: [precision-motion.cjs](../scripts/precision-motion.cjs), d
 | Vòng vẽ bị nấc, đầu bút xám hoặc hiện nét phía trước | D |
 | Thu icon/wordmark giật từng pixel, lệch dấu tiếng Việt | E |
 | Chỉ tăng tốc morph, sau đó toàn video 2× | F |
+| Hấp thụ trụ chung, shear khớp góc, lật gương Y hoặc quay 180° | G |
+| Monogram serif đan nét có khe âm, rút trụ tuần tự, khung đôi CW 12h & full-range `#FFFFFF` | H |
 
 ## A. Clone theo bản cha đã dừng, không quay lại từ góc 0
 
@@ -157,6 +159,33 @@ duration lẻ là chính xác nếu file đã làm tròn frame.
 User chỉ nói 2× thì không thêm hold. User nói giữ logo cuối khoảng 1s thì
 thay hold cũ theo frame hoàn thiện thực, tránh cộng chồng. Dùng `logo_lab retime`
 đã có để xuất H.264/yuv420p/faststart; decode MP4 và kiểm tổng frame/duration.
+
+## G. Hấp thụ trụ chung, shear khớp góc, lật gương Y và quay 180° (`ARCH_A`, `ARCH_C`, `ARCH_F`)
+
+1. **Khóa điều kiện hấp thụ trụ (`SLIDE_ABSORB` / `SHEAR_THEN_ABSORB`):**
+   - Với cặp có nhánh xiên nhập trụ (`HA`, `KD`, `MT`, `KM`, `TH`, `VH`), đo góc tiếp tuyến nghiêng thật trên `emblem_core_mask` (`slanted_angles_deg`) rồi shear chân thẳng về trùng góc trước khi tịnh tiến hấp thụ.
+   - Tuyệt đối không chạy `PUNCH_HOLLOW` hoặc xóa nét trùng trước khi hai trụ chồng khít hoàn toàn (`stem_overlap_iou == 1.0`, `AP03`).
+2. **Phân biệt lật gương trực giao (`ARCH_A_FLIP_Y_SYMMETRIC`) và quay phẳng 180° (`ARCH_C_ROT180_TWIN`):**
+   - `flip_x_iou >= 0.88` (đối xứng trái–phải quanh trục đứng): dùng phép chiếu trực giao `x' = cx + cos(θ)·(x − cx)`, `y' = y`, `θ: 0 → π` một chiều duy nhất, đi qua độ mỏng chiếu cạnh tại `90°` (`cos θ = 0`), không tráo hình trực diện.
+   - `rot180_iou >= 0.90` (đối xứng tâm 180°): dùng phép quay phẳng `P' = C + R(180°·E(q))·(P − C)` quanh tâm đối xứng thực đã register; giữ nguyên bản cha nếu chỉ bản sao quay.
+
+## H. Monogram Serif Đan Nét Có Khe Âm, Rút Trụ Tuần Tự, Khung Đôi CW 12h & Full-Range `#FFFFFF` (`ARCH_D` / Danilova Anna V7.5)
+
+1. **Khóa chữ mở đầu & cấm SDF (`AP04`, `AP07`):**
+   - Pha `P1_ENTRY`–`P2_READ_HOLD` dùng `SPOTIFYMIXUI BOLD.TTF`, hai chữ mở đầu cao bằng nhau tuyệt đối (`290px`, cùng baseline, sai số `<= 2px`, `f000 = 0px` mực).
+   - Cấm tuyệt đối SDF morph trên chữ có khoang âm kín hoặc thân thẳng (`D, A, B, H, R, N`). Bắt buộc tách bộ phận Vector Native Bézier (`A = A_legs + A_bar_src` co mảnh quanh tim `F10`, `D = D_stem + D_bowl`).
+2. **Chồng lấn tâm cực `>= 18px` chống vạch trắng `stem + bowl` (`AP08`):**
+   - Khi tách chữ có thân dọc + bụng cong (`D/B/P/R`) thành `stem` và `bowl`, tâm quét cung cực của `bowl` bắt buộc đặt sâu bên trong thân trụ (`min_overlap_px >= 18`) suốt quá trình tịnh tiến để không hở khe trắng dọc `1–4px` (`STEM_BOWL_WHITE_SEAM` trên `mid_morph_10f.png`).
+3. **Phục dựng cột trụ sạch & rút trụ tuần tự 100% trước khi vẽ swash (`AP09`, `AP10`):**
+   - Khi phục dựng chân trụ dọc để kéo thu lên (như trụ dưới chữ `D` trong `DA`), chỉ kéo thẳng cột từ `D_target_pure.png`; cấm bịa thêm tai serif đáy không có trong icon đích (`EXACT_ICON_LOCK_NO_EXTRA_SERIF`).
+   - Tách cứng 2 pha tuần tự:
+     - **`P5A_PULL_STEM_UP_100PCT`**: Kéo thu phần chân trụ dưới thẳng dọc lên trên hoàn tất `100%`, mở đúng khe âm bảo vệ (VD `9.8px`). Cấm xóa bụp/fade đột ngột.
+     - **`P5B_SWASH_DRAW_ON_1PX`**: Chỉ sau khi `P5A` đạt `100%`, mới quét dải lụa ngang bằng `projectArc` với đầu bút sắc `1px` (`front = 1px`, không đầu xám mờ).
+4. **Khung bao đôi 1 vòng CW từ 12h, điểm nhấn & wordmark full-range (`AP11`, `AP12`):**
+   - **`P6_RING_DRAW_CW_12H`**: Quét đúng 1 vòng liên tục theo chiều kim đồng hồ từ cực `12h` bằng `cw_prog = mod(atan2(x - cx, -(y - cy)), 2π) / (2π)`, khóa mask chặn lem qua đường nối `12h`; vòng trong trễ `+100ms` khi `outer_ring_count == 2`.
+   - **`P6B_ACCENT_BLOOM`**: Nở chấm/ngôi sao `0.20s` (`0%` bounce) ngay sau khung bao và trước `P7_PARENT_SHRINK` (`1 parent matrix` về `650×650 @ 540,820`).
+   - **`P8_WORDMARK_FADE_LIFT`**: Dòng 1 (`WM_NAME`) fade-in + nhích từ dưới lên `+10px`; dòng 2 (`WM_SUB`) trễ `+130ms` + nhích `+8px` (cấm trượt ngang motion blur).
+   - **Xuất chuẩn Full-Range:** FFmpeg bắt buộc truyền `-vf scale=in_range=full:out_range=full -color_range pc -colorspace bt709` để nền `#FFFFFF` đạt tỷ lệ `>= 254` tối thiểu `0.999` (chống lỗi TV-range `235 → 253`).
 
 ## Nghiệm thu
 

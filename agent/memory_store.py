@@ -64,27 +64,107 @@ def _read_lines(path):
     return records
 
 
+def _core_bbox(anatomy):
+    regions = anatomy.get('regions')
+    if isinstance(regions, dict) and isinstance(regions.get('emblem_core_bbox'), list) and len(regions['emblem_core_bbox']) == 4:
+        return regions['emblem_core_bbox']
+    return anatomy.get('ink_bbox') or [0, 0, 1, 1]
+
+
+def _core_component_count(anatomy):
+    regions = anatomy.get('regions')
+    if isinstance(regions, dict) and isinstance(regions.get('emblem_core_ids'), list) and regions['emblem_core_ids']:
+        return len(regions['emblem_core_ids'])
+    return len(anatomy.get('connected_components', []))
+
+
 def _similarity(left, right):
     def relative(a, b):
         return 1.0 - min(1.0, abs(a - b) / max(abs(a), abs(b), 1.0))
+
     def aspect(a):
-        box = a.get('ink_bbox') or [0, 0, 1, 1]
+        box = _core_bbox(a)
         return float(box[2]) / max(float(box[3]), 1.0)
+
     a_angles = set(left.get('dominant_angles_deg', []))
     b_angles = set(right.get('dominant_angles_deg', []))
     union = a_angles | b_angles
+    a_halo = bool(left.get('protected_halo_gaps'))
+    b_halo = bool(right.get('protected_halo_gaps'))
     basis = {
         'letters': float(bool(_letters(left)) and _letters(left) == _letters(right)),
         'counter_count': relative(float(left.get('counters_count', 0)), float(right.get('counters_count', 0))),
-        'component_count': relative(len(left.get('connected_components', [])), len(right.get('connected_components', []))),
+        'component_count': relative(float(_core_component_count(left)), float(_core_component_count(right))),
         'aspect_ratio': relative(aspect(left), aspect(right)),
         'stroke_contrast': relative(float(left.get('stroke_contrast_ratio', 1)), float(right.get('stroke_contrast_ratio', 1))),
         'angles': len(a_angles & b_angles) / len(union) if union else 0.0,
         'brand_vibe': float(left.get('brand_vibe') == right.get('brand_vibe')),
+        'halo_parity': float(a_halo == b_halo),
+        'emblem_core_scoped': bool(isinstance(left.get('regions'), dict) or isinstance(right.get('regions'), dict)),
     }
-    weights = {'letters': .15, 'counter_count': .20, 'component_count': .10, 'aspect_ratio': .15,
-               'stroke_contrast': .15, 'angles': .15, 'brand_vibe': .10}
+    weights = {
+        'letters': .15,
+        'counter_count': .20,
+        'component_count': .10,
+        'aspect_ratio': .15,
+        'stroke_contrast': .15,
+        'angles': .12,
+        'brand_vibe': .08,
+        'halo_parity': .05,
+    }
     return sum(basis[key] * weight for key, weight in weights.items()), basis
+
+
+def _v8_antipattern_applicable(rule_id, anatomy, letters):
+    """Lọc tinh gọn AP07..AP12 theo đúng giải phẫu đo được để không bơm nhầm luật khung/wordmark/bowl vào logo đơn nét."""
+    flags = anatomy.get('dna_flags') if isinstance(anatomy.get('dna_flags'), dict) else {}
+    regions = anatomy.get('regions') if isinstance(anatomy.get('regions'), dict) else {}
+    has_v8_dna = bool(flags or regions)
+    counters = int(anatomy.get('counters_count', 0))
+    halo_n = len(anatomy.get('protected_halo_gaps', []))
+    contrast = float(anatomy.get('stroke_contrast_ratio', 1.0))
+    v_stem = bool(anatomy.get('has_vertical_stem', False))
+    has_frame = bool(flags.get('has_outer_frame') or int(regions.get('outer_ring_count', 0)) > 0)
+    has_wm = bool(
+        flags.get('has_wordmark')
+        or regions.get('wordmark_line1_ids')
+        or anatomy.get('annotations', {}).get('wordmark')
+    )
+    is_serif_or_halo = bool(
+        flags.get('is_high_contrast_serif')
+        or flags.get('has_protected_halo_gaps')
+        or contrast >= 1.8
+        or halo_n >= 1
+    )
+    closed_letters = bool(set(letters) & set('DABHRNPOQG'))
+    bowl_letters = bool(set(letters) & set('DBPR'))
+    gates = {
+        'AP07': (
+            bool(flags.get('has_closed_counters') or is_serif_or_halo or (counters > 0 and closed_letters)),
+            'dna:closed_counters_or_serif',
+        ),
+        'AP08': (
+            bool(v_stem and (flags.get('has_closed_counters') or is_serif_or_halo or bowl_letters)),
+            'dna:stem_bowl_polar_overlap',
+        ),
+        'AP09': (
+            bool(is_serif_or_halo or has_frame),
+            'dna:reconstructed_stem_lock',
+        ),
+        'AP10': (
+            bool(is_serif_or_halo or halo_n >= 1),
+            'dna:sequential_pull_before_swash',
+        ),
+        'AP11': (
+            bool(has_frame),
+            'dna:outer_frame_cw_12h',
+        ),
+        'AP12': (
+            bool(has_wm or is_serif_or_halo or has_v8_dna),
+            'dna:wordmark_and_full_range_bt709',
+        ),
+    }
+    return gates.get(rule_id, (True, 'global'))
 
 
 class MemoryStore:
@@ -93,9 +173,7 @@ class MemoryStore:
             self.directory = Path(directory)
         elif os.environ.get('MYCKY_AGENT_MEMORY_DIR'):
             self.directory = Path(os.environ['MYCKY_AGENT_MEMORY_DIR'])
-        elif os.name == 'nt':
-            if not Path('D:/').is_dir():
-                raise ValueError('Default private memory requires drive D:. Set MYCKY_AGENT_MEMORY_DIR to an explicitly chosen writable location.')
+        elif os.name == 'nt' and Path('D:/').is_dir():
             self.directory = Path('D:/DỮ LIỆU DÀNH CHO AI/_work/MYCKY_AGENT_MEMORY')
         else:
             self.directory = Path(os.environ.get('TMPDIR') or tempfile.gettempdir()) / 'mycky-agent-memory'
@@ -108,21 +186,40 @@ class MemoryStore:
         for record in _read_lines(self.directory / 'job_history.jsonl'):
             if record.get('qa_passed') is not True or not isinstance(record.get('anatomy'), dict):
                 continue
-            score, basis = _similarity(anatomy, record['anatomy'])
-            matches.append(dict(record, similarity=round(score, 6), similarity_basis=basis))
+            raw_score, basis = _similarity(anatomy, record['anatomy'])
+            repairs = record.get('repair_history', [])
+            failed_rounds = sum(
+                1 for r in (repairs if isinstance(repairs, list) else [])
+                if isinstance(r, dict) and str(r.get('status', '')).lower() in {'failed', 'needs_render_input'}
+            )
+            penalty = min(0.06, 0.02 * failed_rounds)
+            adjusted = max(0.0, min(1.0, raw_score - penalty))
+            basis = dict(basis, failed_repair_rounds=failed_rounds, repair_penalty=round(penalty, 6))
+            matches.append(dict(record, similarity=round(adjusted, 6), similarity_basis=basis))
         return sorted(matches, key=lambda item: (-item['similarity'], str(item.get('job_id', ''))))[:limit]
 
-    def get_relevant_antipatterns(self, anatomy):
-        validate_finite(anatomy)
+    def load_all_antipatterns(self):
         custom_path = self.directory / 'anti_patterns.jsonl'
-        # A private episode directory still inherits the tracked safety lessons.
         rules = {r['id']: r for r in _read_lines(SEED_DIRECTORY / 'anti_patterns.jsonl')}
         if custom_path.resolve() != (SEED_DIRECTORY / 'anti_patterns.jsonl').resolve():
             rules.update({r['id']: r for r in _read_lines(custom_path)})
+        return [rule for _, rule in sorted(rules.items())]
+
+    def get_relevant_antipatterns(self, anatomy):
+        validate_finite(anatomy)
         letters = _letters(anatomy)
-        return [dict(rule, relevance_basis='global' if rule.get('scope') == 'global' else 'explicit_letter_pair:' + letters)
-                for _, rule in sorted(rules.items())
-                if rule.get('scope') == 'global' or letters in rule.get('letter_pairs', [])]
+        selected = []
+        for rule in self.load_all_antipatterns():
+            rid = rule.get('id', '')
+            scope = rule.get('scope')
+            if scope == 'letter_pair':
+                if letters in rule.get('letter_pairs', []):
+                    selected.append(dict(rule, relevance_basis='explicit_letter_pair:' + letters))
+            elif scope == 'global':
+                ok, basis = _v8_antipattern_applicable(rid, anatomy, letters)
+                if ok:
+                    selected.append(dict(rule, relevance_basis=basis))
+        return selected
 
     def record_success(self, record):
         if not isinstance(record, dict):

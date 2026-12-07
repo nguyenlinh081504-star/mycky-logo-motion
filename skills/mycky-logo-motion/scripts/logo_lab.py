@@ -5,7 +5,7 @@ from fractions import Fraction
 from pathlib import Path
 
 SKILL=Path(__file__).resolve().parents[1]
-CONFIG=json.loads((SKILL/'runtime.local.json').read_text(encoding='utf8')) if (SKILL/'runtime.local.json').exists() else {}
+CONFIG=json.loads((SKILL/'runtime.local.json').read_text(encoding='utf-8-sig')) if (SKILL/'runtime.local.json').exists() else {}
 for directory in [*os.environ.get('MYCKY_PYTHON_DEPS','').split(os.pathsep),*CONFIG.get('python_deps',[])]:
     if directory and Path(directory).is_dir():sys.path.insert(0,directory)
 try:
@@ -399,9 +399,10 @@ def _delivery_paths(args):
 def _delivery_scratch(meta):
     """Keep uncompressed media on the configured work drive, never implicit C:."""
     import tempfile
-    root=os.environ.get('MYCKY_SCRATCH_ROOT') or CONFIG.get('scratch_root')
+    explicit=os.environ.get('MYCKY_SCRATCH_ROOT') or CONFIG.get('scratch_root')
+    root=explicit
     if not root:
-        if os.name=='nt':root='D:/DỮ LIỆU DÀNH CHO AI/_work'
+        if os.name=='nt' and Path('D:/').is_dir():root='D:/DỮ LIỆU DÀNH CHO AI/_work'
         else:root=os.environ.get('TMPDIR') or tempfile.gettempdir()
     root=Path(root);root.mkdir(parents=True,exist_ok=True)
     count=meta.get('declared_frames') or max(1,math.ceil(meta['duration']*meta['fps']))

@@ -3,6 +3,12 @@
 Skill Codex để phân tích logo và video mẫu, chọn cách biến chữ thường thành icon
 có quan hệ hình học rõ, triển khai và tự kiểm tra chuyển động.
 
+## Quick Start cho AI Agent (V8 Smart Archetype Router — Windows & Linux/Cloud)
+
+1. **Tách 4 vùng & đo `emblem_core`:** `python3 -m agent.anatomy_vision <logo.png> --letters <AB> --out-dir ./work` → sinh `work/01_anatomy_report.json` (`regions` + `dna_flags` độc lập khỏi khung bao và wordmark).
+2. **Định tuyến 8 Archetype & lắp pha tự động:** `python3 -m agent.formula_router ./work/01_anatomy_report.json --letters <AB> --out-dir ./work` → sinh `work/03_motion_contract.json` (`selected_archetype` `ARCH_A..ARCH_H`, `phase_blueprint`, `hard_vetoes` `AP01–AP12`).
+3. **Đọc ngữ cảnh tối giản (chống tràn context):** Chỉ đọc đúng [ROUTER_MATRIX.md](skills/mycky-logo-motion/references/ROUTER_MATRIX.md) kèm đúng 1 mục trong [precision-refinements.md](skills/mycky-logo-motion/references/precision-refinements.md) và ca mẫu trong [case-lessons.md](skills/mycky-logo-motion/references/case-lessons.md) khớp `selected_archetype`.
+
 ## V6.0 Supreme Cognitive Motion Engine
 
 [Verification: 9/9 suites, 119 agent tests including 68 V6 tests PASS](docs/v6-verification.json).
