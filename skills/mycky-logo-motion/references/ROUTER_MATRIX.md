@@ -1,6 +1,6 @@
-# V8 Smart Archetype Router Matrix (1-Page Quick Route)
+# V8/V9 Smart Archetype Router & VLM Critic Matrix (1-Page Quick Route)
 
-> **Quy tắc bắt buộc:** Chạy `agent/anatomy_vision.py` (tách 4 vùng, đo chỉ trên `emblem_core_mask`) → `agent/formula_router.py` (`classify_archetype()` + `phase_blueprint`) → chỉ đọc **đúng 1 mục** `precision-refinements.md` và **1–2 ca mẫu** `case-lessons.md` khớp Archetype bên dưới. Không đọc tràn toàn bộ catalog.
+> **Quy tắc bắt buộc (V9):** Chạy `python3 -m agent.preflight <logo.png> --letters <...> --channel @mycky1508 --out <job_dir>` → đọc `03_active_brief_FOR_AGENT.md` (`<= 60` dòng) + **đúng 1 mục** `precision-refinements.md` + **1–2 ca mẫu** `case-lessons.md` khớp Archetype bên dưới. Không đọc tràn toàn bộ catalog.
 
 ## 1. Cây Quyết Định 8 Archetype (First-Match-Wins trên `emblem_core_mask`)
 
@@ -39,3 +39,9 @@
 - **`AP09`**: Phục dựng trụ dọc chỉ nối thẳng cột từ `*_target_pure.png`, cấm bịa thêm tai serif đáy.
 - **`AP10`**: Kéo thu chân trụ xong `100%` rồi mới vẽ dải lụa `projectArc` `1px` (cấm biến mất bụp hoặc vẽ lụa sớm).
 - **`AP11`**: Vòng bao đôi vẽ 1 vòng CW từ `12h` (`cw_prog`), vòng trong trễ `+100ms`, chặn lem qua `12h`.
+
+## 4. Cổng Thẩm Mỹ VLM & Vòng Học Gu V9 (`preflight` → `vlm_critic` → `feedback_loop`)
+
+- **Cổng VLM (`agent/vlm_critic.py`)**: Ghép `04_morph_qa/vlm_critic_board.png` (3 hàng: `TARGET vs FINAL` / `MID_MORPH_10F` / `16F TIMELINE`). Chấm 5 trục (`stroke_cleanliness`, `junction_and_halo_clarity`, `logical_sequence_and_causality`, `composition_and_breathing_room`, `brand_identity_and_restraint`); **PASS** khi `min >= 8.0`, `avg >= 8.5`, `0 hard_failures` (hỗ trợ `api` và `agent_native` 0 API key).
+- **4 Khóa Chống Quên**: Lọc cứng 2 chiều `must_match_flags` / `forbid_flags` (`score >= 0.70`, tối đa Top 3 bài từ `reflections.jsonl`) → ép vào `03_active_brief_FOR_AGENT.md` → đối soát `verify_lesson_compliance()` ở Stage 4 (`REPEAT_OFFENSE:<REF_ID>` chặn `COMPLETED`, đẩy lên dòng 1 `repair_plan`) → tự thăng hạng lỗi lặp `>= 2` lần thành `AP13+` qua `python3 -m agent.feedback_loop curate`.
+- **Học Gu Kênh (`taste_profile.json`)**: Tách riêng `@mycky1508` và `@linhthietkelogo` bằng Damped Shrinkage EMA (`+8đ` cho `preferred_formulas`, học `preferred_duration_s`, `ring_direction`, `wordmark_style`).

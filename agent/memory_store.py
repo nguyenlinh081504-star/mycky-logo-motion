@@ -1,17 +1,24 @@
-"""Bounded, append-only technical episodes and explicit anti-pattern retrieval."""
+"""Bounded, append-only technical episodes, V9 conditional reflections, and damped EMA taste profiles."""
 from __future__ import annotations
 
+import datetime as dt
 import json
 import math
 import os
 from pathlib import Path
 import re
+import shutil
 import tempfile
 
 
 SEED_DIRECTORY = Path(__file__).resolve().parent / 'memory'
 MAX_RECORD_BYTES = 1_000_000
 MAX_MEMORY_BYTES = 64_000_000
+SERIF_COUNTER_FAMILY = {'ARCH_D_INTERLOCK_SWASH_HALO', 'ARCH_E_TWO_LETTER_SERIF_CLEAN', 'ARCH_F_SHARED_STEM_ABSORB'}
+
+
+def _now_iso():
+    return dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat().replace('+00:00', 'Z')
 
 
 def validate_finite(value, depth=0):
@@ -37,6 +44,28 @@ def _bounded_number(value, name, low=0.0, high=1e9):
     if isinstance(value, bool) or not isinstance(value, (int, float)) or not low <= value <= high:
         raise ValueError(name + ' is outside finite bounds')
     return float(value)
+
+
+def _atomic_write_text(path: Path, text: str, backup: bool = False):
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    bak_path = path.with_suffix(path.suffix + '.bak')
+    if backup and path.is_file():
+        shutil.copy2(path, bak_path)
+    fd, tmp_name = tempfile.mkstemp(prefix='.' + path.name + '-', suffix='.tmp', dir=path.parent)
+    try:
+        with os.fdopen(fd, 'w', encoding='utf-8', newline='\n') as handle:
+            handle.write(text)
+            handle.flush()
+            os.fsync(handle.fileno())
+        os.replace(tmp_name, path)
+    except Exception:
+        if os.path.exists(tmp_name):
+            os.unlink(tmp_name)
+        if backup and bak_path.is_file():
+            shutil.copy2(bak_path, path)
+        raise
+    return str(path.resolve())
 
 
 def _read_lines(path):
@@ -76,6 +105,102 @@ def _core_component_count(anatomy):
     if isinstance(regions, dict) and isinstance(regions.get('emblem_core_ids'), list) and regions['emblem_core_ids']:
         return len(regions['emblem_core_ids'])
     return len(anatomy.get('connected_components', []))
+
+
+def extract_emblem_signature(anatomy: dict) -> dict:
+    """Trích chữ ký hình học nhỏ gọn của emblem_core để so khớp bài học Reflexion chính xác."""
+    if not isinstance(anatomy, dict):
+        return {}
+    box = _core_bbox(anatomy)
+    aspect = float(box[2]) / max(float(box[3]), 1.0)
+    return {
+        'counters_count': int(anatomy.get('counters_count', 0)),
+        'halo_gap_count': len(anatomy.get('protected_halo_gaps', [])),
+        'stroke_contrast_ratio': round(float(anatomy.get('stroke_contrast_ratio', 1.0)), 4),
+        'aspect_ratio': round(aspect, 4),
+        'has_vertical_stem': bool(anatomy.get('has_vertical_stem', False)),
+        'brand_vibe': str(anatomy.get('brand_vibe', 'modern_minimal')),
+    }
+
+
+def _signature_similarity(anatomy: dict, sig: dict | None, fallback_score: float) -> float:
+    if not isinstance(sig, dict) or not sig:
+        return fallback_score
+
+    def rel(a, b):
+        return 1.0 - min(1.0, abs(a - b) / max(abs(a), abs(b), 1.0))
+
+    cur = extract_emblem_signature(anatomy)
+    parts = [
+        0.25 * rel(float(cur['counters_count']), float(sig.get('counters_count', 0))),
+        0.25 * rel(float(cur['stroke_contrast_ratio']), float(sig.get('stroke_contrast_ratio', 1.0))),
+        0.20 * rel(float(cur['aspect_ratio']), float(sig.get('aspect_ratio', 1.0))),
+        0.15 * float(bool(cur['halo_gap_count'] > 0) == bool(int(sig.get('halo_gap_count', 0)) > 0)),
+        0.15 * float(bool(cur['has_vertical_stem']) == bool(sig.get('has_vertical_stem', False))),
+    ]
+    return max(0.0, min(1.0, sum(parts)))
+
+
+def _effective_dna_flags(anatomy: dict) -> dict:
+    """ Chuẩn hóa dna_flags ngay cả khi caller truyền dict anatomy kiểu cũ chưa có trường dna_flags."""
+    raw = anatomy.get('dna_flags') if isinstance(anatomy.get('dna_flags'), dict) else {}
+    regions = anatomy.get('regions') if isinstance(anatomy.get('regions'), dict) else {}
+    proof = anatomy.get('symmetry_proof') if isinstance(anatomy.get('symmetry_proof'), dict) else {}
+    ring_count = int(raw.get('outer_ring_count', regions.get('outer_ring_count', 0)))
+    wm_l1 = regions.get('wordmark_line1_ids', [])
+    wm_l2 = regions.get('wordmark_line2_ids', [])
+    return {
+        'has_outer_frame': bool(raw.get('has_outer_frame', ring_count > 0)),
+        'has_double_frame': bool(raw.get('has_double_frame', ring_count >= 2)),
+        'outer_ring_count': ring_count,
+        'has_accent_elements': bool(raw.get('has_accent_elements', len(regions.get('accent_ids', [])) > 0)),
+        'has_wordmark': bool(raw.get('has_wordmark', bool(wm_l1 or wm_l2))),
+        'has_two_line_wordmark': bool(raw.get('has_two_line_wordmark', bool(wm_l1 and wm_l2))),
+        'has_closed_counters': bool(raw.get('has_closed_counters', int(anatomy.get('counters_count', 0)) > 0)),
+        'has_protected_halo_gaps': bool(raw.get('has_protected_halo_gaps', len(anatomy.get('protected_halo_gaps', [])) > 0)),
+        'has_rot90_symmetry': bool(raw.get('has_rot90_symmetry', float(proof.get('rot90_iou', 0.0)) >= 0.90)),
+        'has_rot120_symmetry': bool(raw.get('has_rot120_symmetry', float(proof.get('rot120_iou', 0.0)) >= 0.90)),
+        'has_rot180_symmetry': bool(raw.get('has_rot180_symmetry', float(proof.get('rot180_iou', 0.0)) >= 0.90)),
+        'has_mirror_y_symmetry': bool(raw.get('has_mirror_y_symmetry', float(proof.get('flip_x_iou', 0.0)) >= 0.88)),
+        'is_high_contrast_serif': bool(raw.get('is_high_contrast_serif', float(anatomy.get('stroke_contrast_ratio', 1.0)) >= 2.0)),
+    }
+
+
+def _flag_value_matches(actual_flags: dict, key: str, expected) -> bool:
+    actual = actual_flags.get(key)
+    if isinstance(expected, bool):
+        return bool(actual) is expected
+    return actual == expected
+
+
+def _normalize_reflection(record: dict) -> dict:
+    rec = dict(record)
+    cond = rec.get('condition_dna_flags')
+    if not isinstance(cond, dict):
+        cond = {}
+    must = rec.get('must_match_flags')
+    if not isinstance(must, dict):
+        must = {k: v for k, v in cond.items() if v is True}
+    forbid = rec.get('forbid_flags')
+    if not isinstance(forbid, dict):
+        forbid = {}
+    stats = rec.get('stats') if isinstance(rec.get('stats'), dict) else {}
+    rec['condition_dna_flags'] = cond
+    rec['must_match_flags'] = must
+    rec['forbid_flags'] = forbid
+    rec['verification_hook'] = str(rec.get('verification_hook') or 'vlm_critic:logical_sequence_and_causality')
+    rec['occurrences'] = max(1, int(rec.get('occurrences', 1)))
+    rec['promoted_to_ap_id'] = rec.get('promoted_to_ap_id')
+    rec['archived'] = bool(rec.get('archived', False))
+    rec['stats'] = {
+        'times_recalled': max(0, int(stats.get('times_recalled', 0))),
+        'times_prevented_defect': max(0, int(stats.get('times_prevented_defect', 0))),
+        'times_repeated_anyway': max(0, int(stats.get('times_repeated_anyway', 0))),
+    }
+    tokens = rec.get('_eval_tokens')
+    if isinstance(tokens, list):
+        rec['_eval_tokens'] = [str(x) for x in tokens[-64:]]
+    return rec
 
 
 def _similarity(left, right):
@@ -178,6 +303,12 @@ class MemoryStore:
         else:
             self.directory = Path(os.environ.get('TMPDIR') or tempfile.gettempdir()) / 'mycky-agent-memory'
 
+    def _is_seed_dir(self) -> bool:
+        try:
+            return self.directory.resolve() == SEED_DIRECTORY.resolve()
+        except OSError:
+            return False
+
     def find_similar_jobs(self, anatomy, limit=3):
         validate_finite(anatomy)
         if isinstance(limit, bool) or not isinstance(limit, int) or not 1 <= limit <= 20:
@@ -193,25 +324,37 @@ class MemoryStore:
                 if isinstance(r, dict) and str(r.get('status', '')).lower() in {'failed', 'needs_render_input'}
             )
             penalty = min(0.06, 0.02 * failed_rounds)
-            adjusted = max(0.0, min(1.0, raw_score - penalty))
-            basis = dict(basis, failed_repair_rounds=failed_rounds, repair_penalty=round(penalty, 6))
+            golden_bonus = 0.03 if record.get('verdict') == 'approved' else 0.0
+            adjusted = max(0.0, min(1.0, raw_score - penalty + golden_bonus))
+            basis = dict(basis, failed_repair_rounds=failed_rounds, repair_penalty=round(penalty, 6),
+                         golden_approved=record.get('verdict') == 'approved')
             matches.append(dict(record, similarity=round(adjusted, 6), similarity_basis=basis))
         return sorted(matches, key=lambda item: (-item['similarity'], str(item.get('job_id', ''))))[:limit]
 
     def load_all_antipatterns(self):
         custom_path = self.directory / 'anti_patterns.jsonl'
         rules = {r['id']: r for r in _read_lines(SEED_DIRECTORY / 'anti_patterns.jsonl')}
-        if custom_path.resolve() != (SEED_DIRECTORY / 'anti_patterns.jsonl').resolve():
+        if not self._is_seed_dir():
             rules.update({r['id']: r for r in _read_lines(custom_path)})
         return [rule for _, rule in sorted(rules.items())]
 
     def get_relevant_antipatterns(self, anatomy):
         validate_finite(anatomy)
         letters = _letters(anatomy)
+        actual_flags = _effective_dna_flags(anatomy)
         selected = []
         for rule in self.load_all_antipatterns():
             rid = rule.get('id', '')
             scope = rule.get('scope')
+            cond_flags = rule.get('condition_dna_flags')
+            if isinstance(cond_flags, dict) and cond_flags:
+                if not all(_flag_value_matches(actual_flags, k, v) for k, v in cond_flags.items()):
+                    continue
+                forbid_flags = rule.get('forbid_flags', {})
+                if isinstance(forbid_flags, dict) and any(_flag_value_matches(actual_flags, k, v) for k, v in forbid_flags.items()):
+                    continue
+                selected.append(dict(rule, relevance_basis='promoted_conditional_dna'))
+                continue
             if scope == 'letter_pair':
                 if letters in rule.get('letter_pairs', []):
                     selected.append(dict(rule, relevance_basis='explicit_letter_pair:' + letters))
@@ -220,6 +363,237 @@ class MemoryStore:
                 if ok:
                     selected.append(dict(rule, relevance_basis=basis))
         return selected
+
+    # -------------------- V9 REFLECTIONS LAYER --------------------
+
+    def load_reflections(self, include_seed: bool = True) -> list[dict]:
+        by_id = {}
+        if include_seed:
+            for item in _read_lines(SEED_DIRECTORY / 'reflections.jsonl'):
+                norm = _normalize_reflection(item)
+                by_id[norm['id']] = norm
+        if not self._is_seed_dir():
+            for item in _read_lines(self.directory / 'reflections.jsonl'):
+                norm = _normalize_reflection(item)
+                by_id[norm['id']] = norm
+        return [by_id[k] for k in sorted(by_id)]
+
+    def save_reflections(self, reflections: list[dict], backup: bool = True) -> str:
+        lines = []
+        seen_ids = set()
+        for item in reflections:
+            norm = _normalize_reflection(item)
+            validate_finite(norm)
+            if not norm.get('id') or norm['id'] in seen_ids:
+                raise ValueError('Duplicate or missing reflection id: ' + str(norm.get('id')))
+            seen_ids.add(norm['id'])
+            lines.append(json.dumps(norm, ensure_ascii=False, allow_nan=False, separators=(',', ':')))
+        payload = ('\n'.join(lines) + '\n') if lines else ''
+        return _atomic_write_text(self.directory / 'reflections.jsonl', payload, backup=backup)
+
+    def score_reflection(self, reflection: dict, anatomy: dict, archetype_id: str, channel: str | None = None) -> tuple[float, dict]:
+        """Khóa 1 V9: Lọc loại cứng 2 chiều (must_match_flags + forbid_flags) và chấm điểm khớp cấu trúc."""
+        ref = _normalize_reflection(reflection)
+        if ref.get('archived'):
+            return 0.0, {'rejected': 'archived'}
+        actual_flags = _effective_dna_flags(anatomy)
+        for k, v in ref['must_match_flags'].items():
+            if not _flag_value_matches(actual_flags, k, v):
+                return 0.0, {'rejected': f'missing_must_match:{k}'}
+        for k, v in ref['forbid_flags'].items():
+            if _flag_value_matches(actual_flags, k, v):
+                return 0.0, {'rejected': f'hit_forbid_flag:{k}'}
+
+        ref_arch = str(ref.get('archetype_id') or '')
+        exact_arch = bool(archetype_id and ref_arch == archetype_id)
+        cond_map = dict(ref['condition_dna_flags'])
+        cond_map.update(ref['must_match_flags'])
+
+        if cond_map:
+            matched_keys = [k for k, v in cond_map.items() if _flag_value_matches(actual_flags, k, v)]
+            cond_ratio = len(matched_keys) / len(cond_map)
+            if cond_ratio < 0.75 and not exact_arch:
+                return 0.0, {'rejected': 'condition_dna_below_0.75', 'cond_ratio': round(cond_ratio, 4)}
+            specificity = min(1.0, 0.80 + 0.10 * len(cond_map))
+            cond_score = cond_ratio * specificity
+        else:
+            if not exact_arch:
+                return 0.0, {'rejected': 'unconditioned_cross_archetype'}
+            cond_ratio = 1.0
+            cond_score = 0.85
+
+        family_arch = (
+            not exact_arch
+            and ref_arch in SERIF_COUNTER_FAMILY
+            and archetype_id in SERIF_COUNTER_FAMILY
+            and len(cond_map) >= 2
+            and cond_ratio >= 0.999
+        )
+        arch_score = 1.0 if exact_arch else (0.60 if family_arch else 0.0)
+        fallback_geom = 0.92 if (exact_arch and cond_ratio >= 0.75) else (0.75 * cond_ratio)
+        geom_score = _signature_similarity(anatomy, ref.get('emblem_signature'), fallback_geom)
+
+        channel_bonus = 0.03 if (channel and ref.get('channel') == channel) else 0.0
+        stats = ref['stats']
+        eff_bonus = 0.02 if stats['times_prevented_defect'] > stats['times_repeated_anyway'] else 0.0
+        total = min(1.0, 0.45 * arch_score + 0.35 * cond_score + 0.20 * geom_score + channel_bonus + eff_bonus)
+        return round(total, 6), {
+            'archetype_score': arch_score,
+            'condition_score': round(cond_score, 4),
+            'condition_match_ratio': round(cond_ratio, 4),
+            'emblem_similarity': round(geom_score, 4),
+            'channel_bonus': channel_bonus,
+        }
+
+    def recall_reflections(self, anatomy: dict, archetype_id: str, channel: str | None = None,
+                           limit: int = 3, min_score: float = 0.70,
+                           record_recall: bool = False, recall_token: str | None = None) -> list[dict]:
+        validate_finite(anatomy)
+        all_refs = self.load_reflections(include_seed=True)
+        scored = []
+        for ref in all_refs:
+            score, basis = self.score_reflection(ref, anatomy, archetype_id, channel=channel)
+            if score >= min_score:
+                public = {k: v for k, v in ref.items() if not k.startswith('_')}
+                public['recall_score'] = score
+                public['recall_basis'] = basis
+                scored.append(public)
+        scored.sort(key=lambda r: (-r['recall_score'], -int(r.get('occurrences', 1)), r['id']))
+        selected = scored[:max(1, min(limit, 3))]
+
+        if record_recall and selected:
+            chosen_ids = {r['id'] for r in selected}
+            changed = False
+            for ref in all_refs:
+                if ref['id'] not in chosen_ids:
+                    continue
+                tokens = list(ref.get('_eval_tokens', []))
+                tok = f'recall:{recall_token}' if recall_token else None
+                if tok and tok in tokens:
+                    continue
+                ref['stats']['times_recalled'] += 1
+                if tok:
+                    tokens.append(tok)
+                    ref['_eval_tokens'] = tokens[-64:]
+                changed = True
+            if changed:
+                self.save_reflections(all_refs, backup=False)
+                for item in selected:
+                    updated = next((r for r in all_refs if r['id'] == item['id']), None)
+                    if updated:
+                        item['stats'] = dict(updated['stats'])
+        return selected
+
+    def update_reflection_compliance(self, ref_id: str, prevented: bool, eval_token: str | None = None) -> dict | None:
+        all_refs = self.load_reflections(include_seed=True)
+        target = next((r for r in all_refs if r['id'] == ref_id), None)
+        if target is None:
+            return None
+        tokens = list(target.get('_eval_tokens', []))
+        kind = 'prevented' if prevented else 'repeated'
+        tok = f'{kind}:{eval_token}' if eval_token else None
+        if tok and tok in tokens:
+            return {k: v for k, v in target.items() if not k.startswith('_')}
+        if prevented:
+            target['stats']['times_prevented_defect'] += 1
+        else:
+            target['stats']['times_repeated_anyway'] += 1
+        if tok:
+            tokens.append(tok)
+            target['_eval_tokens'] = tokens[-64:]
+        self.save_reflections(all_refs, backup=False)
+        return {k: v for k, v in target.items() if not k.startswith('_')}
+
+    # -------------------- V9 TASTE PROFILE LAYER --------------------
+
+    def load_taste_profile(self) -> dict:
+        custom_path = self.directory / 'taste_profile.json'
+        source = custom_path if custom_path.is_file() else (SEED_DIRECTORY / 'taste_profile.json')
+        if not source.is_file():
+            return {'version': '9.0', 'ema_prior_kappa': 2.0, 'ema_alpha_steady': 0.25, 'channels': {}}
+        data = json.loads(source.read_text(encoding='utf-8-sig'))
+        validate_finite(data)
+        data.setdefault('channels', {})
+        return data
+
+    def save_taste_profile(self, profile: dict, backup: bool = True) -> str:
+        validate_finite(profile)
+        payload = json.dumps(profile, ensure_ascii=False, indent=2, allow_nan=False) + '\n'
+        return _atomic_write_text(self.directory / 'taste_profile.json', payload, backup=backup)
+
+    def get_channel_taste(self, channel: str | None, archetype_id: str) -> dict | None:
+        if not channel:
+            return None
+        profile = self.load_taste_profile()
+        ch = profile.get('channels', {}).get(channel)
+        if not isinstance(ch, dict):
+            return None
+        pref = ch.get('archetype_preferences', {}).get(archetype_id)
+        if not isinstance(pref, dict):
+            return None
+        return dict(pref, channel=channel, channel_approved_count=int(ch.get('approved_count', 0)))
+
+    def update_taste_on_approve(self, channel: str, archetype_id: str, duration_s: float | None = None,
+                                formula_ids: list[str] | None = None, params: dict | None = None,
+                                prior_duration_s: float = 4.20) -> dict:
+        """Cập nhật gu kênh bằng Damped Shrinkage EMA (chống lệch gu khi mới có 1-2 mẫu)."""
+        if not channel or not channel.strip():
+            raise ValueError('channel must be a nonempty string (e.g. @mycky1508)')
+        profile = self.load_taste_profile()
+        kappa = float(profile.get('ema_prior_kappa', 2.0))
+        alpha_steady = float(profile.get('ema_alpha_steady', 0.25))
+        channels = profile.setdefault('channels', {})
+        ch = channels.setdefault(channel, {'approved_count': 0, 'archetype_preferences': {}})
+        ch['approved_count'] = int(ch.get('approved_count', 0)) + 1
+        prefs = ch.setdefault('archetype_preferences', {})
+        cur = prefs.setdefault(archetype_id, {
+            'sample_count': 0,
+            'preferred_duration_s': round(float(prior_duration_s), 3),
+            'entry_duration_s': 0.33,
+            'ring_direction': 'single_loop_cw_12h',
+            'wordmark_style': 'fade_lift_10px',
+            'pull_before_swash': True,
+            'preferred_formulas': [],
+            'formula_approval_counts': {},
+        })
+        n = int(cur.get('sample_count', 0)) + 1
+        cur['sample_count'] = n
+
+        if duration_s is not None and math.isfinite(float(duration_s)):
+            obs = max(2.40, min(6.50, float(duration_s)))
+            prev = float(cur.get('preferred_duration_s', prior_duration_s))
+            if n <= 2:
+                # Shrinkage về prior chuẩn của Archetype khi mẫu còn ít (n=1 -> w=1/3; n=2 -> w=2/4)
+                anchor = float(prior_duration_s) if n == 1 else prev
+                w = n / (n + kappa)
+                blended = (1.0 - w) * anchor + w * obs
+            else:
+                # Winsorize biên +/-0.60s quanh gu đã ổn định để 1 mẫu cá biệt không kéo lệch gu
+                clipped = max(prev - 0.60, min(prev + 0.60, obs))
+                blended = (1.0 - alpha_steady) * prev + alpha_steady * clipped
+            cur['preferred_duration_s'] = round(blended, 3)
+
+        counts = dict(cur.get('formula_approval_counts') or {})
+        existing_order = list(cur.get('preferred_formulas') or [])
+        for fid in (formula_ids or []):
+            if re.fullmatch(r'F\d{2}', str(fid)):
+                counts[fid] = int(counts.get(fid, 0)) + 1
+                if fid not in existing_order:
+                    existing_order.append(fid)
+        if counts:
+            ranked = sorted(existing_order, key=lambda f: (-int(counts.get(f, 0)), existing_order.index(f)))
+            cur['preferred_formulas'] = ranked[:6]
+            cur['formula_approval_counts'] = counts
+
+        if isinstance(params, dict):
+            for key in ('entry_duration_s', 'ring_direction', 'wordmark_style', 'pull_before_swash'):
+                if key in params and params[key] is not None:
+                    cur[key] = params[key]
+        cur['updated_at'] = _now_iso()
+        self.save_taste_profile(profile, backup=True)
+        return dict(cur, channel=channel, channel_approved_count=ch['approved_count'])
+
+    # -------------------- EPISODIC SUCCESS HISTORY --------------------
 
     def record_success(self, record):
         if not isinstance(record, dict):
@@ -260,7 +634,6 @@ class MemoryStore:
         self.directory.mkdir(parents=True, exist_ok=True)
         if path.exists() and path.stat().st_size + len(encoded.encode('utf-8')) > MAX_MEMORY_BYTES:
             raise ValueError('Memory would exceed 64 MB')
-        # Append only; no rewrite, truncation, or inferred client approval.
         with path.open('a', encoding='utf-8', newline='\n') as handle:
             handle.write(encoded)
             handle.flush()
@@ -273,3 +646,11 @@ def find_similar_jobs(anatomy, directory=None, limit=3):
 
 def get_relevant_antipatterns(anatomy, directory=None):
     return MemoryStore(directory).get_relevant_antipatterns(anatomy)
+
+
+def recall_reflections(anatomy, archetype_id, directory=None, channel=None, limit=3,
+                       record_recall=False, recall_token=None):
+    return MemoryStore(directory).recall_reflections(
+        anatomy, archetype_id, channel=channel, limit=limit,
+        record_recall=record_recall, recall_token=recall_token,
+    )

@@ -42,6 +42,7 @@
         "RUNNING",
         "AWAITING_USER_SELECTION",
         "AWAITING_RENDER_INPUT",
+        "AWAITING_VISUAL_CRITIC",
         "NEEDS_RENDER_INPUT",
         "ESCALATED_TO_USER",
         "COMPLETED",
@@ -138,6 +139,14 @@
           },
           "minItems": 2,
           "maxItems": 2
+        },
+        "channel": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "require_vlm_critic": {
+          "type": "boolean"
         }
       }
     },

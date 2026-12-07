@@ -1,4 +1,4 @@
-"""Evidence-ranked formula proposals with V8 archetype routing, rotation gates, and phase blueprints."""
+"""Evidence-ranked formula proposals with V8 archetype routing, V9 taste & reflection recall, and phase blueprints."""
 from __future__ import annotations
 
 import argparse
@@ -193,7 +193,7 @@ def classify_archetype(anatomy: dict, letters: str = '') -> dict:
             {'halo_gaps': halo_n, 'stroke_contrast_ratio': contrast, 'has_outer_frame': has_frame, 'slanted': slanted},
         )
 
-    # 5. Two-letter shared stem / absorb (explicit pairs + general upright two-letter non-bowl geometry)
+    # 5. Two-letter shared stem / absorb
     if v_stem and len(letters) >= 2 and (letters in SHARED_STEM_PAIRS or (counters == 0 and (slanted or contrast < 1.8))):
         return _arch_spec(
             'ARCH_F_SHARED_STEM_ABSORB',
@@ -249,8 +249,8 @@ def classify_archetype(anatomy: dict, letters: str = '') -> dict:
     )
 
 
-def build_phase_blueprint(selected_archetype: dict, anatomy: dict) -> list[dict]:
-    """Tự động lắp ghép chuỗi pha chuyển động chuẩn hóa V8 dựa trên selected_archetype và dna_flags."""
+def build_phase_blueprint(selected_archetype: dict, anatomy: dict, taste: dict | None = None) -> list[dict]:
+    """Tự động lắp ghép chuỗi pha chuyển động chuẩn hóa V8/V9 dựa trên selected_archetype, dna_flags và gu kênh."""
     flags = anatomy.get('dna_flags', {}) if isinstance(anatomy.get('dna_flags'), dict) else {}
     regions = anatomy.get('regions', {}) if isinstance(anatomy.get('regions'), dict) else {}
     ring_count = int(flags.get('outer_ring_count', regions.get('outer_ring_count', 0)))
@@ -262,16 +262,19 @@ def build_phase_blueprint(selected_archetype: dict, anatomy: dict) -> list[dict]
         or bool(anatomy.get('annotations', {}).get('wordmark'))
     )
     has_two_wm = bool(flags.get('has_two_line_wordmark', False) or len(regions.get('wordmark_line2_ids', [])) > 0)
+    entry_dur = float(taste.get('entry_duration_s', 0.33)) if isinstance(taste, dict) else 0.33
+    ring_dir = str(taste.get('ring_direction', 'single_loop_cw_12h')) if isinstance(taste, dict) else 'single_loop_cw_12h'
+    wm_style = str(taste.get('wordmark_style', 'fade_lift_10px')) if isinstance(taste, dict) else 'fade_lift_10px'
 
     blueprint = [
         {
             'phase': 'P1_ENTRY',
-            'window_s': [0.00, 0.33],
+            'window_s': [0.00, round(entry_dur, 2)],
             'rule': 'f000=0px ink; SPOTIFYMIXUI BOLD.TTF equal 290px cap-height and shared baseline',
         },
         {
             'phase': 'P2_READ_HOLD',
-            'window_s': [0.33, 0.55],
+            'window_s': [round(entry_dur, 2), round(entry_dur + 0.22, 2)],
             'rule': 'static readable hold before morph/reposition',
         },
     ]
@@ -286,6 +289,7 @@ def build_phase_blueprint(selected_archetype: dict, anatomy: dict) -> list[dict]
             'phase': 'P6_RING_DRAW_CW_12H',
             'outer_ring_count': max(1, ring_count),
             'inner_ring_delay_ms': 100 if ring_count >= 2 else 0,
+            'ring_direction': ring_dir,
             'formula': 'cw_prog = mod(atan2(x-cx, -(y-cy)), 2*pi)/(2*pi); block 12h seam leak',
         })
     if has_accent:
@@ -303,6 +307,7 @@ def build_phase_blueprint(selected_archetype: dict, anatomy: dict) -> list[dict]
     if has_wm:
         blueprint.append({
             'phase': 'P8_WORDMARK_FADE_LIFT',
+            'style': wm_style,
             'line1_lift_px': 10,
             'two_line': has_two_wm,
             'line2_delay_ms': 130 if has_two_wm else 0,
@@ -331,7 +336,6 @@ def _gates(formula, anatomy, letters):
         value = max([float(proof.get(f'rot{d}_iou', 0)) for d in (90, 120, 180)])
         if value < .90:
             return _rejection(fid, 'rotation_iou', value, '>= 0.90', f'max rotation_iou = {value:.4f} < 0.90; flips alone are insufficient')
-    # Canonical F43 remains distinct from Dayu source F43 (canonical F74).
     if fid == 'F43' or fid in ('F74', 'F78'):
         if not anatomy.get('has_vertical_stem', False):
             return _rejection(fid, 'has_vertical_stem', False, True,
@@ -428,7 +432,7 @@ def _stroke_map(anatomy, letters, pair_allowed, archetype=None):
     return rows
 
 
-def _scores(formula, anatomy, letters, memories, archetype=None):
+def _scores(formula, anatomy, letters, memories, archetype=None, taste=None):
     fid, features = formula['id'], formula.get('features', [])
     annotation = anatomy.get('annotations', {})
     counter = int(anatomy.get('counters_count', 0))
@@ -449,6 +453,11 @@ def _scores(formula, anatomy, letters, memories, archetype=None):
     arch_order_bonus = (len(rec_ids) - rec_ids.index(fid)) * 0.5 if arch_match else 0.0
     arch_boost = (20.0 + arch_order_bonus) if arch_match else 0.0
 
+    taste_active = isinstance(taste, dict) and int(taste.get('sample_count', 0)) >= 1
+    taste_fids = list(taste.get('preferred_formulas', [])) if taste_active else []
+    taste_match = fid in taste_fids
+    taste_boost = 8.0 if taste_match else 0.0
+
     coverage = len(matches) / max(len(features), 1)
     memory_support = max([float(m['similarity']) for m in memories if fid in m.get('formula_ids', [])], default=0)
     static_iou = annotation.get('static_fit_iou')
@@ -456,22 +465,24 @@ def _scores(formula, anatomy, letters, memories, archetype=None):
         fit = 100 * _number(static_iou, 'static_fit_iou')
         fit_basis = {'kind': 'caller_annotated_registration_iou', 'value': static_iou}
     else:
-        fit = min(98.0, 35 + 30 * coverage + 15 * int(pair_match) + 5 * memory_support + arch_boost)
+        fit = min(99.0, 35 + 30 * coverage + 15 * int(pair_match) + 5 * memory_support + arch_boost + taste_boost)
         fit_basis = {'kind': 'anatomy_applicability_proxy_not_registered_fit', 'matched_features': matches,
                      'coverage': round(coverage, 6), 'explicit_pair_lesson_match': pair_match,
-                     'archetype_recommended_match': arch_match, 'archetype_priority_boost': round(arch_boost, 4)}
-    anatomical = min(100.0, 30 + 45 * coverage + 25 * int(pair_match) + arch_boost)
+                     'archetype_recommended_match': arch_match, 'archetype_priority_boost': round(arch_boost, 4),
+                     'taste_preferred_match': taste_match, 'taste_priority_boost': round(taste_boost, 4)}
+    anatomical = min(100.0, 30 + 45 * coverage + 25 * int(pair_match) + arch_boost + taste_boost)
     gap_count = len(anatomy.get('protected_halo_gaps', []))
     clean = max(25.0, 90 - 3 * min(counter, 8) - 2 * min(gap_count, 12))
     vibe = anatomy.get('brand_vibe', 'modern_minimal')
-    preferred = arch_match or (vibe == 'luxury_serif' and ('serif' in features or fid in ('F01', 'F43', 'F74', 'F79'))) or (
+    preferred = arch_match or taste_match or (vibe == 'luxury_serif' and ('serif' in features or fid in ('F01', 'F43', 'F74', 'F79'))) or (
         vibe == 'modern_minimal' and (1 <= int(fid[1:]) <= 16 or fid in ('F43', 'F74', 'F79'))) or (
         vibe == 'bold_crest' and fid in ('F44', 'F45', 'F75', 'F76'))
     pacing = 90.0 if preferred else 70.0
     style = 95.0 if preferred else 55.0
     scores = {'fit': round(fit, 4), 'anatomy': round(anatomical, 4), 'clean': clean, 'pacing': pacing, 'style': style}
     basis = {'fit': fit_basis, 'anatomy': {'matched_features': matches, 'features_considered': features,
-                                           'pair_lesson_match': pair_match, 'archetype_match': arch_match},
+                                           'pair_lesson_match': pair_match, 'archetype_match': arch_match,
+                                           'taste_match': taste_match},
              'clean': {'counters_count': counter, 'protected_halo_gap_count': gap_count,
                        'meaning': 'topology burden estimate, not rendered cleanliness validation'},
              'pacing': {'brand_vibe': vibe, 'preferred_family': bool(preferred)},
@@ -480,16 +491,45 @@ def _scores(formula, anatomy, letters, memories, archetype=None):
     return scores, basis
 
 
-def route_formulas(anatomy, memory_dir=None, letters=None, out_dir=None):
+def route_formulas(anatomy, memory_dir=None, letters=None, out_dir=None,
+                   channel: str = '@mycky1508', record_recall: bool = False, job_id: str | None = None):
     _validate(anatomy)
     anatomy = dict(anatomy)
     letters = _letters(anatomy.get('letters', '') if letters is None else letters)
     anatomy['letters'] = letters
-    # Retrieve both resources before inspecting/scoring the formula catalog.
-    memories = memory_store.find_similar_jobs(anatomy, directory=memory_dir)
-    antipatterns = memory_store.get_relevant_antipatterns(anatomy, directory=memory_dir)
+    store = memory_store.MemoryStore(memory_dir)
+    memories = store.find_similar_jobs(anatomy)
+    antipatterns = store.get_relevant_antipatterns(anatomy)
     selected_archetype = classify_archetype(anatomy, letters)
-    phase_blueprint = build_phase_blueprint(selected_archetype, anatomy)
+
+    taste = store.get_channel_taste(channel, selected_archetype['id'])
+    taste_applied = None
+    if isinstance(taste, dict) and int(taste.get('sample_count', 0)) >= 1:
+        selected_archetype['recommended_duration_s'] = float(taste['preferred_duration_s'])
+        taste_applied = {
+            'channel': channel,
+            'sample_count': int(taste['sample_count']),
+            'preferred_duration_s': float(taste['preferred_duration_s']),
+            'ring_direction': taste.get('ring_direction', 'single_loop_cw_12h'),
+            'wordmark_style': taste.get('wordmark_style', 'fade_lift_10px'),
+            'preferred_formulas': list(taste.get('preferred_formulas', [])),
+        }
+
+    recalled_reflections = store.recall_reflections(
+        anatomy,
+        selected_archetype['id'],
+        channel=channel,
+        limit=3,
+        min_score=0.70,
+        record_recall=record_recall,
+        recall_token=job_id,
+    )
+    promoted_vetoes = [r['id'] for r in antipatterns if re.fullmatch(r'AP\d{2,4}', str(r.get('id', ''))) and int(r['id'][2:]) >= 13]
+    for ap_id in promoted_vetoes:
+        if ap_id not in selected_archetype['hard_vetoes']:
+            selected_archetype['hard_vetoes'].append(ap_id)
+
+    phase_blueprint = build_phase_blueprint(selected_archetype, anatomy, taste=taste_applied)
 
     formulas, aliases = _catalog()
     rejected, eligible = [], []
@@ -506,7 +546,7 @@ def route_formulas(anatomy, memory_dir=None, letters=None, out_dir=None):
     candidates = []
     durations = {'luxury_serif': [1.15, 1.35], 'modern_minimal': [.95, 1.15], 'bold_crest': [.85, 1.05]}
     for formula in eligible:
-        scores, basis = _scores(formula, anatomy, letters, memories, archetype=selected_archetype)
+        scores, basis = _scores(formula, anatomy, letters, memories, archetype=selected_archetype, taste=taste_applied)
         fid = formula['id']
         formula_ids = [fid] + ([pair] if pair and pair_allowed and pair != fid else [])
         candidates.append({'id': fid, 'name': formula['name'], 'formula_ids': formula_ids,
@@ -533,7 +573,10 @@ def route_formulas(anatomy, memory_dir=None, letters=None, out_dir=None):
                                        f'weighted_score = {candidate["score"]:.4f} <= top3 cutoff {cutoff:.4f}; '
                                        'ties resolved by canonical formula ID'))
     report = {'letters': letters,
+              'channel': channel,
               'selected_archetype': selected_archetype,
+              'taste_applied': taste_applied,
+              'recalled_reflections': recalled_reflections,
               'phase_blueprint': phase_blueprint,
               'hard_vetoes': list(selected_archetype['hard_vetoes']),
               'candidates': candidates[:3],
@@ -543,8 +586,8 @@ def route_formulas(anatomy, memory_dir=None, letters=None, out_dir=None):
               'score_weights': WEIGHTS,
               'source_formula_aliases': aliases,
               'alias_policy': 'Only Dayu source IDs F43–F48 map to canonical F74–F79; canonical F43–F48 retain their own entries.',
-              'memory_context': {'similar_jobs': memories, 'anti_patterns': antipatterns},
-              'reasoning_order': ['retrieve_memory', 'classify_archetype', 'measurements_hard_gates', 'weighted_ranking', 'beat_decomposition', 'phase_blueprint_assembly'],
+              'memory_context': {'similar_jobs': memories, 'anti_patterns': antipatterns, 'recalled_reflections': recalled_reflections},
+              'reasoning_order': ['retrieve_memory', 'classify_archetype', 'apply_taste_and_reflections', 'measurements_hard_gates', 'weighted_ranking', 'beat_decomposition', 'phase_blueprint_assembly'],
               'claim_boundary': 'Rankings, archetype routes, and substroke assignments are engineering proposals; topology/ownership and aesthetics need measured correspondence and playback review.',
               'reference_paths': [
                   'skills/mycky-logo-motion/references/ROUTER_MATRIX.md',
@@ -560,11 +603,12 @@ def route_formulas(anatomy, memory_dir=None, letters=None, out_dir=None):
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description='V8 Smart Archetype Router: route anatomy JSON (or logo image) to ARCH_A..ARCH_H and phase_blueprint.')
+    parser = argparse.ArgumentParser(description='V9 Smart Archetype Router: route anatomy JSON (or logo image) with channel taste & reflections.')
     parser.add_argument('input', help='Path to 01_anatomy_report.json (or directly to a logo image file)')
     parser.add_argument('--out-dir', '--out', dest='out_dir', default=None, help='Directory to write 03_motion_contract.json')
     parser.add_argument('--letters', default=None, help='Optional declared monogram letters (e.g. DA, JB, KD)')
     parser.add_argument('--memory-dir', default=None, help='Optional episodic memory directory')
+    parser.add_argument('--channel', default='@mycky1508', help='Target creator channel profile (e.g. @mycky1508, @linhthietkelogo)')
     args = parser.parse_args(argv)
     inp = Path(args.input).resolve()
     if not inp.is_file():
@@ -574,7 +618,7 @@ def main(argv=None):
         anatomy = analyze_logo(inp, out_dir=args.out_dir, letters=args.letters or '')
     else:
         anatomy = load_json(inp)
-    report = route_formulas(anatomy, memory_dir=args.memory_dir, letters=args.letters, out_dir=args.out_dir)
+    report = route_formulas(anatomy, memory_dir=args.memory_dir, letters=args.letters, out_dir=args.out_dir, channel=args.channel)
     print(json.dumps(report, ensure_ascii=False, indent=2, allow_nan=False))
     return 0
 

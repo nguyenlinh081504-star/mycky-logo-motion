@@ -1,0 +1,26 @@
+{
+  "version": "9.0",
+  "ema_prior_kappa": 2.0,
+  "ema_alpha_steady": 0.25,
+  "channels": {
+    "@mycky1508": {
+      "approved_count": 0,
+      "archetype_preferences": {
+        "ARCH_D_INTERLOCK_SWASH_HALO": {
+          "sample_count": 0,
+          "preferred_duration_s": 4.2,
+          "entry_duration_s": 0.33,
+          "ring_direction": "single_loop_cw_12h",
+          "wordmark_style": "fade_lift_10px",
+          "pull_before_swash": true,
+          "preferred_formulas": ["F10", "F19", "F27", "F01", "F02"],
+          "formula_approval_counts": {}
+        }
+      }
+    },
+    "@linhthietkelogo": {
+      "approved_count": 0,
+      "archetype_preferences": {}
+    }
+  }
+}

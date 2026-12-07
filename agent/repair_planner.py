@@ -166,6 +166,28 @@ def plan_repairs(qa, history=None, max_rounds=3):
                 'colorspace': 'bt709',
                 'crf': 3,
             }, True)]
+        elif str(code).startswith('REPEAT_OFFENSE:'):
+            details = (failure.get('details') if isinstance(failure.get('details'), dict) else failure) if isinstance(failure, dict) else {}
+            ref_id = str(code).split(':', 1)[1]
+            rule_txt = details.get('transferable_rule') or ''
+            variants = [('enforce-recalled-reflection', {
+                'priority': 'CRITICAL',
+                'banner': f"[CRITICAL REPEAT OFFENSE] Violated recalled reflection {ref_id}: {rule_txt}".strip(),
+                'reflection_id': ref_id,
+                'defect_tag': details.get('defect_tag'),
+                'mandatory_rule': details.get('transferable_rule'),
+                'verification_hook': details.get('verification_hook'),
+            }, False)]
+        elif code == 'VLM_CRITIC_REJECT':
+            details = (failure.get('details') if isinstance(failure.get('details'), dict) else failure) if isinstance(failure, dict) else {}
+            variants = [('fix-vlm-visual-defects', {
+                'defect_tags': details.get('defect_tags', []),
+                'hard_failures': details.get('hard_failures', []),
+                'frame_indices': details.get('frame_indices', []),
+                'min_dimension': details.get('min_dimension'),
+                'min_score': details.get('min_score'),
+                'average_score': details.get('average_score'),
+            }, False)]
         else:
             variants = [('request-render-input', {'reason': 'No validated automatic operator for ' + str(code)}, False)]
         selected = None
@@ -174,17 +196,26 @@ def plan_repairs(qa, history=None, max_rounds=3):
             if (code, fingerprint) not in failed:
                 selected = {'code': code, 'prescription': prescription, 'parameters': parameters,
                             'fingerprint': fingerprint, 'automatic': automatic}
+                if str(code).startswith('REPEAT_OFFENSE:'):
+                    selected['priority'] = 'CRITICAL'
+                    selected['banner'] = parameters.get('banner')
+                    selected['details'] = parameters.get('banner')
                 break
         if selected is None:
             exhausted.append(code)
         else:
             actions.append(selected)
+    # Khóa 3 V9: Đẩy mọi lỗi tái phạm REPEAT_OFFENSE lên dòng đầu tiên của repair_plan
+    actions.sort(key=lambda a: (0 if str(a.get('code', '')).startswith('REPEAT_OFFENSE:') else 1))
     if rounds >= max_rounds or exhausted:
         return {'status': 'ESCALATED_TO_USER', 'actions': [], 'round': rounds,
                 'reason': 'Repair round limit reached.' if rounds >= max_rounds else 'Available prescription already failed; never repeat it.',
                 'exhausted_codes': exhausted, 'failures': failures, 'reference_paths': _evidence(qa)}
-    return {'status': 'REPAIR_PLANNED', 'actions': actions, 'round': rounds + 1, 'reference_paths': [],
-            'requires_render_input': any(not a['automatic'] for a in actions)}
+    plan_out = {'status': 'REPAIR_PLANNED', 'actions': actions, 'round': rounds + 1, 'reference_paths': [],
+                'requires_render_input': any(not a['automatic'] for a in actions)}
+    if actions and str(actions[0].get('code', '')).startswith('REPEAT_OFFENSE:'):
+        plan_out['critical_banner'] = actions[0].get('banner')
+    return plan_out
 
 
 def _unique_output(out, stem):

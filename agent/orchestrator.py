@@ -45,6 +45,8 @@ def _extract_archetype_route(contract_path):
         'matched_case_lessons': list(arch.get('matched_case_lessons', [])),
         'recommended_duration_s': arch.get('recommended_duration_s'),
         'hard_vetoes': list(arch.get('hard_vetoes', [])),
+        'channel': data.get('channel'),
+        'recalled_reflection_ids': [r.get('id') for r in data.get('recalled_reflections', []) if isinstance(r, dict) and r.get('id')],
     }
 
 
@@ -143,6 +145,7 @@ def summary(path, state=None):
         'next_action': {
             'AWAITING_USER_SELECTION': 'lookup --job JOB --candidate CANDIDATE_ID, then resume --selection CANDIDATE_ID',
             'AWAITING_RENDER_INPUT': 'Supply a fitted native render with resume --job JOB --candidate VIDEO',
+            'AWAITING_VISUAL_CRITIC': 'Open 04_morph_qa/vlm_critic_board.png, score 5 axes into vlm_critic_verdict.json, then resume --job JOB --visual-verdict VERDICT_JSON',
             'NEEDS_RENDER_INPUT': 'Read the exact repair report and provide repaired native geometry/render',
             'ESCALATED_TO_USER': 'Inspect 4x failure evidence; resolve the localized geometry issue before a new job',
             'COMPLETED': 'Deliver the verified files; visual/client acceptance remains separate',
@@ -153,7 +156,8 @@ def summary(path, state=None):
 
 
 def init_job(logo, out, candidate=None, letters='', mode='auto', target='capcut', memory_dir=None,
-             annotations=None, letter_count=None, morph_window=None, require_blank=True):
+             annotations=None, letter_count=None, morph_window=None, require_blank=True,
+             channel='@mycky1508', require_vlm_critic=False):
     logo = Path(logo).resolve()
     out = Path(out).resolve()
     if not logo.is_file():
@@ -194,6 +198,8 @@ def init_job(logo, out, candidate=None, letters='', mode='auto', target='capcut'
             'require_blank': bool(require_blank),
             'morph_window': morph_window,
             'working_morph_window': morph_window,
+            'channel': str(channel or '@mycky1508').strip(),
+            'require_vlm_critic': bool(require_vlm_critic),
         },
         'artifacts': {},
         'repair_history': [],
@@ -354,6 +360,110 @@ def _zoom_failure(video, qa, dest):
     return str(dest)
 
 
+def _apply_v9_qa_gates(state, root, current, qa, out_dir, eval_round=0):
+    """Chạy Cổng soi thẩm mỹ VLM (board 3 tầng + 5 trục) và Khóa 4 verify_lesson_compliance()."""
+    from . import vlm_critic, feedback_loop
+    config = state['config']
+    contract_path = state['artifacts'].get('motion_contract')
+    contract = load_json(contract_path) if (contract_path and Path(contract_path).is_file()) else {}
+    recalled = contract.get('recalled_reflections', []) if isinstance(contract, dict) else []
+    arch = contract.get('selected_archetype', {}) if isinstance(contract, dict) else {}
+    hard_vetoes = contract.get('hard_vetoes', []) if isinstance(contract, dict) else []
+    verdict_input = state['artifacts'].get('visual_verdict_input') or config.get('annotations', {}).get('visual_verdict')
+
+    if 'v8_metrics' in qa:
+        vlm_res = vlm_critic.run_vlm_critic(
+            out_dir=out_dir,
+            video=current,
+            target_logo=config['logo'],
+            mid_morph_path=state['artifacts'].get('mid_morph_10f'),
+            morph_window=config.get('working_morph_window', config['morph_window']),
+            selected_archetype=arch,
+            hard_vetoes=hard_vetoes,
+            recalled_reflections=recalled,
+            mode='auto' if config.get('require_vlm_critic') else 'agent_native',
+            verdict_input=verdict_input,
+        )
+        if vlm_res.get('board_path'):
+            state['artifacts']['vlm_critic_board'] = vlm_res['board_path']
+        if vlm_res.get('request_path'):
+            state['artifacts']['vlm_critic_request'] = vlm_res['request_path']
+        if vlm_res.get('verdict_path'):
+            state['artifacts']['vlm_critic_verdict'] = vlm_res['verdict_path']
+    elif verdict_input is not None:
+        raw_v = load_json(verdict_input) if isinstance(verdict_input, (str, os.PathLike, Path)) else dict(verdict_input)
+        vlm_res = vlm_critic.evaluate_verdict(raw_v)
+    else:
+        vlm_res = {'status': 'SKIPPED_MOCK_VIDEO', 'passed': None}
+
+    evaluated_verdict = vlm_res if vlm_res.get('passed') is not None else None
+    eval_tok = f"{state['job_id']}_r{eval_round}_{'vlm' if evaluated_verdict else 'tech'}"
+    compliance = vlm_critic.verify_lesson_compliance(
+        recalled,
+        qa_report=qa,
+        vlm_verdict=evaluated_verdict,
+        memory_dir=config['memory_dir'],
+        eval_token=eval_tok,
+    )
+    comp_path = out_dir / 'lesson_compliance.json'
+    write_json(comp_path, compliance)
+    state['artifacts']['lesson_compliance'] = str(comp_path.resolve())
+
+    existing_codes = _failure_codes(qa)
+    changed = False
+    if not compliance['passed']:
+        for ro in compliance['repeat_offenses']:
+            if ro['code'] not in existing_codes:
+                qa.setdefault('failures', []).append(dict(ro))
+                existing_codes.add(ro['code'])
+                changed = True
+        qa['passed'] = False
+
+    if vlm_res.get('passed') is False:
+        if 'VLM_CRITIC_REJECT' not in existing_codes:
+            failed_dims = [x['dimension'] for x in vlm_res.get('failed_dimensions', [])]
+            qa.setdefault('failures', []).append({
+                'code': 'VLM_CRITIC_REJECT',
+                'failed_dimensions': failed_dims,
+                'hard_failures': vlm_res.get('hard_failures', []),
+                'defect_tags': vlm_res.get('defect_tags', []),
+                'min_score': vlm_res.get('min_score'),
+                'average_score': vlm_res.get('average_score'),
+                'reasons': vlm_res.get('reasons', []),
+                'notes': vlm_res.get('notes', ''),
+            })
+            changed = True
+        qa['passed'] = False
+        # Tự động ghi nhận bản nháp reflection khi cổng VLM đánh trượt (idempotent theo vòng)
+        draft_key = f'vlm_draft_r{eval_round}'
+        if state['artifacts'].get('last_vlm_draft_round') != draft_key:
+            first_tag = (
+                (vlm_res.get('hard_failures') or [None])[0]
+                or (vlm_res.get('defect_tags') or [None])[0]
+                or ((failed_dims[0] + '_below_8') if failed_dims else 'vlm_visual_reject')
+            )
+            first_dim = failed_dims[0] if failed_dims else 'brand_identity_and_restraint'
+            draft = feedback_loop.record(
+                verdict='reject',
+                job=root,
+                channel=config.get('channel', '@mycky1508'),
+                memory_dir=config['memory_dir'],
+                defect_tag=first_tag,
+                root_cause='; '.join(vlm_res.get('reasons', [])) or 'VLM Visual Critic gate rejection',
+                rule=vlm_res.get('notes') or f'Fix {first_tag} on {first_dim} so all 5 VLM rubric axes score >= 8.0 (avg >= 8.5).',
+                verification_hook=f'vlm_critic:{first_dim}:{first_tag}',
+            )
+            state['artifacts']['last_vlm_draft_round'] = draft_key
+            state['artifacts']['draft_reflection_id'] = draft.get('reflection_id')
+    elif vlm_res.get('passed') is True:
+        qa['vlm_critic_passed'] = True
+        changed = True
+
+    if changed:
+        write_json(out_dir / 'qa.json', qa)
+    return vlm_res
+
+
 def _candidate_qa(path, state, root):
     from . import self_critique, repair_planner
     config = state['config']
@@ -377,6 +487,10 @@ def _candidate_qa(path, state, root):
     if (initial_out / 'mid_morph_10f.png').is_file():
         state['artifacts']['mid_morph_10f'] = str((initial_out / 'mid_morph_10f.png').resolve())
     rounds = max((x.get('round', 0) for x in state['repair_history']), default=0)
+    vlm_res = _apply_v9_qa_gates(state, root, current, qa, initial_out, eval_round=rounds)
+    if qa.get('passed') and vlm_res.get('status') == 'AWAITING_VISUAL_CRITIC' and config.get('require_vlm_critic'):
+        state['status'] = 'AWAITING_VISUAL_CRITIC'
+        return None, qa
     while not qa.get('passed'):
         plan = repair_planner.plan_repairs(qa, state['repair_history'], max_rounds=3)
         plan_path = initial_out / f'repair_plan_{rounds + 1}.json'
@@ -411,11 +525,13 @@ def _candidate_qa(path, state, root):
                 return None, qa
             continue
         repaired = str(result['output'])
+        state['artifacts']['visual_verdict_input'] = None
         after_out = initial_out / f'recheck_{rounds}'
         adjusted = result.get('report', {}).get('morph_window')
         working_window = [adjusted['start_frame'], adjusted['end_frame']] if adjusted and 'start_frame' in adjusted and 'end_frame' in adjusted else None
         after = self_critique.analyze_video(repaired, out_dir=after_out, morph_window=working_window, **context)
         config['working_morph_window'] = working_window
+        vlm_res = _apply_v9_qa_gates(state, root, repaired, after, after_out, eval_round=rounds)
         fixed = action['code'] not in _failure_codes(after)
         attempt['status'] = 'success' if fixed else 'failed'
         attempt['output'] = repaired
@@ -429,6 +545,9 @@ def _candidate_qa(path, state, root):
         if (after_out / 'mid_morph_10f.png').is_file():
             state['artifacts']['mid_morph_10f'] = str((after_out / 'mid_morph_10f.png').resolve())
         _save(path, state)
+        if qa.get('passed') and vlm_res.get('status') == 'AWAITING_VISUAL_CRITIC' and config.get('require_vlm_critic'):
+            state['status'] = 'AWAITING_VISUAL_CRITIC'
+            return None, qa
     state['artifacts']['verified_candidate'] = str(current)
     state['artifacts']['verified_candidate_sha256'] = file_sha256(current)
     return current, qa
@@ -471,7 +590,7 @@ def _record_memory(state):
     return MemoryStore(state['config']['memory_dir']).record_success(record)
 
 
-def run_job(job, selection=None, candidate=None):
+def run_job(job, selection=None, candidate=None, visual_verdict=None):
     path = _job_file(job)
     with _job_lock(path):
         state = validate_state(load_json(path))
@@ -490,6 +609,13 @@ def run_job(job, selection=None, candidate=None):
             config['candidate'] = str(v)
             config['working_morph_window'] = None
             state['artifacts']['working_candidate'] = str(v)
+            state['artifacts']['visual_verdict_input'] = None
+            state['stage'] = min(state['stage'], 3)
+        if visual_verdict is not None:
+            vp = Path(visual_verdict).resolve()
+            if not vp.is_file():
+                raise ValueError('Visual verdict JSON does not exist')
+            state['artifacts']['visual_verdict_input'] = str(vp)
             state['stage'] = min(state['stage'], 3)
         if selection is not None:
             contract = load_json(state['artifacts'].get('motion_contract', ''))
@@ -519,17 +645,26 @@ def run_job(job, selection=None, candidate=None):
                 _save(path, state)
             if state['stage'] < 3:
                 from .formula_router import route_formulas
+                from .preflight import render_active_brief_markdown
+                anatomy_data = load_json(state['artifacts']['anatomy'])
+                channel = config.get('channel', '@mycky1508')
                 contract = route_formulas(
-                    load_json(state['artifacts']['anatomy']),
+                    anatomy_data,
                     memory_dir=config['memory_dir'],
                     letters=config['letters'],
                     out_dir=root / '03_contract',
+                    channel=channel,
+                    record_recall=True,
+                    job_id=state['job_id'],
                 )
                 cp = root / '03_contract/03_motion_contract.json'
                 write_json(cp, contract)
                 state['artifacts']['motion_contract'] = str(cp)
+                bp = root / '03_contract/03_active_brief_FOR_AGENT.md'
+                bp.write_text(render_active_brief_markdown(anatomy_data, contract, channel=channel), encoding='utf-8', newline='\n')
+                state['artifacts']['active_brief'] = str(bp)
                 state['stage'] = 3
-                _event(state, 'Classified V8 archetype, ranked evidenced proposals, and recorded quantitative rejections')
+                _event(state, 'Classified V8/V9 archetype, applied channel taste & recalled reflections, and wrote <=60-line active brief')
                 _save(path, state)
             contract = load_json(state['artifacts']['motion_contract'])
             if state['mode'] == 'ideation' and not config['selected_candidate']:
@@ -616,11 +751,14 @@ def main(argv=None):
     a.add_argument('--memory-dir')
     a.add_argument('--annotations')
     a.add_argument('--morph-window', nargs=2, type=int)
+    a.add_argument('--channel', default='@mycky1508')
+    a.add_argument('--require-vlm-critic', action='store_true')
     for name in ['run', 'resume']:
         a = sub.add_parser(name)
         a.add_argument('--job', required=True)
         a.add_argument('--selection')
         a.add_argument('--candidate')
+        a.add_argument('--visual-verdict')
     a = sub.add_parser('status')
     a.add_argument('--job', required=True)
     a = sub.add_parser('record-memory')
@@ -635,13 +773,14 @@ def main(argv=None):
     if args.command == 'capabilities':
         return {
             'version': VERSION,
-            'engine_version': '8.0.0-smart-router',
+            'engine_version': '9.0.0-self-learning-vlm-critic',
             'legacy_job_schema': VERSION,
             'supreme_entry': 'python agent/orchestrator.py supreme capabilities',
             'commands': ['supreme', 'init', 'run', 'status', 'resume', 'compile-reel', 'record-memory', 'lookup'],
-            'workflow': 'CLI JSON first; read only exact references_to_read',
+            'v9_entrypoints': ['python3 -m agent.preflight', 'python3 -m agent.vlm_critic', 'python3 -m agent.feedback_loop'],
+            'workflow': 'CLI JSON first; preflight active brief (<=60 lines) + VLM 3-row visual critic + feedback_loop learning',
             'render_boundary': 'Provide actual fitted candidate; missing render stops explicitly',
-            'validation': 'Measured technical QA, no autonomous client/visual acceptance',
+            'validation': 'Measured technical QA + VLM 5-axis visual critic (api or zero-key agent_native) + verify_lesson_compliance',
             'reference_paths': [],
         }
     if args.command == 'init':
@@ -656,9 +795,11 @@ def main(argv=None):
             load_json(args.annotations) if args.annotations else None,
             args.letter_count,
             args.morph_window,
+            channel=args.channel,
+            require_vlm_critic=args.require_vlm_critic,
         )
     if args.command in ['run', 'resume']:
-        return run_job(args.job, args.selection, args.candidate)
+        return run_job(args.job, args.selection, args.candidate, visual_verdict=args.visual_verdict)
     if args.command == 'status':
         return summary(args.job)
     if args.command == 'lookup':

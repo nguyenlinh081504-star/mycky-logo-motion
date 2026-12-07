@@ -3,9 +3,14 @@ name: mycky-logo-motion
 description: "Use when Linh/Mycky supplies a logo or reference video for letter-to-icon animation, asks for multiple logical morph/rotation formulas in the style of @mycky1508, or needs fixes for tangled strokes, lost counters, contour jumps, clone assembly, pacing, sharpness, or final MP4 delivery."
 ---
 
-# Mycky Logo Motion V8.0 — Smart Archetype Router & Supreme Motion Engine
+# Mycky Logo Motion V9.0 — Self-Learning Taste, VLM Visual Critic & Smart Archetype Router
 
-*Bắt buộc chạy `agent/anatomy_vision.py` → `agent/formula_router.py` và đọc đúng 1 nhánh trong [ROUTER_MATRIX.md](references/ROUTER_MATRIX.md) trước khi đọc catalog 42 công thức.*
+*Bắt buộc chạy `python3 -m agent.preflight <logo.png> --letters <...> --channel @mycky1508 --out <job_dir>` để sinh `03_active_brief_FOR_AGENT.md` (`<= 60` dòng) và chỉ đọc đúng 1 nhánh trong [ROUTER_MATRIX.md](references/ROUTER_MATRIX.md) trước khi code.*
+
+**Chu trình V9 bắt buộc (Chống quên + Cổng soi thẩm mỹ VLM + Tự học đúng gu):**
+1. **Preflight chống quên:** `python3 -m agent.preflight <logo.png> --letters DA --channel @mycky1508 --out <job_dir>` → đọc `03_active_brief_FOR_AGENT.md` (Archetype, Gu kênh EMA, Top 3 `reflections.jsonl >= 0.70` & checklist `verification_hook`).
+2. **Soi thẩm mỹ VLM (Stage 4):** `python3 -m agent.vlm_critic --video <candidate.mp4> --logo <logo.png> --out-dir <job_dir>/04_morph_qa --mode agent_native` → mở trực tiếp `04_morph_qa/vlm_critic_board.png` (3 tầng: `TARGET vs FINAL` / `MID_MORPH_10F` / `16F TIMELINE`), chấm 5 trục thẩm mỹ (`min >= 8.0`, `avg >= 8.5`, `0 hard_failures`) vào `vlm_critic_verdict.json` và chạy kiểm tra `verify_lesson_compliance()` (vi phạm bài đã nhắc = `REPEAT_OFFENSE` chặn `COMPLETED`).
+3. **Ghi nhớ gu & bài học:** Khi khách duyệt/trả bài, chạy `python3 -m agent.feedback_loop record --job <job_dir> --verdict approve|reject ...`, định kỳ `curate` (thăng hạng lỗi lặp `>= 2` thành `AP13+`) và `audit` (theo dõi `prevention_rate`).
 
 
 **V6 cho job mới:** đọc [V6 runtime và render contract](references/supreme-v6-engine.md) trước các hướng dẫn tương thích bên dưới. Bắt đầu bằng Python agent/orchestrator.py supreme capabilities rồi supreme plan. Opening base bắt buộc SPOTIFYMIXUI BOLD.TTF (VETO_11); target/wordmark giữ artwork. Router34lesson/11veto ghi SelectionRationale trước render; auditor6gate + tối đa2repair dùng dữ liệu thật, thiếu evidence dừng rõ. Không suy owner/đẹp hình từ IoU. Job V4.5 giữ API/schema cũ để resume.
