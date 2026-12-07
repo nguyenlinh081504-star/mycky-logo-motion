@@ -3,7 +3,10 @@ name: mycky-logo-motion
 description: "Use when Linh/Mycky supplies a logo or reference video for letter-to-icon animation, asks for multiple logical morph/rotation formulas in the style of @mycky1508, or needs fixes for tangled strokes, lost counters, contour jumps, clone assembly, pacing, sharpness, or final MP4 delivery."
 ---
 
-# Mycky Logo Motion — từ chữ gốc thành icon có logic
+# Mycky Logo Motion V6.0 — Supreme Cognitive Motion Engine
+
+
+**V6 cho job mới:** đọc [V6 runtime và render contract](references/supreme-v6-engine.md) trước các hướng dẫn tương thích bên dưới. Bắt đầu bằng Python agent/orchestrator.py supreme capabilities rồi supreme plan. Opening base bắt buộc SPOTIFYMIXUI BOLD.TTF (VETO_11); target/wordmark giữ artwork. Router34lesson/11veto ghi SelectionRationale trước render; auditor6gate + tối đa2repair dùng dữ liệu thật, thiếu evidence dừng rõ. Không suy owner/đẹp hình từ IoU. Job V4.5 giữ API/schema cũ để resume.
 
 Đây là skill cho **Codex có quyền đọc file, xem ảnh/video và sửa source**. Codex
 hiểu hình bằng thị giác; script đi kèm đo hình, tách frame và kiểm tra file, không

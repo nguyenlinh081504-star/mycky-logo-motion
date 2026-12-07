@@ -238,6 +238,11 @@ class JsonParser(argparse.ArgumentParser):
     def error(self,message):raise ValueError(message)
 
 def main(argv=None):
+    # V6 is the current entry point; old job-state APIs remain backward compatible.
+    args_in=list(sys.argv[1:] if argv is None else argv)
+    if args_in and args_in[0]=='supreme':
+        from .supreme_engine import main as supreme_main
+        return supreme_main(args_in[1:])
     parser=JsonParser(description=__doc__);sub=parser.add_subparsers(dest='command',required=True)
     sub.add_parser('capabilities')
     a=sub.add_parser('init');a.add_argument('--logo',required=True);a.add_argument('--out',required=True);a.add_argument('--candidate');a.add_argument('--letters',default='');a.add_argument('--letter-count',type=int,choices=[1,2]);a.add_argument('--mode',choices=['auto','ideation'],default='auto');a.add_argument('--target',choices=['tiktok','capcut'],default='capcut');a.add_argument('--memory-dir');a.add_argument('--annotations');a.add_argument('--morph-window',nargs=2,type=int)
@@ -248,7 +253,7 @@ def main(argv=None):
     a=sub.add_parser('lookup');a.add_argument('--job',required=True);a.add_argument('--candidate',required=True)
     a=sub.add_parser('compile-reel');a.add_argument('--jobs',required=True,help='Comma-separated job_state paths');a.add_argument('--out',required=True)
     args=parser.parse_args(argv)
-    if args.command=='capabilities':return {'version':VERSION,'commands':['init','run','status','resume','compile-reel','record-memory','lookup'],'workflow':'CLI JSON first; read only exact references_to_read','render_boundary':'Provide actual fitted candidate; missing render stops explicitly','validation':'Measured technical QA, no autonomous client/visual acceptance','reference_paths':[]}
+    if args.command=='capabilities':return {'version':VERSION,'engine_version':'6.0.0-supreme','legacy_job_schema':VERSION,'supreme_entry':'python agent/orchestrator.py supreme capabilities','commands':['supreme','init','run','status','resume','compile-reel','record-memory','lookup'],'workflow':'CLI JSON first; read only exact references_to_read','render_boundary':'Provide actual fitted candidate; missing render stops explicitly','validation':'Measured technical QA, no autonomous client/visual acceptance','reference_paths':[]}
     if args.command=='init':return init_job(args.logo,args.out,args.candidate,args.letters,args.mode,args.target,args.memory_dir,load_json(args.annotations) if args.annotations else None,args.letter_count,args.morph_window)
     if args.command in ['run','resume']:return run_job(args.job,args.selection,args.candidate)
     if args.command=='status':return summary(args.job)

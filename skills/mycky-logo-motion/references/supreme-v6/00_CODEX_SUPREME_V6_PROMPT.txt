@@ -1,0 +1,14 @@
+Upgrade `mycky-logo-motion` to V6.0 Supreme Cognitive Motion Engine by reading ALL files inside `MYCKY_SUPREME_MOTION_BRAIN_V6/`:
+- `MYCKY_SUPREME_MOTION_BRAIN_V6_ULTIMATE.md`
+- `supreme_brain_config.json`
+- `CODEX_LESSON_PACK_K500_WD_L25_L30.md`
+- `CODEX_SMART_ROUTER_AND_ANTI_GLITCH_V5.md`
+- `assets/fonts/SPOTIFYMIXUI BOLD.TTF` & `assets/fonts/SPOTIFYMIXUI REGULAR.TTF`
+
+Execute this complete upgrade cleanly and verify with automated tests:
+1. Install both bundled fonts (`SPOTIFYMIXUI BOLD.TTF` and `SPOTIFYMIXUI REGULAR.TTF`) into `assets/fonts/` in the repo and enforce **VETO_11 (Opening Base Letters Font Lock)**: EVERY opening plain/base letter at the start of a logo-motion video MUST render with `SPOTIFYMIXUI BOLD.TTF` (never Arial, DejaVu, Inter, or system fallback).
+2. Implement `PersonalitySelector` (Layer 1: 4 locked motion personalities + restraint rules) and `LogoTopologyFingerprint` + `UnweaveDecomposer` (Layer 2: real geometry measurement, obscured/shared stroke restoration, counter preservation).
+3. Register all new operators `L25–L34` (`OP_TRIM_PATH_INTERLOCK`, `OP_WORDMARK_SPLIT_BLUR_SNAP`, `OP_SANS_TO_LUXURY_SERIF_SCULPT`, `OP_SUBTRACTIVE_SHARD_CARVE`, `OP_ARC_TO_WEDGE_MORPH`, `OP_SHARD_MAGNETIC_LOCK`, `OP_RADIAL_WHIP_REVEAL`, `OP_DUAL_MOCKUP_MATCH_CUT`, `OP_NEGATIVE_SPACE_WINDOW_WIPE`, `OP_STROKE_WEIGHT_BREATHE`, `OP_STAGGERED_SHARD_ASSEMBLY`) into the unified `L01–L34` lesson bank.
+4. Implement the V6 Smart Router + all 11 Hard Veto Rules (`VETO_01`–`VETO_11`) from `supreme_brain_config.json` so Codex automatically filters out illogical/tangled morphs and logs a deterministic `SelectionRationale` before rendering.
+5. Implement the 6-Gate Continuity & Art-Direction Auditor (`G1`–`G6`) with up to 2 auto-repair passes before final MP4 export (zero stroke jump `IoU >= 0.86`, zero 1–2f blink, final target lock `IoU >= 0.992`, pure `#FFFFFF` background, `60fps CFR` safe framing, 16-frame visual QA sheet).
+6. Write full unit & integration tests covering Font Lock (`SPOTIFYMIXUI BOLD.TTF`), Topology Fingerprint, all 11 Hard Vetoes, all 10 new operators (`L25–L34`), and all 6 QA Gates, run the entire test suite until 100% PASS, and summarize what changed.

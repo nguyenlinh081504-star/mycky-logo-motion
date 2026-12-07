@@ -1,0 +1,133 @@
+{
+  "version": "6.0.0-supreme",
+  "tested_at_utc": "2026-12-07T19:10:25.031245+00:00",
+  "baseline_commit": "ab576c593288a447eeca13f051f25d5619b3767a",
+  "all_suites_passed": true,
+  "source_unchanged_during_tests": true,
+  "v6_tests_passed": 68,
+  "suites": [
+    {
+      "suite": "agent-unittest",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "agent/tests",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "working_directory": ".",
+      "tests": 119,
+      "exit_code": 0,
+      "seconds": 737.7
+    },
+    {
+      "suite": "scripts-unittest",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "scripts",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "working_directory": "skills/mycky-logo-motion",
+      "tests": 84,
+      "exit_code": 0,
+      "seconds": 102.03
+    },
+    {
+      "suite": "self-test",
+      "command": [
+        "python",
+        "scripts/self_test.py"
+      ],
+      "working_directory": "skills/mycky-logo-motion",
+      "tests": 98,
+      "exit_code": 0,
+      "seconds": 132.16
+    },
+    {
+      "suite": "test-dayu-recipes",
+      "command": [
+        "node",
+        "scripts/test-dayu-recipes.cjs"
+      ],
+      "working_directory": "skills/mycky-logo-motion",
+      "tests": null,
+      "exit_code": 0,
+      "seconds": 0.34
+    },
+    {
+      "suite": "test-morph-shared-recipes",
+      "command": [
+        "node",
+        "scripts/test-morph-shared-recipes.cjs"
+      ],
+      "working_directory": "skills/mycky-logo-motion",
+      "tests": null,
+      "exit_code": 0,
+      "seconds": 0.12
+    },
+    {
+      "suite": "test-precision-motion",
+      "command": [
+        "node",
+        "scripts/test-precision-motion.cjs"
+      ],
+      "working_directory": "skills/mycky-logo-motion",
+      "tests": null,
+      "exit_code": 0,
+      "seconds": 0.14
+    },
+    {
+      "suite": "test-swash-recipes",
+      "command": [
+        "node",
+        "scripts/test-swash-recipes.cjs"
+      ],
+      "working_directory": "skills/mycky-logo-motion",
+      "tests": null,
+      "exit_code": 0,
+      "seconds": 0.25
+    },
+    {
+      "suite": "test-video-recipes",
+      "command": [
+        "node",
+        "scripts/test-video-recipes.cjs"
+      ],
+      "working_directory": "skills/mycky-logo-motion",
+      "tests": null,
+      "exit_code": 0,
+      "seconds": 0.33
+    },
+    {
+      "suite": "test-visual-lessons",
+      "command": [
+        "node",
+        "scripts/test-visual-lessons.cjs"
+      ],
+      "working_directory": "skills/mycky-logo-motion",
+      "tests": null,
+      "exit_code": 0,
+      "seconds": 0.14
+    }
+  ],
+  "font_sha256": {
+    "assets/fonts/SPOTIFYMIXUI BOLD.TTF": "c327bf2c7af55be2fed580a822db4a31c04cff235c8fffa02bd02b4ef165bac1",
+    "assets/fonts/SPOTIFYMIXUI REGULAR.TTF": "d21b8064a2264f523c5f1c280b1909aa4a62f071fd829849376040097744af76"
+  },
+  "notes": [
+    "Aggregate suites overlap; test counts are not added as independent cases.",
+    "V6 tests cover actual synthetic MP4 encode/decode and rejection of blank/recolored replacements.",
+    "Geometry metrics are technical evidence and do not replace visual review.",
+    "Only scratch selection differs from the installed V6 tests; no assertions were removed."
+  ]
+}

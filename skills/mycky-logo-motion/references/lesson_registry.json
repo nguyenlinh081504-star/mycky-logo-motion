@@ -1,0 +1,790 @@
+{
+  "version": "6.0.0-supreme",
+  "lessons": [
+    {
+      "id": "L01",
+      "letters": null,
+      "use_when": "Chữ tròn (Q/O/C) chứa silhouette chân dung/vật thể trong khoang âm + accent đỉnh",
+      "formula_ids": [
+        "F30",
+        "F34",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [],
+      "manifest": "assets/lessons/dayu_6_secrets/manifest.json",
+      "operators": [
+        "F30",
+        "F34",
+        "F35",
+        "F36"
+      ],
+      "kind": "legacy",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.7,
+      "provenance": "existing local Dayu evidence; preserve IDs and canonical formula mapping",
+      "dispatch_contract": "Existing recipe/formula ID adapter; geometry must be supplied. Not a new generic glyph generator."
+    },
+    {
+      "id": "L02",
+      "letters": null,
+      "use_when": "Hai chữ dùng chung trục/lưng cong, cần rút trụ thừa trước khi áp sát",
+      "formula_ids": [
+        "F16",
+        "F17",
+        "F18",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V02",
+        "V18"
+      ],
+      "manifest": "assets/lessons/dayu_6_secrets/manifest.json",
+      "operators": [
+        "V02",
+        "V18"
+      ],
+      "kind": "legacy",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.7,
+      "provenance": "existing local Dayu evidence; preserve IDs and canonical formula mapping",
+      "dispatch_contract": "Existing recipe/formula ID adapter; geometry must be supplied. Not a new generic glyph generator."
+    },
+    {
+      "id": "L03",
+      "letters": null,
+      "use_when": "Hai chữ đan chéo serif tương phản cao cần mở khe halo trên-dưới tại điểm giao",
+      "formula_ids": [
+        "F01",
+        "F17",
+        "F32",
+        "F34",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V18"
+      ],
+      "manifest": "assets/lessons/dayu_6_secrets/manifest.json",
+      "operators": [
+        "V18"
+      ],
+      "kind": "legacy",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.7,
+      "provenance": "existing local Dayu evidence; preserve IDs and canonical formula mapping",
+      "dispatch_contract": "Existing recipe/formula ID adapter; geometry must be supplied. Not a new generic glyph generator."
+    },
+    {
+      "id": "L04",
+      "letters": null,
+      "use_when": "Một chữ biến thành module ribbon rồi nhân bản xoay 4x90 độ khóa quanh sao âm bản",
+      "formula_ids": [
+        "F25",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V14",
+        "V06"
+      ],
+      "manifest": "assets/lessons/dayu_6_secrets/manifest.json",
+      "operators": [
+        "V14",
+        "V06"
+      ],
+      "kind": "legacy",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.7,
+      "provenance": "existing local Dayu evidence; preserve IDs and canonical formula mapping",
+      "dispatch_contract": "Existing recipe/formula ID adapter; geometry must be supplied. Not a new generic glyph generator."
+    },
+    {
+      "id": "L05",
+      "letters": null,
+      "use_when": "Chữ tròn nghiêng rồi giản lược thành cung mảnh giữ R_outer và motif sao tại khuỷu; cực tính sao phải theo artwork (clip gốc là sao đen)",
+      "formula_ids": [
+        "F07",
+        "F34",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V20"
+      ],
+      "manifest": "assets/lessons/dayu_6_secrets/manifest.json",
+      "operators": [
+        "V20"
+      ],
+      "kind": "legacy",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.7,
+      "provenance": "existing local Dayu evidence; preserve IDs and canonical formula mapping",
+      "dispatch_contract": "Existing recipe/formula ID adapter; geometry must be supplied. Not a new generic glyph generator."
+    },
+    {
+      "id": "L06",
+      "letters": null,
+      "use_when": "Một chữ nén tỷ lệ thành nửa hình tượng nét đơn rồi phản chiếu gương dọc Flip-Y tạo nụ hoa/lá",
+      "formula_ids": [
+        "F01",
+        "F07",
+        "F23",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V21"
+      ],
+      "manifest": "assets/lessons/dayu_6_secrets/manifest.json",
+      "operators": [
+        "V21"
+      ],
+      "kind": "legacy",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.7,
+      "provenance": "existing local Dayu evidence; preserve IDs and canonical formula mapping",
+      "dispatch_contract": "Existing recipe/formula ID adapter; geometry must be supplied. Not a new generic glyph generator."
+    },
+    {
+      "id": "L07",
+      "letters": null,
+      "use_when": "WF (Beauty/Spa) — V22-A Horizontal Flag Swash",
+      "formula_ids": [
+        "F01",
+        "F17",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V22"
+      ],
+      "manifest": "assets/lessons/dayu_swash_L07_L12/manifest.json",
+      "operators": [
+        "V22"
+      ],
+      "kind": "legacy",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.7,
+      "provenance": "existing local Dayu evidence; preserve IDs and canonical formula mapping",
+      "dispatch_contract": "Existing recipe/formula ID adapter; geometry must be supplied. Not a new generic glyph generator."
+    },
+    {
+      "id": "L08",
+      "letters": null,
+      "use_when": "EU (Jewelry/Accessories) — V22-B Cross-Glyph Wave Swash",
+      "formula_ids": [
+        "F01",
+        "F17",
+        "F34",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V22"
+      ],
+      "manifest": "assets/lessons/dayu_swash_L07_L12/manifest.json",
+      "operators": [
+        "V22"
+      ],
+      "kind": "legacy",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.7,
+      "provenance": "existing local Dayu evidence; preserve IDs and canonical formula mapping",
+      "dispatch_contract": "Existing recipe/formula ID adapter; geometry must be supplied. Not a new generic glyph generator."
+    },
+    {
+      "id": "L09",
+      "letters": null,
+      "use_when": "BJ (Hair Salon) — V22-C Orbital Hairline Envelope",
+      "formula_ids": [
+        "F01",
+        "F16",
+        "F27",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V22"
+      ],
+      "manifest": "assets/lessons/dayu_swash_L07_L12/manifest.json",
+      "operators": [
+        "V22"
+      ],
+      "kind": "legacy",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.7,
+      "provenance": "existing local Dayu evidence; preserve IDs and canonical formula mapping",
+      "dispatch_contract": "Existing recipe/formula ID adapter; geometry must be supplied. Not a new generic glyph generator."
+    },
+    {
+      "id": "L10",
+      "letters": null,
+      "use_when": "JW (Apparel/Fashion) — V22-D Calligraphic Crest Curl",
+      "formula_ids": [
+        "F01",
+        "F03",
+        "F16",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V22"
+      ],
+      "manifest": "assets/lessons/dayu_swash_L07_L12/manifest.json",
+      "operators": [
+        "V22"
+      ],
+      "kind": "legacy",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.7,
+      "provenance": "existing local Dayu evidence; preserve IDs and canonical formula mapping",
+      "dispatch_contract": "Existing recipe/formula ID adapter; geometry must be supplied. Not a new generic glyph generator."
+    },
+    {
+      "id": "L11",
+      "letters": null,
+      "use_when": "BQ (Luxury Handbag) — V22-E Back-to-Back Mirror Spine + Dual Tail Extension",
+      "formula_ids": [
+        "F02",
+        "F08",
+        "F16",
+        "F23",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V22"
+      ],
+      "manifest": "assets/lessons/dayu_swash_L07_L12/manifest.json",
+      "operators": [
+        "V22"
+      ],
+      "kind": "legacy",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.7,
+      "provenance": "existing local Dayu evidence; preserve IDs and canonical formula mapping",
+      "dispatch_contract": "Existing recipe/formula ID adapter; geometry must be supplied. Not a new generic glyph generator."
+    },
+    {
+      "id": "L12",
+      "letters": null,
+      "use_when": "MS (Yoga/Wellness) — V22-F Under-Sweep Base Tail",
+      "formula_ids": [
+        "F01",
+        "F06",
+        "F17",
+        "F35",
+        "F36"
+      ],
+      "recipe_ids": [
+        "V22"
+      ],
+      "manifest": "assets/lessons/dayu_swash_L07_L12/manifest.json",
+      "operators": [
+        "V22"
+      ],
+      "kind": "legacy",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.7,
+      "provenance": "existing local Dayu evidence; preserve IDs and canonical formula mapping",
+      "dispatch_contract": "Existing recipe/formula ID adapter; geometry must be supplied. Not a new generic glyph generator."
+    },
+    {
+      "id": "L13",
+      "letters": "JY",
+      "use_when": "Cross-interlock serif morph with clean halo crossing",
+      "formula_ids": [
+        "F01",
+        "F14",
+        "F17"
+      ],
+      "recipe_ids": null,
+      "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+      "operators": [
+        "KEEP_MORPH"
+      ],
+      "kind": "legacy",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.7,
+      "provenance": "existing local Dayu evidence; preserve IDs and canonical formula mapping",
+      "dispatch_contract": "Existing recipe/formula ID adapter; geometry must be supplied. Not a new generic glyph generator."
+    },
+    {
+      "id": "L14",
+      "letters": "SF",
+      "use_when": "Calligraphic serif SF + crown top + diamond tip",
+      "formula_ids": [
+        "F01",
+        "F34"
+      ],
+      "recipe_ids": null,
+      "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+      "operators": [
+        "KEEP_MORPH",
+        "DRAW_ON_ACCENT"
+      ],
+      "kind": "legacy",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.7,
+      "provenance": "existing local Dayu evidence; preserve IDs and canonical formula mapping",
+      "dispatch_contract": "Existing recipe/formula ID adapter; geometry must be supplied. Not a new generic glyph generator."
+    },
+    {
+      "id": "L15",
+      "letters": "KD",
+      "use_when": "Red highlight shared vertical stems then overlap & hollow",
+      "formula_ids": [
+        "F74"
+      ],
+      "recipe_ids": null,
+      "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+      "operators": [
+        "PUNCH_HOLLOW",
+        "SLIDE_ABSORB",
+        "KEEP_MORPH"
+      ],
+      "kind": "legacy",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.7,
+      "provenance": "existing local Dayu evidence; preserve IDs and canonical formula mapping",
+      "dispatch_contract": "Existing recipe/formula ID adapter; geometry must be supplied. Not a new generic glyph generator."
+    },
+    {
+      "id": "L16",
+      "letters": "CL",
+      "use_when": "120-deg hexagonal morph + 3D outer hex frame draw-on",
+      "formula_ids": [
+        "F75"
+      ],
+      "recipe_ids": null,
+      "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+      "operators": [
+        "KEEP_MORPH",
+        "DRAW_ON_ACCENT"
+      ],
+      "kind": "legacy",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.7,
+      "provenance": "existing local Dayu evidence; preserve IDs and canonical formula mapping",
+      "dispatch_contract": "Existing recipe/formula ID adapter; geometry must be supplied. Not a new generic glyph generator."
+    },
+    {
+      "id": "L17",
+      "letters": "MT",
+      "use_when": "T slides to exact center spine of M -> symmetric shield crest",
+      "formula_ids": [
+        "F76"
+      ],
+      "recipe_ids": null,
+      "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+      "operators": [
+        "KEEP_MORPH"
+      ],
+      "kind": "legacy",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.7,
+      "provenance": "existing local Dayu evidence; preserve IDs and canonical formula mapping",
+      "dispatch_contract": "Existing recipe/formula ID adapter; geometry must be supplied. Not a new generic glyph generator."
+    },
+    {
+      "id": "L18",
+      "letters": "L",
+      "use_when": "Calligraphic L draw-on -> 180 deg Z rotate -> head dot + outer ring",
+      "formula_ids": [
+        "F77"
+      ],
+      "recipe_ids": null,
+      "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+      "operators": [
+        "FADE_SWAP_DRAWON",
+        "ROTATE_Z_180",
+        "DRAW_ON_ACCENT"
+      ],
+      "kind": "legacy",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.7,
+      "provenance": "existing local Dayu evidence; preserve IDs and canonical formula mapping",
+      "dispatch_contract": "Existing recipe/formula ID adapter; geometry must be supplied. Not a new generic glyph generator."
+    },
+    {
+      "id": "L19",
+      "letters": "DD",
+      "use_when": "D1 3D/point flip -> central shared vertical spine + interlocking ovals",
+      "formula_ids": [
+        "F78"
+      ],
+      "recipe_ids": null,
+      "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+      "operators": [
+        "FLIP_3D_Y",
+        "SLIDE_ABSORB",
+        "KEEP_MORPH"
+      ],
+      "kind": "legacy",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.7,
+      "provenance": "existing local Dayu evidence; preserve IDs and canonical formula mapping",
+      "dispatch_contract": "Existing recipe/formula ID adapter; geometry must be supplied. Not a new generic glyph generator."
+    },
+    {
+      "id": "L20",
+      "letters": "VM",
+      "use_when": "V overlaps M inner V (blue highlight) + top-right teardrop curl",
+      "formula_ids": [
+        "F79"
+      ],
+      "recipe_ids": null,
+      "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+      "operators": [
+        "SLIDE_ABSORB",
+        "RETRACT_TO_SERIF",
+        "DRAW_ON_ACCENT"
+      ],
+      "kind": "legacy",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.7,
+      "provenance": "existing local Dayu evidence; preserve IDs and canonical formula mapping",
+      "dispatch_contract": "Existing recipe/formula ID adapter; geometry must be supplied. Not a new generic glyph generator."
+    },
+    {
+      "id": "L21",
+      "letters": "HA",
+      "use_when": "H shears +20 deg to match A leg -> shared slanted leg (blue highlight)",
+      "formula_ids": [
+        "F74"
+      ],
+      "recipe_ids": null,
+      "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+      "operators": [
+        "SHEAR_THEN_ABSORB",
+        "KEEP_MORPH"
+      ],
+      "kind": "legacy",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.7,
+      "provenance": "existing local Dayu evidence; preserve IDs and canonical formula mapping",
+      "dispatch_contract": "Existing recipe/formula ID adapter; geometry must be supplied. Not a new generic glyph generator."
+    },
+    {
+      "id": "L22",
+      "letters": "XY",
+      "use_when": "Shared '/' diagonal (blue highlight) + parallel Y left arm with crisp gap",
+      "formula_ids": [
+        "F79"
+      ],
+      "recipe_ids": null,
+      "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+      "operators": [
+        "RETRACT_TO_ZERO",
+        "SLIDE_ABSORB",
+        "KEEP_MORPH"
+      ],
+      "kind": "legacy",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.7,
+      "provenance": "existing local Dayu evidence; preserve IDs and canonical formula mapping",
+      "dispatch_contract": "Existing recipe/formula ID adapter; geometry must be supplied. Not a new generic glyph generator."
+    },
+    {
+      "id": "L23",
+      "letters": "DL",
+      "use_when": "Paired double vertical spine (blue highlight) + left-facing flipped D bowl",
+      "formula_ids": [
+        "F78"
+      ],
+      "recipe_ids": null,
+      "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+      "operators": [
+        "DETACH_MIGRATE",
+        "FLIP_3D_Y",
+        "KEEP_MORPH"
+      ],
+      "kind": "legacy",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.7,
+      "provenance": "existing local Dayu evidence; preserve IDs and canonical formula mapping",
+      "dispatch_contract": "Existing recipe/formula ID adapter; geometry must be supplied. Not a new generic glyph generator."
+    },
+    {
+      "id": "L24",
+      "letters": "KM",
+      "use_when": "Shared '\\' diagonal (blue highlight) + right inline watchmaker rail",
+      "formula_ids": [
+        "F79"
+      ],
+      "recipe_ids": null,
+      "manifest": "assets/lessons/dayu_l13_l24/manifest.json",
+      "operators": [
+        "SLIDE_ABSORB",
+        "DRAW_ON_ACCENT"
+      ],
+      "kind": "legacy",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.7,
+      "provenance": "existing local Dayu evidence; preserve IDs and canonical formula mapping",
+      "dispatch_contract": "Existing recipe/formula ID adapter; geometry must be supplied. Not a new generic glyph generator."
+    },
+    {
+      "id": "L25",
+      "operators": [
+        "OP_TRIM_PATH_INTERLOCK"
+      ],
+      "kind": "interlock",
+      "style": "interwoven",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.9,
+      "provenance": "provided K500 specification; footage not bundled, not independently re-observed",
+      "implementation": "agent/supreme_operators.py",
+      "source": "references/supreme-v6/CODEX_LESSON_PACK_K500_WD_L25_L30.md"
+    },
+    {
+      "id": "L26",
+      "operators": [
+        "OP_WORDMARK_SPLIT_BLUR_SNAP"
+      ],
+      "kind": "wordmark",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.9,
+      "provenance": "provided K500 specification; footage not bundled, not independently re-observed",
+      "implementation": "agent/supreme_operators.py",
+      "source": "references/supreme-v6/CODEX_LESSON_PACK_K500_WD_L25_L30.md"
+    },
+    {
+      "id": "L27",
+      "operators": [
+        "OP_SANS_TO_LUXURY_SERIF_SCULPT"
+      ],
+      "kind": "morph",
+      "style": "contrast",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.9,
+      "provenance": "provided K500 specification; footage not bundled, not independently re-observed",
+      "implementation": "agent/supreme_operators.py",
+      "source": "references/supreme-v6/CODEX_LESSON_PACK_K500_WD_L25_L30.md"
+    },
+    {
+      "id": "L28",
+      "operators": [
+        "OP_SUBTRACTIVE_SHARD_CARVE",
+        "OP_ARC_TO_WEDGE_MORPH"
+      ],
+      "kind": "morph",
+      "style": "angular",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.9,
+      "provenance": "provided K500 specification; footage not bundled, not independently re-observed",
+      "implementation": "agent/supreme_operators.py",
+      "source": "references/supreme-v6/CODEX_LESSON_PACK_K500_WD_L25_L30.md"
+    },
+    {
+      "id": "L29",
+      "operators": [
+        "OP_SHARD_MAGNETIC_LOCK"
+      ],
+      "kind": "assembly",
+      "style": "angular",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.9,
+      "provenance": "provided K500 specification; footage not bundled, not independently re-observed",
+      "implementation": "agent/supreme_operators.py",
+      "source": "references/supreme-v6/CODEX_LESSON_PACK_K500_WD_L25_L30.md"
+    },
+    {
+      "id": "L30",
+      "operators": [
+        "OP_RADIAL_WHIP_REVEAL"
+      ],
+      "kind": "mockup",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.9,
+      "provenance": "provided K500 specification; footage not bundled, not independently re-observed",
+      "implementation": "agent/supreme_operators.py",
+      "source": "references/supreme-v6/CODEX_LESSON_PACK_K500_WD_L25_L30.md"
+    },
+    {
+      "id": "L31",
+      "operators": [
+        "OP_DUAL_MOCKUP_MATCH_CUT"
+      ],
+      "kind": "mockup",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.9,
+      "provenance": "provided K500 specification; footage not bundled, not independently re-observed",
+      "implementation": "agent/supreme_operators.py",
+      "source": "references/supreme-v6/CODEX_LESSON_PACK_K500_WD_L25_L30.md"
+    },
+    {
+      "id": "L32",
+      "operators": [
+        "OP_NEGATIVE_SPACE_WINDOW_WIPE"
+      ],
+      "kind": "accent",
+      "style": "measured",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.9,
+      "provenance": "provided K500 specification; footage not bundled, not independently re-observed",
+      "implementation": "agent/supreme_operators.py",
+      "source": "references/supreme-v6/CODEX_LESSON_PACK_K500_WD_L25_L30.md"
+    },
+    {
+      "id": "L33",
+      "operators": [
+        "OP_STROKE_WEIGHT_BREATHE"
+      ],
+      "kind": "morph",
+      "style": "contrast",
+      "component_range": [
+        1,
+        10000
+      ],
+      "logic_readability": 0.9,
+      "provenance": "provided K500 specification; footage not bundled, not independently re-observed",
+      "implementation": "agent/supreme_operators.py",
+      "source": "references/supreme-v6/CODEX_LESSON_PACK_K500_WD_L25_L30.md"
+    },
+    {
+      "id": "L34",
+      "operators": [
+        "OP_STAGGERED_SHARD_ASSEMBLY"
+      ],
+      "kind": "assembly",
+      "style": "angular",
+      "component_range": [
+        4,
+        7
+      ],
+      "logic_readability": 0.9,
+      "provenance": "provided K500 specification; footage not bundled, not independently re-observed",
+      "implementation": "agent/supreme_operators.py",
+      "source": "references/supreme-v6/CODEX_LESSON_PACK_K500_WD_L25_L30.md"
+    }
+  ],
+  "new_lessons": 10,
+  "new_operator_symbols": 11,
+  "legacy_dispatch": "formula_ids/recipe_ids in existing scripts/video-recipes.cjs; LEGACY_Lxx is a named routing descriptor, not new generated footage"
+}

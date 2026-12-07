@@ -1,0 +1,52 @@
+{
+  "assets/fonts/SPOTIFYMIXUI BOLD.TTF": {
+    "sha256": "c327bf2c7af55be2fed580a822db4a31c04cff235c8fffa02bd02b4ef165bac1",
+    "tables": [
+      "FFTM",
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "OS/2",
+      "cmap",
+      "cvt ",
+      "fpgm",
+      "gasp",
+      "glyf",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "bytes": 143044
+  },
+  "assets/fonts/SPOTIFYMIXUI REGULAR.TTF": {
+    "sha256": "d21b8064a2264f523c5f1c280b1909aa4a62f071fd829849376040097744af76",
+    "tables": [
+      "FFTM",
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "OS/2",
+      "cmap",
+      "cvt ",
+      "fpgm",
+      "gasp",
+      "glyf",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep",
+      "vhea",
+      "vmtx"
+    ],
+    "bytes": 120152
+  }
+}

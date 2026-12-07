@@ -1,0 +1,194 @@
+{
+  "version": "6.0.0-supreme",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "safe_box": [
+      650,
+      650
+    ],
+    "center": [
+      540,
+      855
+    ],
+    "settle_hold_s": 0.7
+  },
+  "personalities": {
+    "PREMIUM_LUXURY": {
+      "ease": "cubic-bezier(0.4,0,0.2,1)",
+      "overshoot_max": 1.0,
+      "base_unit_s": 0.45,
+      "reveal_max_s": 2.5
+    },
+    "MINIMAL_TECH": {
+      "ease": "cubic-bezier(0.22,1,0.36,1)",
+      "overshoot_max": 1.02,
+      "base_unit_s": 0.35,
+      "reveal_max_s": 2.2
+    },
+    "ENERGETIC_BRUTALIST": {
+      "ease": "expoOut",
+      "overshoot_max": 1.05,
+      "base_unit_s": 0.26,
+      "reveal_max_s": 2.0
+    },
+    "PLAYFUL_LIFESTYLE": {
+      "ease": "backOut(1.06)",
+      "overshoot_max": 1.06,
+      "base_unit_s": 0.32,
+      "reveal_max_s": 2.2
+    }
+  },
+  "hard_vetoes": [
+    {
+      "id": "VETO_01",
+      "if": "crossing_count >= 1 or has_precarved_halo_gaps",
+      "ban": [
+        "raw_full_sdf_morph",
+        "single_contour_morph"
+      ],
+      "force": [
+        "L25",
+        "logo-stroke-split-4k"
+      ]
+    },
+    {
+      "id": "VETO_02",
+      "if": "stroke_contrast_ratio >= 2.2",
+      "ban": [
+        "polygon_vertex_morph"
+      ],
+      "force": [
+        "L27",
+        "L33"
+      ]
+    },
+    {
+      "id": "VETO_03",
+      "if": "source_closed_loops > target_closed_loops and angularity_score >= 0.60",
+      "ban": [
+        "direct_whole_letter_morph"
+      ],
+      "force": [
+        "L28",
+        "L29"
+      ]
+    },
+    {
+      "id": "VETO_04",
+      "if": "n_components >= 4 and angularity_score >= 0.65",
+      "ban": [
+        "single_blob_morph"
+      ],
+      "force": [
+        "L34",
+        "L28+L29"
+      ]
+    },
+    {
+      "id": "VETO_05",
+      "if": "symmetry.rot180 >= 0.88 or symmetry.vertical >= 0.88",
+      "ban": [
+        "asymmetric_arbitrary_morph"
+      ],
+      "force": [
+        "L06",
+        "L18"
+      ]
+    },
+    {
+      "id": "VETO_06",
+      "if": "negative_space_holes_between_letters >= 1",
+      "ban": [
+        "opaque_counter_collapse"
+      ],
+      "force": [
+        "L24",
+        "L32"
+      ]
+    },
+    {
+      "id": "VETO_07",
+      "if": "any_visible_motion",
+      "ban": [
+        "linear_easing"
+      ],
+      "force": [
+        "personality_ease"
+      ]
+    },
+    {
+      "id": "VETO_08",
+      "if": "multi_element_scene",
+      "ban": [
+        "simultaneous_frame0_entry"
+      ],
+      "force": [
+        "stagger_60_120ms"
+      ]
+    },
+    {
+      "id": "VETO_09",
+      "if": "personality in ['PREMIUM_LUXURY', 'MINIMAL_TECH']",
+      "ban": [
+        "overshoot > 1.02"
+      ],
+      "force": [
+        "zero_or_micro_settle"
+      ]
+    },
+    {
+      "id": "VETO_10",
+      "if": "always",
+      "ban": [
+        "unseeded_random",
+        "unparented_shadow",
+        "fake_white_transparency"
+      ],
+      "force": [
+        "deterministic_premultiplied_alpha"
+      ]
+    },
+    {
+      "id": "VETO_11",
+      "if": "opening_base_letters_scene",
+      "ban": [
+        "Arial",
+        "DejaVu",
+        "Inter",
+        "Helvetica",
+        "system_fallback_font"
+      ],
+      "force": [
+        "assets/fonts/SPOTIFYMIXUI BOLD.TTF"
+      ]
+    }
+  ],
+  "qa_gates": {
+    "G1_min_adjacent_iou": 0.86,
+    "G1_max_centroid_jump_px": 18.0,
+    "G2_max_orphan_flicker_frames": 0,
+    "G3_min_final_target_iou": 0.992,
+    "G3_max_final_center_error_px": 1.5,
+    "G4_min_pure_white_bg_ratio": 0.999,
+    "G5_exact_fps": 60.0,
+    "G5_min_settle_hold_s": 0.7,
+    "G6_require_rationale_and_16frame_sheet": true
+  },
+  "scorer_weights": {
+    "topology_match": 0.3,
+    "component_count_match": 0.25,
+    "style_contrast_angularity_match": 0.2,
+    "logic_readability": 0.15,
+    "transition_synergy": 0.1
+  },
+  "typography": {
+    "opening_base_letters_font": "assets/fonts/SPOTIFYMIXUI BOLD.TTF",
+    "opening_base_letters_family": "SpotifyMixUI Bold",
+    "secondary_regular_font": "assets/fonts/SPOTIFYMIXUI REGULAR.TTF",
+    "secondary_regular_family": "SpotifyMixUI Regular",
+    "strict_lock": true,
+    "rule": "ALL opening plain/base letters at the start of every logo-motion video MUST render with SPOTIFYMIXUI BOLD.TTF (never Arial, DejaVu, Inter, or OS fallback)."
+  }
+}

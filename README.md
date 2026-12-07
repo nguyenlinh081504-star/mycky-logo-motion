@@ -3,6 +3,30 @@
 Skill Codex để phân tích logo và video mẫu, chọn cách biến chữ thường thành icon
 có quan hệ hình học rõ, triển khai và tự kiểm tra chuyển động.
 
+## V6.0 Supreme Cognitive Motion Engine
+
+[Verification: 9/9 suites, 119 agent tests including 68 V6 tests PASS](docs/v6-verification.json).
+
+- **Opening Font Lock / VETO_11:** mọi chữ plain/base mở đầu dùng đúng TTF Spotify Mix UI Bold được đóng gói. Kiểm bytes, cmap và pixel glyph; không dùng font fallback. Regular là font companion, target/wordmark giữ artwork gốc.
+- **4 motion personality**, topology đo từ mask thật và unweave theo owner/shared masks + cubic anchors; bảo vệ counter và móc hở.
+- **L01–L34**, giữ các ID và provenance cũ; 10 lesson mới có 11 kernel thực thi vì L28 gồm carve và arc-to-wedge.
+- **11 Hard Veto** lọc trước render, ghi `SelectionRationale.json` xác định. Manifest phải khớp operator đã chọn.
+- **6 QA Gate**, sheet 16 frame, 60fps CFR, tối đa 2 repair. Sau export, decode và đối chiếu từng frame MP4 với bản đã audit, rồi kiểm lại final target IoU ≥0.992.
+
+Từ root repo, dùng Python có dependencies trong `requirements.txt`:
+
+```sh
+python agent/orchestrator.py supreme capabilities
+python agent/orchestrator.py supreme plan --logo TARGET.png --letters "TB" --out ABS_JOB
+python -m unittest discover -s agent/tests -p 'test_*.py' -v
+```
+
+[Runtime và render contract V6](skills/mycky-logo-motion/references/supreme-v6-engine.md) · [Lesson registry](skills/mycky-logo-motion/references/lesson_registry.json) · [Bundled fonts](skills/mycky-logo-motion/assets/fonts/manifest.json).
+
+Tests nhận thư mục tạm từ `MYCKY_TEST_SCRATCH`, cấu hình runtime hoặc working directory. `runtime.local.json` là cấu hình máy riêng và không được commit. Full regression tiếp tục gồm Python measurement/self-test trong thư mục skill và các suite Node `scripts/test-*.cjs`.
+
+Geometry/owner chưa rõ cần layers hoặc anchors có evidence. K500 footage không có trong gói nguồn; lesson mới ghi provenance là tài liệu được cung cấp. Ngưỡng kỹ thuật không thay visual review.
+
 ## DAYU L13–L24 và Stroke Split v4 · 04/12/2026
 
 - Thêm **12 clip + 7 ảnh bằng chứng**, playbook sub-stroke chi tiết và JSON operator; giữ L01–L12/O01–O40.
